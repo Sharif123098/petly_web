@@ -18,7 +18,7 @@ const PICTURE_WIDTH = 1.45
 const FLOOR = 4000
 
 /** They walk in when the page is so near to their chapter. Then the camera is nearly where it wants to be. */
-const ARRIVES = 0.3
+const ARRIVES = 0.18
 /**
  * How each of [PETS] comes in: from the left (-1) or the right (1), how far it goes from the middle to that side, and
  * after how many milliseconds. The big ones go first and further, so nobody has to walk around anybody.
