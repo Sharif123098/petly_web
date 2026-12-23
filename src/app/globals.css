@@ -126,7 +126,9 @@ main > section.download { --stays: 70svh; }
 .desktop .intro p { margin: 0; }
 
 /* Character */
-.character .stage { display: grid; grid-template-columns: minmax(0, 30em) 1fr; grid-template-rows: auto auto 1fr; align-content: center; align-items: start; gap: clamp(16px, 3.4vh, 34px); padding-top: 12svh; }
+.character .stage { display: grid; grid-template-columns: minmax(0, 30em) 1fr; grid-template-rows: auto auto 1fr; align-content: safe center; align-items: start; gap: clamp(14px, 2.8vh, 34px); padding-top: 11svh; }
+/* The controls below need their room, or the heading ends up in the menu. */
+.character h2 { font-size: clamp(2rem, min(5vw, 8.4svh), 5.4rem); }
 .panel, .director { background: var(--glass); border-radius: 30px; padding: clamp(16px, 2.6vh, 26px); }
 .character .panel { grid-column: 1; }
 .character .hint { position: absolute; right: var(--side); bottom: clamp(20px, 4vh, 40px); width: calc(50% - var(--side)); text-align: center; }
@@ -138,7 +140,7 @@ main > section.download { --stays: 70svh; }
 .tabs input:checked + span { background: var(--ink); color: var(--paper); }
 .tabs input:focus-visible + span, .coats input:focus-visible + span { outline: 3px solid var(--ink); outline-offset: 3px; }
 .traits { margin: clamp(12px, 2.4vh, 22px) 0; display: grid; gap: clamp(8px, 1.7vh, 16px); }
-.trait { display: grid; grid-template-columns: 1fr auto; align-items: baseline; row-gap: 4px; }
+.trait { display: grid; grid-template-columns: 1fr auto; align-items: baseline; line-height: 1.25; }
 .trait span, .coats legend span { font-weight: 600; }
 .trait input { grid-column: 1 / -1; }
 input[type='range'] { appearance: none; width: 100%; height: 26px; background: none; cursor: grab; }

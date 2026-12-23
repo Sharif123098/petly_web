@@ -17,10 +17,27 @@ npm run dev
 
 Three things help when you look at the page:
 
-- `?quality=0`, `1` or `2` at the end of the address fixes how detailed the world is. Otherwise the page chooses by the
-  graphics chip, and goes lower if it is too slow.
+- `?quality=0`, `1`, `2` or `3` at the end of the address fixes how detailed the world is. Otherwise the page chooses by
+  the graphics chip, and changes it if the chip has too much to do.
 - Turn off animations in the settings of Windows to see the page for people who want less motion.
 - Without 3D graphics or without JavaScript, the words and the download are still there.
+
+## How it stays smooth and quiet
+
+- **It only draws as often as it has to** (`src/world/Heart.tsx`): at full speed while somebody scrolls or holds a pet,
+  less often at rest, seldom when nobody has moved for a while, and not at all in a hidden tab or when the end of the
+  page covers the world.
+- **Small pets get simpler fur** (`src/pets/figure.ts`). Up close they are as detailed as ever.
+- **Everything is prepared ahead** (`prepareFor` in `src/world/World.tsx`), so that nothing has to be built when a
+  section comes into view.
+- **Words, camera and sky all follow the scroll position** (`src/lib/follow.ts` and `src/lib/journey.ts`). There are no
+  steps that start at some point: every bit of scrolling moves everything a bit, forwards and backwards. How long a
+  section stays is in `globals.css`: `--stays` is its whole length, `--rests` the part in which it hardly moves.
+- **If the 3D world can't start**, for whatever reason, `html` gets the class `no-world` and the page becomes a normal
+  one with all words and the download.
+
+After a change, look at each section in a low window too, such as 1366 x 768. The controls of "No two are alike" need
+the most room.
 
 ## Put a new version online
 
@@ -58,7 +75,7 @@ $env:NEXT_PUBLIC_BASE_PATH = "/avatar"; npm run build
 | `src/world/shots.ts` | What the camera shows in each section, also on phones |
 | `src/world/daylight.ts` | The colours of the sky at each hour |
 | `src/pets` | Loads and draws the pets, and turns the mouse or a finger into a hand that strokes and carries them |
-| `src/lib` | The current release, and how far the visitor has come |
+| `src/lib` | The current release, how far the visitor has come, and how the words follow |
 | `src/engine` | Compiled from `engine`. Don't change it by hand |
 | `engine` | The Gradle project that compiles the app's `pet` and `pose` packages |
 | `public/pets` | The models, made by `tools/pack-pets.mjs` |
