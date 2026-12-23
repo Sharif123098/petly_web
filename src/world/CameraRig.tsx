@@ -3,6 +3,7 @@ import { useFrame, useThree } from '@react-three/fiber'
 import { useRef } from 'react'
 import { PerspectiveCamera, Vector3 } from 'three'
 import { CHAPTERS, clamp, damp, journey, mix, smooth, useWorld } from '@/lib/journey'
+import { gapAfter } from './shots'
 import { focus, look as see, view } from './view'
 
 /**
@@ -25,7 +26,7 @@ export type Shot = {
 /** @param isLow there is little room above and below the pets, as on small laptops and phones that lie on their side. */
 export type Shots = (chapter: number, way: number, isTall: boolean, isLow: boolean) => Shot
 
-type View = { at: Vector3, from: Vector3, lens: number, x: number, y: number, reach: number }
+type View = { at: Vector3, from: Vector3, far: number, lens: number, x: number, y: number, reach: number }
 
 function viewOf(shot: Shot, aspect: number, lookX: number, lookY: number, into: View) {
   const [left, bottom, right, top] = shot.part
@@ -35,6 +36,7 @@ function viewOf(shot: Shot, aspect: number, lookX: number, lookY: number, into: 
   const above = Math.max(1.5, shot.above - lookY * 1.8) * Math.PI / 180
   into.at.set(...shot.at)
   into.from.set(Math.sin(around) * Math.cos(above), Math.sin(above), Math.cos(around) * Math.cos(above)).multiplyScalar(far).add(into.at)
+  into.far = far
   into.lens = shot.lens
   into.x = (left + right) / 2
   into.y = (bottom + top) / 2
@@ -42,7 +44,7 @@ function viewOf(shot: Shot, aspect: number, lookX: number, lookY: number, into: 
   return into
 }
 
-const empty = (): View => ({ at: new Vector3(), from: new Vector3(), lens: 30, x: 0, y: 0, reach: 7 })
+const empty = (): View => ({ at: new Vector3(), from: new Vector3(), far: 10, lens: 30, x: 0, y: 0, reach: 7 })
 
 export function CameraRig({ shots }: { shots: Shots }) {
   const look = useRef({ x: 0, y: 0, at: 0, opening: 0 })
@@ -70,13 +72,14 @@ export function CameraRig({ shots }: { shots: Shots }) {
     viewOf(shots(from, calm ? 0 : between, isTall, isLow), aspect, now.x, now.y, a)
     viewOf(shots(from + 1, calm ? 0 : between - 1, isTall, isLow), aspect, now.x, now.y, b)
 
-    // On the way it steps back, so that both sets are in the picture.
+    // On the way it steps back, so that both sets are in the picture. In a tall window that is further.
     const arc = calm ? 0 : Math.sin(between * Math.PI) ** 2
     camera.position.lerpVectors(a.from, b.from, way)
     focus.at.lerpVectors(a.at, b.at, way)
     const far = camera.position.distanceTo(focus.at)
-    camera.position.z += arc * far * 0.3
-    camera.position.y += arc * far * 0.1
+    const back = clamp(gapAfter(from) / (Math.tan((a.lens + b.lens) * Math.PI / 720) * aspect * (a.far + b.far) / 2) - 1, 0.3, 1.15)
+    camera.position.z += arc * far * back
+    camera.position.y += arc * far * back * 0.3
     focus.reach = mix(a.reach, b.reach, way) + arc * 4
 
     // The page opens its eye close to the pets and then steps back.

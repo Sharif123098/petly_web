@@ -6,6 +6,11 @@ import type { Shot } from './CameraRig'
  */
 const ORIGINS = [0, 16, 29, 39.5, 52, 64]
 export const originOf = (chapter: number) => ORIGINS[chapter]
+/** So far from its middle there is still something of each set. */
+const HALVES = [4.7, 5, 1.8, 1, 2.9, 4.7]
+/** Half of what the camera has to see between this chapter and the next one, so that both are in the picture. */
+export const gapAfter = (chapter: number) =>
+  (ORIGINS[chapter + 1] - HALVES[chapter + 1] - ORIGINS[chapter] - HALVES[chapter]) / 2 + 0.9
 
 /** How far the camera walks along the set while its chapter goes by, and how many degrees it turns around it. */
 const WALKS = [[3.2, 14], [2.6, -16], [1.3, -16], [1.6, -14], [2, 12], [2.6, -10]]

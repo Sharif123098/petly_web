@@ -32,6 +32,9 @@ export function followPage({ calm, scrollTo }: { calm: boolean, scrollTo: (y: nu
   let endsAt = Infinity
   let isFirst = true
   let navUp = 0
+  // Behind the eye that opens, the browser paints all words once, so that it doesn't have to when they come.
+  let isWarming = journey.opening === 0
+  main.classList.toggle('is-warming', isWarming)
 
   const measure = () => {
     const y = window.scrollY
@@ -79,6 +82,7 @@ export function followPage({ calm, scrollTo }: { calm: boolean, scrollTo: (y: nu
     const next = calm || isFirst ? target : damp(journey.at, target, CATCH_UP, Math.min(step, 100) / 1000)
     journey.at = Math.abs(next - target) < 2e-5 ? target : next
     isFirst = false
+    if (isWarming && journey.opening > 0.02) main.classList.toggle('is-warming', isWarming = false)
     const high = innerHeight
     journey.after = clamp((high - (endsAt - y)) / high)
     journey.covered = endsAt - y < -100
@@ -109,6 +113,7 @@ export function followPage({ calm, scrollTo }: { calm: boolean, scrollTo: (y: nu
       for (const { box } of parts) box.style.opacity = box.style.transform = ''
     }
     nav.style.transform = ''
+    main.classList.remove('is-warming')
   }
   measure()
   tick(0, 0)

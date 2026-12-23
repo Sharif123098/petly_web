@@ -61,6 +61,7 @@ main > section.download { --stays: 70svh; }
 .intro { max-width: 34em; }
 .intro p { margin-top: 1em; max-width: 31em; font-size: 1.12rem; }
 .is-gone { opacity: 0; }
+.is-warming .is-gone { opacity: 0.004; }
 .is-away, .is-away * { pointer-events: none !important; }
 
 /* Opening */
