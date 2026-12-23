@@ -67,7 +67,6 @@ export declare class PetPage {
     setLedges(numbers: Array<number>): void;
     setView(width: number, top: number, floor: number): void;
     notice(): void;
-    setBusy(busy: boolean): void;
     lookTo(x: number, y: number): void;
 }
 export declare namespace PetPage {
@@ -90,8 +89,8 @@ export declare class RoamingPet {
     get isShown(): boolean;
     get isBusy(): boolean;
     get doing(): string;
-    start(): void;
-    call(): void;
+    come(from: number, to: number): void;
+    leave(): void;
     move(time: number): void;
     draw(time: number): void;
     setWeight(weight: number): void;

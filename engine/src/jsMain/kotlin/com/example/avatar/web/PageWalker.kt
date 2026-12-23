@@ -86,13 +86,12 @@ internal class PageWalker(
 
     override val around: Surroundings
         get() = Surroundings(
-            app, sight.screen, unit, ledges(), sight.busy, pack.place, pack.othersThan(id)
+            app, sight.screen, unit, ledges(), place = pack.place, others = pack.othersThan(id)
         )
 
     override val spot: PetSpot? get() = stood?.let(::fresh)
-    override val company: Int get() = pack.shownBesides(id)
+    val floor: Ledge get() = sight.floorLedge
 
-    override fun enter(gap: Long): Boolean = pack.enter(gap)
     override suspend fun look(): Surroundings = around
 
     /** Goes on with whatever moves this pet, up to this moment. */
@@ -263,6 +262,8 @@ internal class PageWalker(
     override suspend fun fall(to: PetSpot?, millis: Long)
     {
         stood = null
+        // Whoever was hiding falls from where it is.
+        feetY += hidden
         sunk = 0f
         val startX = x
         attach(if (to == null) Anchor.FLOOR else anchorOf(to.ledge))

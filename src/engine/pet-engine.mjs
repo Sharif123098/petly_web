@@ -106,10 +106,12 @@ import {
   fill34ox8qmmmh3u3 as fill,
   until1jbpn0z3f8lbg as until,
   step18s9qzr5xwxat as step,
+  initMetadataForFunctionReferencen3g5fpj34t8u as initMetadataForFunctionReference,
   intercepted2ogpsikxxj4u0 as intercepted,
   Companion_instance1xjg859pd52fi as Companion_instance,
   _Result___init__impl__xyqfz823vatsdepqb9n as _Result___init__impl__xyqfz8,
   roundToLong2s902lrwaad4n as roundToLong,
+  protoOf180f3jzyo7rfj as protoOf,
 } from './kotlin-kotlin-stdlib.mjs';
 import {
   MutableStateFlow34bfoyvwu8czu as MutableStateFlow,
@@ -336,185 +338,147 @@ function get_company() {
 }
 class PetBrain$start$slambda {
   constructor(this$0) {
-    this.vz_1 = this$0;
+    this.uz_1 = this$0;
   }
-  *wz($this$launch, $completion) {
-    yield* /*#__NOINLINE__*/live(this.vz_1, $completion);
+  *vz($this$launch, $completion) {
+    yield* /*#__NOINLINE__*/live(this.uz_1, $completion);
     return Unit_instance;
   }
   ma(p1, $completion) {
-    return this.wz((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
+    return this.vz((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
   }
 }
 class PetBrain$onEvent$slambda {
   constructor(this$0) {
-    this.xz_1 = this$0;
+    this.wz_1 = this$0;
   }
-  *yz($completion) {
-    yield* this.xz_1.lw_1.ew($completion);
-    if (yield* this.xz_1.nw_1.uv(true, $completion))
-      yield* /*#__NOINLINE__*/settle(this.xz_1, this.xz_1.lw_1, $completion);
+  *xz($completion) {
+    yield* this.wz_1.lw_1.ew($completion);
+    if (yield* this.wz_1.nw_1.uv(true, $completion))
+      yield* /*#__NOINLINE__*/settle(this.wz_1, this.wz_1.lw_1, $completion);
     else {
-      vanishForNow(this.xz_1, this.xz_1.lw_1);
+      vanishForNow(this.wz_1, this.wz_1.lw_1);
     }
     return Unit_instance;
   }
-  zz($completion) {
-    return this.yz($completion);
+  yz($completion) {
+    return this.xz($completion);
   }
 }
 class PetBrain$onEvent$slambda_0 {
   constructor(this$0) {
-    this.a10_1 = this$0;
+    this.zz_1 = this$0;
   }
-  *yz($completion) {
-    this.a10_1.nw_1.rs_1 = 0n;
+  *xz($completion) {
+    this.zz_1.nw_1.rs_1 = 0n;
     // Inline function 'kotlin.repeat' call
     var inductionVariable = 0;
     if (inductionVariable < 10)
       do {
         var index = inductionVariable;
         inductionVariable = inductionVariable + 1 | 0;
-        if ((yield* this.a10_1.lw_1.ew($completion)).gt_1)
+        if ((yield* this.zz_1.lw_1.ew($completion)).gt_1)
           yield* delay(500n, $completion);
       }
        while (inductionVariable < 10);
-    this.a10_1.lw_1.cw(0n);
-    yield* /*#__NOINLINE__*/arrive(this.a10_1, this.a10_1.lw_1, true, $completion);
+    this.zz_1.lw_1.cw(0n);
+    yield* /*#__NOINLINE__*/arrive(this.zz_1, this.zz_1.lw_1, true, $completion);
     return Unit_instance;
   }
-  zz($completion) {
-    return this.yz($completion);
+  yz($completion) {
+    return this.xz($completion);
   }
 }
 class PetBrain$tapped$slambda {
   constructor(this$0) {
-    this.b10_1 = this$0;
+    this.a10_1 = this$0;
   }
-  *yz($completion) {
-    yield* this.b10_1.pw_1.m10(this.b10_1.mw_1.nx_1.l10(this.b10_1.nw_1.cu(), this.b10_1.nw_1.pu(), this.b10_1.k10().e10_1), $completion);
+  *xz($completion) {
+    yield* this.a10_1.pw_1.l10(this.a10_1.mw_1.nx_1.k10(this.a10_1.nw_1.cu(), this.a10_1.nw_1.pu(), this.a10_1.j10().d10_1), $completion);
     return Unit_instance;
   }
-  zz($completion) {
-    return this.yz($completion);
+  yz($completion) {
+    return this.xz($completion);
   }
 }
 class PetBrain$stroked$slambda {
   constructor(this$0, $at, $app) {
-    this.n10_1 = this$0;
-    this.o10_1 = $at;
-    this.p10_1 = $app;
+    this.m10_1 = this$0;
+    this.n10_1 = $at;
+    this.o10_1 = $app;
   }
-  *yz($completion) {
-    yield* this.n10_1.pw_1.m10(this.n10_1.mw_1.nx_1.q10(this.o10_1, this.p10_1, this.n10_1.nw_1.cu(), this.n10_1.nw_1.pu(), this.n10_1.k10().e10_1), $completion);
+  *xz($completion) {
+    yield* this.m10_1.pw_1.l10(this.m10_1.mw_1.nx_1.p10(this.n10_1, this.o10_1, this.m10_1.nw_1.cu(), this.m10_1.nw_1.pu(), this.m10_1.j10().d10_1), $completion);
     return Unit_instance;
   }
-  zz($completion) {
-    return this.yz($completion);
+  yz($completion) {
+    return this.xz($completion);
   }
 }
 class PetBrain$onScreenChanged$slambda {
   constructor(this$0, $body) {
-    this.r10_1 = this$0;
-    this.s10_1 = $body;
+    this.q10_1 = this$0;
+    this.r10_1 = $body;
   }
-  *yz($completion) {
-    yield* /*#__NOINLINE__*/drop(this.r10_1, this.s10_1, $completion);
+  *xz($completion) {
+    yield* /*#__NOINLINE__*/drop(this.q10_1, this.r10_1, $completion);
     return Unit_instance;
   }
-  zz($completion) {
-    return this.yz($completion);
+  yz($completion) {
+    return this.xz($completion);
   }
 }
 class PetBrain$become$slambda {
   constructor(this$0, $shows) {
-    this.t10_1 = this$0;
-    this.u10_1 = $shows;
+    this.s10_1 = this$0;
+    this.t10_1 = $shows;
   }
-  *yz($completion) {
-    yield* this.t10_1.nw_1.yt(this.u10_1.py_1, this.u10_1.qy_1, VOID, $completion);
+  *xz($completion) {
+    yield* this.s10_1.nw_1.yt(this.t10_1.oy_1, this.t10_1.py_1, VOID, $completion);
     return Unit_instance;
   }
-  zz($completion) {
-    return this.yz($completion);
-  }
-}
-class PetBrain$greeted$slambda {
-  constructor(this$0, $plan, $by) {
-    this.v10_1 = this$0;
-    this.w10_1 = $plan;
-    this.x10_1 = $by;
-  }
-  *yz($completion) {
-    yield* this.v10_1.ow_1.y10(this.w10_1, this.x10_1, true, $completion);
-    return Unit_instance;
-  }
-  zz($completion) {
-    return this.yz($completion);
-  }
-}
-class PetBrain$leftBy$slambda {
-  constructor(this$0) {
-    this.z10_1 = this$0;
-  }
-  *yz($completion) {
-    yield* this.z10_1.nw_1.yt(PetAction_LOOK_getInstance(), 1800n, VOID, $completion);
-    return Unit_instance;
-  }
-  zz($completion) {
-    return this.yz($completion);
-  }
-}
-class PetBrain$leftBy$slambda_0 {
-  constructor(this$0) {
-    this.a11_1 = this$0;
-  }
-  *yz($completion) {
-    yield* /*#__NOINLINE__*/beg(this.a11_1, this.a11_1.mw_1.nx_1.b11(), $completion);
-    return Unit_instance;
-  }
-  zz($completion) {
-    return this.yz($completion);
+  yz($completion) {
+    return this.xz($completion);
   }
 }
 class PetBrain$interrupt$slambda {
   constructor($first, this$0) {
-    this.c11_1 = $first;
-    this.d11_1 = this$0;
+    this.u10_1 = $first;
+    this.v10_1 = this$0;
   }
-  *wz($this$launch, $completion) {
-    yield* this.c11_1($completion);
-    yield* /*#__NOINLINE__*/live(this.d11_1, $completion);
+  *vz($this$launch, $completion) {
+    yield* this.u10_1($completion);
+    yield* /*#__NOINLINE__*/live(this.v10_1, $completion);
     return Unit_instance;
   }
   ma(p1, $completion) {
-    return this.wz((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
+    return this.vz((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
   }
 }
 class PetBrain$comeBackSoon$slambda {
   constructor(this$0) {
-    this.e11_1 = this$0;
+    this.w10_1 = this$0;
   }
-  *wz($this$launch, $completion) {
-    yield* /*#__NOINLINE__*/live(this.e11_1, $completion);
+  *vz($this$launch, $completion) {
+    yield* /*#__NOINLINE__*/live(this.w10_1, $completion);
     return Unit_instance;
   }
   ma(p1, $completion) {
-    return this.wz((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
+    return this.vz((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
   }
 }
 class PetBrain$flee$slambda {
   constructor(this$0, $body) {
-    this.f11_1 = this$0;
-    this.g11_1 = $body;
+    this.x10_1 = this$0;
+    this.y10_1 = $body;
   }
-  *yz($completion) {
-    this.f11_1.uw_1 = true;
-    yield* /*#__NOINLINE__*/disappear(this.f11_1, this.g11_1, true, true, $completion);
+  *xz($completion) {
+    this.x10_1.uw_1 = true;
+    yield* /*#__NOINLINE__*/disappear(this.x10_1, this.y10_1, true, true, $completion);
     return Unit_instance;
   }
-  zz($completion) {
-    return this.yz($completion);
+  yz($completion) {
+    return this.xz($completion);
   }
 }
 class PetBrain {
@@ -543,17 +507,17 @@ class PetBrain {
     this.uw_1 = false;
     this.vw_1 = this.nw_1.qs_1;
   }
-  k10() {
+  j10() {
     return this.pw_1.yw_1;
   }
-  h11() {
+  z10() {
     if (this.sw_1)
       return Unit_instance;
     this.sw_1 = true;
     var tmp = this;
     tmp.rw_1 = launch(this.kw_1, VOID, VOID, PetBrain$start$slambda_0(this));
   }
-  i11() {
+  a11() {
     if (!this.sw_1)
       return Unit_instance;
     this.sw_1 = false;
@@ -563,19 +527,19 @@ class PetBrain {
     else {
       tmp0_safe_receiver.th();
     }
-    this.k10().j11();
+    this.j10().b11();
     if (this.lw_1 == null) {
       this.nw_1.ut(PetAction_SIT_getInstance());
     } else if (this.nw_1.st().equals(PetAction_AWAY_getInstance()))
-      this.tw_1 = coerceAtLeast(this.tw_1, this.qw_1.k11());
+      this.tw_1 = coerceAtLeast(this.tw_1, this.qw_1.c11());
     else {
       vanish(this, this.lw_1);
     }
   }
-  l11(event) {
+  d11(event) {
     var action = this.nw_1.st();
     if (event.equals(PetEvent_LET_GO_getInstance()))
-      return this.k10().j11();
+      return this.j10().b11();
     if (this.lw_1 == null) {
       if (event.equals(PetEvent_TAP_getInstance())) {
         tapped(this);
@@ -614,7 +578,7 @@ class PetBrain {
           tmp1_safe_receiver.th();
         }
 
-        this.k10().j11();
+        this.j10().b11();
         this.uw_1 = false;
         this.nw_1.ut(PetAction_HELD_getInstance());
         break;
@@ -640,8 +604,8 @@ class PetBrain {
         break;
     }
   }
-  m11(nature) {
-    var tmp0_elvis_lhs = this.mw_1.n11(nature);
+  e11(nature) {
+    var tmp0_elvis_lhs = this.mw_1.f11(nature);
     var tmp;
     if (tmp0_elvis_lhs == null) {
       return Unit_instance;
@@ -653,201 +617,141 @@ class PetBrain {
       var tmp_0 = this;
       var tmp0 = this.tw_1;
       // Inline function 'kotlin.comparisons.minOf' call
-      var b = this.qw_1.uz();
+      var b = this.qw_1.tz();
       tmp_0.tw_1 = tmp0 <= b ? tmp0 : b;
     } else if (this.sw_1 && canReact(this, this.nw_1.st())) {
       interrupt(this, PetBrain$become$slambda_0(this, shows));
     }
   }
-  o11(by) {
-    if (this.lw_1 == null || this.ow_1 == null || !this.sw_1 || !canReact(this, this.nw_1.st()))
-      return null;
-    if (_get_isTogether__31ygzr(this) || this.nw_1.st().equals(PetAction_AWAY_getInstance()) || this.lw_1.jt().gt_1)
-      return null;
-    var tmp0_elvis_lhs = this.lw_1.bt();
-    var tmp;
-    if (tmp0_elvis_lhs == null) {
-      return null;
-    } else {
-      tmp = tmp0_elvis_lhs;
-    }
-    var spot = tmp;
-    var tmp1_elvis_lhs = this.mw_1.p11(by, spot, this.lw_1.jt(), this.lw_1.vt(), this.nw_1.cu());
-    var tmp_0;
-    if (tmp1_elvis_lhs == null) {
-      return null;
-    } else {
-      tmp_0 = tmp1_elvis_lhs;
-    }
-    var plan = tmp_0;
-    interrupt(this, PetBrain$greeted$slambda_0(this, plan, by));
-    return plan;
-  }
-  q11(other) {
-    if (!this.sw_1)
-      return Unit_instance;
-    var tmp;
-    var tmp0_safe_receiver = this.ow_1;
-    if ((tmp0_safe_receiver == null ? null : tmp0_safe_receiver.dz_1) === other) {
-      tmp = _get_isTogether__31ygzr(this);
-    } else {
-      tmp = false;
-    }
-    if (tmp) {
-      interrupt(this, PetBrain$leftBy$slambda_1(this));
-    } else {
-      if (isJealous(this)) {
-        interrupt(this, PetBrain$leftBy$slambda_2(this));
-      }
-    }
-  }
-  ey() {
-    var tmp0_safe_receiver = this.ow_1;
-    var tmp;
-    if (tmp0_safe_receiver == null) {
-      tmp = null;
-    } else {
-      // Inline function 'kotlin.takeIf' call
-      var tmp_0;
-      if (tmp0_safe_receiver.r11()) {
-        tmp_0 = tmp0_safe_receiver;
-      } else {
-        tmp_0 = null;
-      }
-      tmp = tmp_0;
-    }
-    var tmp1_safe_receiver = tmp;
-    return tmp1_safe_receiver == null ? null : tmp1_safe_receiver.dz_1;
-  }
 }
 class Part {
   constructor($outer, plan, act, other, hosting, ledge) {
-    this.e12_1 = $outer;
-    this.s11_1 = plan;
-    this.t11_1 = act;
-    this.u11_1 = other;
-    this.v11_1 = hosting;
-    this.w11_1 = ledge;
-    this.x11_1 = this.v11_1 ? this.t11_1.n12_1 : this.t11_1.o12_1;
-    this.y11_1 = this.v11_1 ? this.t11_1.o12_1 : this.t11_1.n12_1;
-    this.z11_1 = this.v11_1 === this.t11_1.i12_1;
-    this.a12_1 = add(this.t11_1.k12_1, this.t11_1.l12_1);
-    this.b12_1 = this.y11_1.f12_1 < this.x11_1.f12_1 ? -1.0 : 1.0;
-    this.c12_1 = abs(this.y11_1.f12_1 - this.x11_1.f12_1 | 0);
+    this.s11_1 = $outer;
+    this.g11_1 = plan;
+    this.h11_1 = act;
+    this.i11_1 = other;
+    this.j11_1 = hosting;
+    this.k11_1 = ledge;
+    this.l11_1 = this.j11_1 ? this.h11_1.b12_1 : this.h11_1.c12_1;
+    this.m11_1 = this.j11_1 ? this.h11_1.c12_1 : this.h11_1.b12_1;
+    this.n11_1 = this.j11_1 === this.h11_1.w11_1;
+    this.o11_1 = add(this.h11_1.y11_1, this.h11_1.z11_1);
+    this.p11_1 = this.m11_1.t11_1 < this.l11_1.t11_1 ? -1.0 : 1.0;
+    this.q11_1 = abs(this.m11_1.t11_1 - this.l11_1.t11_1 | 0);
     var tmp = this;
     var tmp_0 = touch(this);
     var tmp_1 = friendsNose(this);
-    var tmp_2 = this.u11_1.i13_1 / _get_unit__deux53(this.e12_1);
+    var tmp_2 = this.i11_1.w12_1 / _get_unit__deux53(this.s11_1);
     // Inline function 'kotlin.Long.div' call
-    var this_0 = this.t11_1.m12_1;
+    var this_0 = this.h11_1.a12_1;
     var tmp_3 = toNumber(this_0) / 1000.0;
     // Inline function 'kotlin.Long.div' call
-    var this_1 = this.t11_1.p12_1;
+    var this_1 = this.h11_1.d12_1;
     var tmp$ret$1 = toNumber(this_1) / 1000.0;
-    tmp.d12_1 = new PetDuet(this.t11_1.h12_1, this.z11_1, this.t11_1.j12_1, tmp_0, tmp_1, tmp_2, VOID, tmp_3, tmp$ret$1);
+    tmp.r11_1 = new PetDuet(this.h11_1.v11_1, this.n11_1, this.h11_1.x11_1, tmp_0, tmp_1, tmp_2, VOID, tmp_3, tmp$ret$1);
   }
-  *o13($completion) {
-    if (this.v11_1 && this.t11_1.h12_1.r13_1.equals(PetManner_ASLEEP_getInstance()) && this.e12_1.az_1.cu())
+  *d13($completion) {
+    if (this.j11_1 && this.h11_1.v11_1.g13_1.equals(PetManner_ASLEEP_getInstance()) && this.s11_1.zy_1.cu())
       return yield* /*#__NOINLINE__*/sleepOn(this, $completion);
-    if (this.t11_1.l12_1 > 0n)
+    if (this.h11_1.z11_1 > 0n)
       yield* /*#__NOINLINE__*/getReady(this, $completion);
-    switch (this.t11_1.h12_1.g3_1) {
+    switch (this.h11_1.v11_1.g3_1) {
       case 8:
         yield* /*#__NOINLINE__*/chase(this, $completion);
         break;
       case 9:
       case 10:
-        if (this.z11_1 || this.t11_1.h12_1.equals(PetMeeting_SHOWDOWN_getInstance()))
+        if (this.n11_1 || this.h11_1.v11_1.equals(PetMeeting_SHOWDOWN_getInstance()))
           yield* /*#__NOINLINE__*/jumpAt(this, $completion);
         else
-          yield* /*#__NOINLINE__*/show(this, this.t11_1.c13(), VOID, $completion);
+          yield* /*#__NOINLINE__*/show(this, this.h11_1.q12(), VOID, $completion);
         break;
       case 13:
-        if (this.z11_1)
+        if (this.n11_1)
           yield* /*#__NOINLINE__*/jumpOver(this, $completion);
         else {
           // Inline function 'kotlin.Long.plus' call
-          var this_0 = add(this.a12_1, this.t11_1.p12_1);
+          var this_0 = add(this.o11_1, this.h11_1.d12_1);
           var tmp$ret$0 = add(this_0, fromInt(350));
           yield* /*#__NOINLINE__*/show(this, tmp$ret$0, VOID, $completion);
         }
 
         break;
       case 37:
-        if (this.z11_1)
+        if (this.n11_1)
           yield* /*#__NOINLINE__*/rubAlong(this, $completion);
         else
-          yield* /*#__NOINLINE__*/show(this, add(this.a12_1, this.t11_1.p12_1), VOID, $completion);
+          yield* /*#__NOINLINE__*/show(this, add(this.o11_1, this.h11_1.d12_1), VOID, $completion);
         break;
       case 39:
-        yield* this.e12_1.az_1.xt(PetAction_SLEEP_getInstance(), this.t11_1.m12_1, this.b12_1, $completion);
+        yield* this.s11_1.zy_1.xt(PetAction_SLEEP_getInstance(), this.h11_1.a12_1, this.p11_1, $completion);
         break;
       case 47:
         // Inline function 'kotlin.Long.plus' call
 
-        var this_1 = this.a12_1;
+        var this_1 = this.o11_1;
         var tmp$ret$1 = add(this_1, fromInt(1900));
         yield* /*#__NOINLINE__*/show(this, tmp$ret$1, VOID, $completion);
         var tmp = PetAction_SLEEP_getInstance();
         // Inline function 'kotlin.Long.minus' call
 
-        var this_2 = this.t11_1.m12_1;
+        var this_2 = this.h11_1.a12_1;
         var tmp$ret$2 = subtract(this_2, fromInt(1900));
-        yield* this.e12_1.az_1.xt(tmp, tmp$ret$2, this.b12_1, $completion);
+        yield* this.s11_1.zy_1.xt(tmp, tmp$ret$2, this.p11_1, $completion);
         break;
       case 40:
-        if (this.z11_1)
-          yield* /*#__NOINLINE__*/show(this, this.t11_1.c13(), VOID, $completion);
+        if (this.n11_1)
+          yield* /*#__NOINLINE__*/show(this, this.h11_1.q12(), VOID, $completion);
         else
           yield* /*#__NOINLINE__*/backOff(this, $completion);
         break;
       case 41:
-        if (this.z11_1)
-          yield* /*#__NOINLINE__*/show(this, this.t11_1.c13(), VOID, $completion);
+        if (this.n11_1)
+          yield* /*#__NOINLINE__*/show(this, this.h11_1.q12(), VOID, $completion);
         else
           yield* /*#__NOINLINE__*/dodge(this, $completion);
         break;
       case 44:
-        if (this.z11_1)
-          yield* moveAway(this.e12_1, -this.b12_1, PetAction_RUN_getInstance(), 20.0, $completion);
+        if (this.n11_1)
+          yield* moveAway(this.s11_1, -this.p11_1, PetAction_RUN_getInstance(), 20.0, $completion);
         else
-          yield* this.e12_1.az_1.xt(PetAction_LOOK_getInstance(), this.t11_1.m12_1, this.b12_1, $completion);
+          yield* this.s11_1.zy_1.xt(PetAction_LOOK_getInstance(), this.h11_1.a12_1, this.p11_1, $completion);
         break;
       default:
-        yield* /*#__NOINLINE__*/show(this, this.t11_1.c13(), VOID, $completion);
+        yield* /*#__NOINLINE__*/show(this, this.h11_1.q12(), VOID, $completion);
         break;
     }
-    if (this.e12_1.bz_1.vt() < add(this.s11_1.q12_1, this.t11_1.c13()))
+    if (this.s11_1.az_1.vt() < add(this.g11_1.e12_1, this.h11_1.q12()))
       yield* /*#__NOINLINE__*/attend(this, $completion);
     return Unit_instance;
   }
 }
 class Companion {
   constructor() {
-    this.z13_1 = 4;
-    this.a14_1 = 0.15;
+    this.o13_1 = 4;
+    this.p13_1 = 0.15;
   }
 }
 class PetCompany {
   constructor(actor, body, mind) {
-    this.az_1 = actor;
-    this.bz_1 = body;
-    this.cz_1 = mind;
+    this.zy_1 = actor;
+    this.az_1 = body;
+    this.bz_1 = mind;
+    this.cz_1 = null;
     this.dz_1 = null;
-    this.ez_1 = null;
   }
-  r11() {
-    return !(this.ez_1 == null);
+  q13() {
+    return !(this.dz_1 == null);
   }
-  *gz(step, $completion) {
-    var to = step.b14_1;
+  *fz(step, $completion) {
+    var to = step.r13_1;
     // Inline function 'kotlin.repeat' call
     var inductionVariable = 0;
     if (inductionVariable < 2)
       do {
         var index = inductionVariable;
         inductionVariable = inductionVariable + 1 | 0;
-        var tmp0_elvis_lhs = this.bz_1.bt();
+        var tmp0_elvis_lhs = this.az_1.bt();
         var tmp;
         if (tmp0_elvis_lhs == null) {
           return Unit_instance;
@@ -855,11 +759,11 @@ class PetCompany {
           tmp = tmp0_elvis_lhs;
         }
         var far = abs(tmp.qt_1 - to.qt_1 | 0) / _get_unit__deux53(this);
-        var areFriends = this.cz_1.d14(step.c14_1) >= 4;
-        var hurries = far > 1.5 && areFriends && this.cz_1.oz(this.cz_1.rx_1.e14_1);
+        var areFriends = this.bz_1.t13(step.s13_1) >= 4;
+        var hurries = far > 1.5 && areFriends && this.bz_1.nz(this.bz_1.rx_1.u13_1);
         if (far > 0.12)
-          yield* this.az_1.lv(to, hurries ? PetAction_RUN_getInstance() : PetAction_WALK_getInstance(), VOID, $completion);
-        var tmp1_elvis_lhs = this.bz_1.bt();
+          yield* this.zy_1.lv(to, hurries ? PetAction_RUN_getInstance() : PetAction_WALK_getInstance(), VOID, $completion);
+        var tmp1_elvis_lhs = this.az_1.bt();
         var tmp_0;
         if (tmp1_elvis_lhs == null) {
           return Unit_instance;
@@ -868,14 +772,14 @@ class PetCompany {
         }
         var here = tmp_0;
         // Inline function 'kotlin.collections.find' call
-        var tmp0 = this.bz_1.jt().it_1;
+        var tmp0 = this.az_1.jt().it_1;
         var tmp$ret$3;
         $l$block: {
           // Inline function 'kotlin.collections.firstOrNull' call
           var _iterator__ex2g4s = tmp0.i1();
           while (_iterator__ex2g4s.j1()) {
             var element = _iterator__ex2g4s.k1();
-            if (element.e13_1 === step.c14_1.e13_1 && element.h13_1 === here.pt_1.sz_1) {
+            if (element.s12_1 === step.s13_1.s12_1 && element.v12_1 === here.pt_1.rz_1) {
               tmp$ret$3 = element;
               break $l$block;
             }
@@ -890,7 +794,7 @@ class PetCompany {
           tmp_1 = tmp2_elvis_lhs;
         }
         var other = tmp_1;
-        var tmp3_elvis_lhs = this.cz_1.mx_1.i14(other, here, this.bz_1.jt());
+        var tmp3_elvis_lhs = this.bz_1.mx_1.y13(other, here, this.az_1.jt());
         var tmp_2;
         if (tmp3_elvis_lhs == null) {
           return Unit_instance;
@@ -904,16 +808,16 @@ class PetCompany {
        while (inductionVariable < 2);
     return Unit_instance;
   }
-  *fz(who, $completion) {
+  *ez(who, $completion) {
     // Inline function 'kotlin.collections.find' call
-    var tmp0 = this.bz_1.jt().it_1;
+    var tmp0 = this.az_1.jt().it_1;
     var tmp$ret$1;
     $l$block: {
       // Inline function 'kotlin.collections.firstOrNull' call
       var _iterator__ex2g4s = tmp0.i1();
       while (_iterator__ex2g4s.j1()) {
         var element = _iterator__ex2g4s.k1();
-        if (element.e13_1 === who.e13_1) {
+        if (element.s12_1 === who.s12_1) {
           tmp$ret$1 = element;
           break $l$block;
         }
@@ -930,15 +834,15 @@ class PetCompany {
     yield* /*#__NOINLINE__*/greet(this, tmp, $completion);
     return Unit_instance;
   }
-  *y10(plan, other, hosting, $completion) {
-    this.dz_1 = other.e13_1;
-    this.ez_1 = plan;
-    this.cz_1.ox_1.n14(plan);
+  *a13(plan, other, hosting, $completion) {
+    this.cz_1 = other.s12_1;
+    this.dz_1 = plan;
+    this.bz_1.ox_1.d14(plan);
     try {
-      var _iterator__ex2g4s = plan.r12_1.i1();
+      var _iterator__ex2g4s = plan.f12_1.i1();
       while (_iterator__ex2g4s.j1()) {
         var act = _iterator__ex2g4s.k1();
-        var tmp0_safe_receiver = this.bz_1.bt();
+        var tmp0_safe_receiver = this.az_1.bt();
         var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.pt_1;
         var tmp;
         if (tmp1_elvis_lhs == null) {
@@ -946,11 +850,11 @@ class PetCompany {
         } else {
           tmp = tmp1_elvis_lhs;
         }
-        yield* (new Part(this, plan, act, other, hosting, tmp)).o13($completion);
+        yield* (new Part(this, plan, act, other, hosting, tmp)).d13($completion);
       }
     }finally {
-      if (this.ez_1 === plan)
-        this.ez_1 = null;
+      if (this.dz_1 === plan)
+        this.dz_1 = null;
     }
     return Unit_instance;
   }
@@ -975,20 +879,20 @@ class PetCuddle {
     if (this.cx_1 < 600n)
       return Unit_instance;
     this.cx_1 = 0n;
-    this.zw_1.a15();
+    this.zw_1.q14();
     enjoy(this, 0.1);
   }
   gx(at, app) {
     this.bx_1 = true;
-    this.zw_1.b15(at, app);
+    this.zw_1.r14(at, app);
   }
-  *m10(first, $completion) {
+  *l10(first, $completion) {
     var tmp = this;
     // Inline function 'kotlinx.coroutines.currentCoroutineContext' call
     // Inline function 'kotlin.js.getCoroutineContext' call
     tmp.ax_1 = $completion.u9().ga(Key_instance);
     this.cx_1 = 0n;
-    this.yw_1.g10_1 = 0.1;
+    this.yw_1.f10_1 = 0.1;
     var answer = first;
     var asked = 0;
     while (!(answer == null)) {
@@ -1001,11 +905,11 @@ class PetCuddle {
         if (this.ww_1.cu()) {
           tmp_1 = null;
         } else {
-          var tmp_2 = this.yw_1.g10_1;
+          var tmp_2 = this.yw_1.f10_1;
           var tmp_3 = this.ww_1.pu();
           var _unary__edvuaz = asked;
           asked = _unary__edvuaz + 1 | 0;
-          tmp_1 = this.zw_1.c15(tmp_2, tmp_3, _unary__edvuaz);
+          tmp_1 = this.zw_1.s14(tmp_2, tmp_3, _unary__edvuaz);
         }
         tmp_0 = tmp_1;
       } else {
@@ -1014,12 +918,12 @@ class PetCuddle {
       answer = tmp_0;
     }
     this.ax_1 = null;
+    this.yw_1.f10_1 = 0.0;
     this.yw_1.g10_1 = 0.0;
-    this.yw_1.h10_1 = 0.0;
     if (this.ww_1.cu()) {
       do
         yield* this.ww_1.ru(9000n, $completion);
-      while (this.yw_1.d10_1);
+      while (this.yw_1.c10_1);
     }
     return Unit_instance;
   }
@@ -1029,23 +933,23 @@ class PetPart {
   constructor(doing, until) {
     doing = doing === VOID ? PetDoing_RESTING_getInstance() : doing;
     until = until === VOID ? 1440 : until;
-    this.d15_1 = doing;
-    this.e15_1 = until;
+    this.t14_1 = doing;
+    this.u14_1 = until;
   }
-  f15(doing, until) {
+  v14(doing, until) {
     return new PetPart(doing, until);
   }
-  g15(doing, until, $super) {
-    doing = doing === VOID ? this.d15_1 : doing;
-    until = until === VOID ? this.e15_1 : until;
-    return $super === VOID ? this.f15(doing, until) : $super.f15.call(this, doing, until);
+  w14(doing, until, $super) {
+    doing = doing === VOID ? this.t14_1 : doing;
+    until = until === VOID ? this.u14_1 : until;
+    return $super === VOID ? this.v14(doing, until) : $super.v14.call(this, doing, until);
   }
   toString() {
-    return 'PetPart(doing=' + this.d15_1.toString() + ', until=' + this.e15_1 + ')';
+    return 'PetPart(doing=' + this.t14_1.toString() + ', until=' + this.u14_1 + ')';
   }
   hashCode() {
-    var result = this.d15_1.hashCode();
-    result = imul(result, 31) + this.e15_1 | 0;
+    var result = this.t14_1.hashCode();
+    result = imul(result, 31) + this.u14_1 | 0;
     return result;
   }
   equals(other) {
@@ -1053,18 +957,18 @@ class PetPart {
       return true;
     if (!(other instanceof PetPart))
       return false;
-    if (!this.d15_1.equals(other.d15_1))
+    if (!this.t14_1.equals(other.t14_1))
       return false;
-    if (!(this.e15_1 === other.e15_1))
+    if (!(this.u14_1 === other.u14_1))
       return false;
     return true;
   }
 }
 class Companion_0 {
-  h15() {
-    var time = System_instance.i15();
+  x14() {
+    var time = System_instance.y14();
     // Inline function 'kotlin.Long.plus' call
-    var other = Companion_getInstance_15().k15().l15(time);
+    var other = Companion_getInstance_15().a15().b15(time);
     // Inline function 'kotlin.Long.div' call
     var this_0 = add(time, fromInt(other));
     var minutes = divide(this_0, fromInt(60000));
@@ -1078,15 +982,15 @@ class Companion_0 {
 }
 class PetMoment {
   constructor(day, minute) {
-    this.m15_1 = day;
-    this.n15_1 = minute;
+    this.c15_1 = day;
+    this.d15_1 = minute;
   }
   toString() {
-    return 'PetMoment(day=' + this.m15_1 + ', minute=' + this.n15_1 + ')';
+    return 'PetMoment(day=' + this.c15_1 + ', minute=' + this.d15_1 + ')';
   }
   hashCode() {
-    var result = this.m15_1;
-    result = imul(result, 31) + this.n15_1 | 0;
+    var result = this.c15_1;
+    result = imul(result, 31) + this.d15_1 | 0;
     return result;
   }
   equals(other) {
@@ -1094,28 +998,28 @@ class PetMoment {
       return true;
     if (!(other instanceof PetMoment))
       return false;
-    if (!(this.m15_1 === other.m15_1))
+    if (!(this.c15_1 === other.c15_1))
       return false;
-    if (!(this.n15_1 === other.n15_1))
+    if (!(this.d15_1 === other.d15_1))
       return false;
     return true;
   }
 }
 class PetDay {
   constructor(id, kind) {
-    this.o15_1 = id;
-    this.p15_1 = kind;
-    this.q15_1 = Random(this.o15_1).ue() * 2 - 1;
+    this.e15_1 = id;
+    this.f15_1 = kind;
+    this.g15_1 = Random(this.e15_1).ue() * 2 - 1;
   }
-  r15(moment, nature) {
-    var tmp0 = parts(this, moment.m15_1, nature);
+  h15(moment, nature) {
+    var tmp0 = parts(this, moment.c15_1, nature);
     var tmp$ret$0;
     $l$block: {
       // Inline function 'kotlin.collections.first' call
       var _iterator__ex2g4s = tmp0.i1();
       while (_iterator__ex2g4s.j1()) {
         var element = _iterator__ex2g4s.k1();
-        if (element.e15_1 > moment.n15_1) {
+        if (element.u14_1 > moment.d15_1) {
           tmp$ret$0 = element;
           break $l$block;
         }
@@ -1123,26 +1027,26 @@ class PetDay {
       throw NoSuchElementException.b1('Collection contains no element matching the predicate.');
     }
     var part = tmp$ret$0;
-    if (part.e15_1 < 1440)
+    if (part.u14_1 < 1440)
       return part;
-    var next = first(parts(this, moment.m15_1 + 1 | 0, nature));
-    return next.d15_1.equals(part.d15_1) ? part.g15(VOID, 1440 + next.e15_1 | 0) : part;
+    var next = first(parts(this, moment.c15_1 + 1 | 0, nature));
+    return next.t14_1.equals(part.t14_1) ? part.w14(VOID, 1440 + next.u14_1 | 0) : part;
   }
 }
 class Touched extends Enum {}
 class Companion_1 {
   constructor() {
-    this.s15_1 = -9223372036854775808n;
+    this.i15_1 = -9223372036854775808n;
   }
-  v15(across, up) {
+  l15(across, up) {
     return shiftLeft(fromInt(toRawBits(across)), 32) | fromInt(toRawBits(up)) & 4294967295n;
   }
-  t15(place) {
+  j15(place) {
     // Inline function 'kotlin.fromBits' call
     var bits = convertToInt(shiftRight(place, 32));
     return floatFromBits(bits);
   }
-  u15(place) {
+  k15(place) {
     // Inline function 'kotlin.fromBits' call
     var bits = convertToInt(place);
     return floatFromBits(bits);
@@ -1150,35 +1054,35 @@ class Companion_1 {
 }
 class PetHand {
   constructor() {
-    this.c10_1 = 0;
-    this.d10_1 = false;
-    this.e10_1 = Touched_HEAD_getInstance();
+    this.b10_1 = 0;
+    this.c10_1 = false;
+    this.d10_1 = Touched_HEAD_getInstance();
+    this.e10_1 = 0.0;
     this.f10_1 = 0.0;
     this.g10_1 = 0.0;
-    this.h10_1 = 0.0;
+    this.h10_1 = -9223372036854775808n;
     this.i10_1 = -9223372036854775808n;
-    this.j10_1 = -9223372036854775808n;
   }
-  w15(at) {
-    this.x15(at);
+  m15(at) {
+    this.n15(at);
     if (at == null)
-      this.f10_1 = (this.c10_1 % 2 | 0) === 0 ? 0.6 : -0.6;
-    this.c10_1 = this.c10_1 + 1 | 0;
+      this.e10_1 = (this.b10_1 % 2 | 0) === 0 ? 0.6 : -0.6;
+    this.b10_1 = this.b10_1 + 1 | 0;
   }
-  y15() {
-    this.d10_1 = true;
+  o15() {
+    this.c10_1 = true;
   }
-  x15(at) {
-    this.e10_1 = partAt(this, at);
-    if (!(at == null) && !(this.i10_1 === -9223372036854775808n))
-      this.f10_1 = coerceIn((at.nv_1 - Companion_instance_2.t15(this.i10_1)) / 0.14, -1.0, 1.0);
+  n15(at) {
+    this.d10_1 = partAt(this, at);
+    if (!(at == null) && !(this.h10_1 === -9223372036854775808n))
+      this.e10_1 = coerceIn((at.nv_1 - Companion_instance_2.j15(this.h10_1)) / 0.14, -1.0, 1.0);
   }
-  j11() {
-    this.d10_1 = false;
+  b11() {
+    this.c10_1 = false;
   }
-  z15(headAcross, headUp, rearAcross, rearUp) {
-    this.i10_1 = Companion_instance_2.v15(headAcross, headUp);
-    this.j10_1 = Companion_instance_2.v15(rearAcross, rearUp);
+  p15(headAcross, headUp, rearAcross, rearUp) {
+    this.h10_1 = Companion_instance_2.l15(headAcross, headUp);
+    this.i10_1 = Companion_instance_2.l15(rearAcross, rearUp);
   }
 }
 class PetKind extends Enum {
@@ -1194,23 +1098,23 @@ class PetKind extends Enum {
     this.hv_1 = jumps;
     this.iv_1 = climbs;
   }
-  a16() {
+  q15() {
     return this.equals(PetKind_RABBIT_getInstance()) || this.equals(PetKind_GUINEA_PIG_getInstance());
   }
   l1() {
     return this.av_1 / 52.0;
   }
-  b16() {
+  r15() {
     return 16.0 / this.l1();
   }
-  c16(action, way) {
+  s15(action, way) {
     return action.equals(PetAction_RUN_getInstance()) ? this.ev_1 : way.nv_1 > (this.equals(PetKind_DOG_getInstance()) ? 1.6 : 2.4) ? this.dv_1 : this.cv_1;
   }
   jv(action, way) {
     var tmp;
     switch (action.g3_1) {
       case 18:
-        tmp = (new PetJump(way, this.b16())).i16_1;
+        tmp = (new PetJump(way, this.r15())).y15_1;
         break;
       case 13:
         // Inline function 'kotlin.math.abs' call
@@ -1220,7 +1124,7 @@ class PetKind extends Enum {
         tmp = numberToLong(320 + 950 * tmp$ret$0);
         break;
       default:
-        tmp = (new PetStride(this.c16(action, way), way.nv_1)).o16_1;
+        tmp = (new PetStride(this.s15(action, way), way.nv_1)).e16_1;
         break;
     }
     return tmp;
@@ -1232,15 +1136,15 @@ class PetRole {
   constructor(turn, stance) {
     turn = turn === VOID ? 80.0 : turn;
     stance = stance === VOID ? PetStance_STANDS_getInstance() : stance;
-    this.p16_1 = turn;
-    this.q16_1 = stance;
+    this.f16_1 = turn;
+    this.g16_1 = stance;
   }
   toString() {
-    return 'PetRole(turn=' + this.p16_1 + ', stance=' + this.q16_1.toString() + ')';
+    return 'PetRole(turn=' + this.f16_1 + ', stance=' + this.g16_1.toString() + ')';
   }
   hashCode() {
-    var result = getNumberHashCode(this.p16_1);
-    result = imul(result, 31) + this.q16_1.hashCode() | 0;
+    var result = getNumberHashCode(this.f16_1);
+    result = imul(result, 31) + this.g16_1.hashCode() | 0;
     return result;
   }
   equals(other) {
@@ -1248,9 +1152,9 @@ class PetRole {
       return true;
     if (!(other instanceof PetRole))
       return false;
-    if (!equals(this.p16_1, other.p16_1))
+    if (!equals(this.f16_1, other.f16_1))
       return false;
-    if (!this.q16_1.equals(other.q16_1))
+    if (!this.g16_1.equals(other.g16_1))
       return false;
     return true;
   }
@@ -1262,20 +1166,20 @@ class PetMeeting extends Enum {
     other = other === VOID ? leader : other;
     carries = carries === VOID ? false : carries;
     super(name, ordinal);
-    this.r13_1 = manner;
-    this.s13_1 = millis;
-    this.t13_1 = gap;
-    this.u13_1 = lively;
-    this.v13_1 = friends;
-    this.w13_1 = leader;
-    this.x13_1 = other;
-    this.y13_1 = carries;
+    this.g13_1 = manner;
+    this.h13_1 = millis;
+    this.i13_1 = gap;
+    this.j13_1 = lively;
+    this.k13_1 = friends;
+    this.l13_1 = leader;
+    this.m13_1 = other;
+    this.n13_1 = carries;
   }
-  r16(leader, other) {
+  h16(leader, other) {
     var size = leader.l1() / other.l1();
     switch (this.g3_1) {
       case 14:
-        return !leader.a16() && !other.a16();
+        return !leader.q15() && !other.q15();
       case 22:
         return !leader.equals(PetKind_RABBIT_getInstance()) && !other.equals(PetKind_RABBIT_getInstance());
       case 36:
@@ -1283,7 +1187,7 @@ class PetMeeting extends Enum {
       case 34:
         return 0.9 <= size ? size <= 2.3 : false;
       case 12:
-        return !leader.a16() && (0.6 <= size ? size <= 1.6 : false);
+        return !leader.q15() && (0.6 <= size ? size <= 1.6 : false);
       case 35:
         return 0.6 <= size ? size <= 1.2 : false;
       case 30:
@@ -1294,11 +1198,11 @@ class PetMeeting extends Enum {
         return true;
     }
   }
-  s16(host, unit, visitor, visitorUnit) {
-    var nose = this.r13_1.equals(PetManner_ASLEEP_getInstance()) && !host.a16() ? 0.36 : host.fv_1.nv_1;
+  i16(host, unit, visitor, visitorUnit) {
+    var nose = this.g13_1.equals(PetManner_ASLEEP_getInstance()) && !host.q15() ? 0.36 : host.fv_1.nv_1;
     var noses = nose * unit + visitor.fv_1.nv_1 * visitorUnit;
     var sides = host.gv_1 * unit + visitor.gv_1 * visitorUnit;
-    return sides + (noses - sides) * this.t13_1;
+    return sides + (noses - sides) * this.i13_1;
   }
 }
 class PetDuet {
@@ -1311,47 +1215,47 @@ class PetDuet {
     from = from === VOID ? 0.0 : from;
     seconds = seconds === VOID ? 0.0 : seconds;
     moment = moment === VOID ? 0.0 : moment;
-    this.s12_1 = meeting;
-    this.t12_1 = leads;
-    this.u12_1 = seed;
-    this.v12_1 = touch;
-    this.w12_1 = friend;
-    this.x12_1 = size;
-    this.y12_1 = from;
-    this.z12_1 = seconds;
-    this.a13_1 = moment;
+    this.g12_1 = meeting;
+    this.h12_1 = leads;
+    this.i12_1 = seed;
+    this.j12_1 = touch;
+    this.k12_1 = friend;
+    this.l12_1 = size;
+    this.m12_1 = from;
+    this.n12_1 = seconds;
+    this.o12_1 = moment;
   }
-  t16() {
-    return this.t12_1 ? this.s12_1.w13_1 : this.s12_1.x13_1;
+  j16() {
+    return this.h12_1 ? this.g12_1.l13_1 : this.g12_1.m13_1;
   }
-  u16(meeting, leads, seed, touch, friend, size, from, seconds, moment) {
+  k16(meeting, leads, seed, touch, friend, size, from, seconds, moment) {
     return new PetDuet(meeting, leads, seed, touch, friend, size, from, seconds, moment);
   }
-  b13(meeting, leads, seed, touch, friend, size, from, seconds, moment, $super) {
-    meeting = meeting === VOID ? this.s12_1 : meeting;
-    leads = leads === VOID ? this.t12_1 : leads;
-    seed = seed === VOID ? this.u12_1 : seed;
-    touch = touch === VOID ? this.v12_1 : touch;
-    friend = friend === VOID ? this.w12_1 : friend;
-    size = size === VOID ? this.x12_1 : size;
-    from = from === VOID ? this.y12_1 : from;
-    seconds = seconds === VOID ? this.z12_1 : seconds;
-    moment = moment === VOID ? this.a13_1 : moment;
-    return $super === VOID ? this.u16(meeting, leads, seed, touch, friend, size, from, seconds, moment) : $super.u16.call(this, meeting, leads, seed, touch, friend, size, from, seconds, moment);
+  p12(meeting, leads, seed, touch, friend, size, from, seconds, moment, $super) {
+    meeting = meeting === VOID ? this.g12_1 : meeting;
+    leads = leads === VOID ? this.h12_1 : leads;
+    seed = seed === VOID ? this.i12_1 : seed;
+    touch = touch === VOID ? this.j12_1 : touch;
+    friend = friend === VOID ? this.k12_1 : friend;
+    size = size === VOID ? this.l12_1 : size;
+    from = from === VOID ? this.m12_1 : from;
+    seconds = seconds === VOID ? this.n12_1 : seconds;
+    moment = moment === VOID ? this.o12_1 : moment;
+    return $super === VOID ? this.k16(meeting, leads, seed, touch, friend, size, from, seconds, moment) : $super.k16.call(this, meeting, leads, seed, touch, friend, size, from, seconds, moment);
   }
   toString() {
-    return 'PetDuet(meeting=' + this.s12_1.toString() + ', leads=' + this.t12_1 + ', seed=' + this.u12_1 + ', touch=' + this.v12_1.toString() + ', friend=' + this.w12_1.toString() + ', size=' + this.x12_1 + ', from=' + this.y12_1 + ', seconds=' + this.z12_1 + ', moment=' + this.a13_1 + ')';
+    return 'PetDuet(meeting=' + this.g12_1.toString() + ', leads=' + this.h12_1 + ', seed=' + this.i12_1 + ', touch=' + this.j12_1.toString() + ', friend=' + this.k12_1.toString() + ', size=' + this.l12_1 + ', from=' + this.m12_1 + ', seconds=' + this.n12_1 + ', moment=' + this.o12_1 + ')';
   }
   hashCode() {
-    var result = this.s12_1.hashCode();
-    result = imul(result, 31) + getBooleanHashCode(this.t12_1) | 0;
-    result = imul(result, 31) + this.u12_1 | 0;
-    result = imul(result, 31) + this.v12_1.hashCode() | 0;
-    result = imul(result, 31) + this.w12_1.hashCode() | 0;
-    result = imul(result, 31) + getNumberHashCode(this.x12_1) | 0;
-    result = imul(result, 31) + getNumberHashCode(this.y12_1) | 0;
-    result = imul(result, 31) + getNumberHashCode(this.z12_1) | 0;
-    result = imul(result, 31) + getNumberHashCode(this.a13_1) | 0;
+    var result = this.g12_1.hashCode();
+    result = imul(result, 31) + getBooleanHashCode(this.h12_1) | 0;
+    result = imul(result, 31) + this.i12_1 | 0;
+    result = imul(result, 31) + this.j12_1.hashCode() | 0;
+    result = imul(result, 31) + this.k12_1.hashCode() | 0;
+    result = imul(result, 31) + getNumberHashCode(this.l12_1) | 0;
+    result = imul(result, 31) + getNumberHashCode(this.m12_1) | 0;
+    result = imul(result, 31) + getNumberHashCode(this.n12_1) | 0;
+    result = imul(result, 31) + getNumberHashCode(this.o12_1) | 0;
     return result;
   }
   equals(other) {
@@ -1359,23 +1263,23 @@ class PetDuet {
       return true;
     if (!(other instanceof PetDuet))
       return false;
-    if (!this.s12_1.equals(other.s12_1))
+    if (!this.g12_1.equals(other.g12_1))
       return false;
-    if (!(this.t12_1 === other.t12_1))
+    if (!(this.h12_1 === other.h12_1))
       return false;
-    if (!(this.u12_1 === other.u12_1))
+    if (!(this.i12_1 === other.i12_1))
       return false;
-    if (!this.v12_1.equals(other.v12_1))
+    if (!this.j12_1.equals(other.j12_1))
       return false;
-    if (!this.w12_1.equals(other.w12_1))
+    if (!this.k12_1.equals(other.k12_1))
       return false;
-    if (!equals(this.x12_1, other.x12_1))
+    if (!equals(this.l12_1, other.l12_1))
       return false;
-    if (!equals(this.y12_1, other.y12_1))
+    if (!equals(this.m12_1, other.m12_1))
       return false;
-    if (!equals(this.z12_1, other.z12_1))
+    if (!equals(this.n12_1, other.n12_1))
       return false;
-    if (!equals(this.a13_1, other.a13_1))
+    if (!equals(this.o12_1, other.o12_1))
       return false;
     return true;
   }
@@ -1386,35 +1290,35 @@ class PetMemory {
     likes = likes === VOID ? emptyMap() : likes;
     petted = petted === VOID ? 0 : petted;
     pettedOn = pettedOn === VOID ? 0 : pettedOn;
-    this.v16_1 = trust;
-    this.w16_1 = likes;
-    this.x16_1 = petted;
-    this.y16_1 = pettedOn;
+    this.l16_1 = trust;
+    this.m16_1 = likes;
+    this.n16_1 = petted;
+    this.o16_1 = pettedOn;
   }
-  z16(times, today) {
-    var before = this.y16_1 === today ? this.x16_1 : this.x16_1 % 10 | 0;
+  p16(times, today) {
+    var before = this.o16_1 === today ? this.n16_1 : this.n16_1 % 10 | 0;
     var now = coerceIn_0(before + times | 0, -30, 30);
     var steps = (now / 10 | 0) - (before / 10 | 0) | 0;
-    return this.a17(coerceIn(this.v16_1 + steps * 0.01, 0.0, 1.0), VOID, now, today);
+    return this.q16(coerceIn(this.l16_1 + steps * 0.01, 0.0, 1.0), VOID, now, today);
   }
-  b17(trust, likes, petted, pettedOn) {
+  r16(trust, likes, petted, pettedOn) {
     return new PetMemory(trust, likes, petted, pettedOn);
   }
-  a17(trust, likes, petted, pettedOn, $super) {
-    trust = trust === VOID ? this.v16_1 : trust;
-    likes = likes === VOID ? this.w16_1 : likes;
-    petted = petted === VOID ? this.x16_1 : petted;
-    pettedOn = pettedOn === VOID ? this.y16_1 : pettedOn;
-    return $super === VOID ? this.b17(trust, likes, petted, pettedOn) : $super.b17.call(this, trust, likes, petted, pettedOn);
+  q16(trust, likes, petted, pettedOn, $super) {
+    trust = trust === VOID ? this.l16_1 : trust;
+    likes = likes === VOID ? this.m16_1 : likes;
+    petted = petted === VOID ? this.n16_1 : petted;
+    pettedOn = pettedOn === VOID ? this.o16_1 : pettedOn;
+    return $super === VOID ? this.r16(trust, likes, petted, pettedOn) : $super.r16.call(this, trust, likes, petted, pettedOn);
   }
   toString() {
-    return 'PetMemory(trust=' + this.v16_1 + ', likes=' + toString(this.w16_1) + ', petted=' + this.x16_1 + ', pettedOn=' + this.y16_1 + ')';
+    return 'PetMemory(trust=' + this.l16_1 + ', likes=' + toString(this.m16_1) + ', petted=' + this.n16_1 + ', pettedOn=' + this.o16_1 + ')';
   }
   hashCode() {
-    var result = getNumberHashCode(this.v16_1);
-    result = imul(result, 31) + hashCode(this.w16_1) | 0;
-    result = imul(result, 31) + this.x16_1 | 0;
-    result = imul(result, 31) + this.y16_1 | 0;
+    var result = getNumberHashCode(this.l16_1);
+    result = imul(result, 31) + hashCode(this.m16_1) | 0;
+    result = imul(result, 31) + this.n16_1 | 0;
+    result = imul(result, 31) + this.o16_1 | 0;
     return result;
   }
   equals(other) {
@@ -1422,29 +1326,29 @@ class PetMemory {
       return true;
     if (!(other instanceof PetMemory))
       return false;
-    if (!equals(this.v16_1, other.v16_1))
+    if (!equals(this.l16_1, other.l16_1))
       return false;
-    if (!equals(this.w16_1, other.w16_1))
+    if (!equals(this.m16_1, other.m16_1))
       return false;
-    if (!(this.x16_1 === other.x16_1))
+    if (!(this.n16_1 === other.n16_1))
       return false;
-    if (!(this.y16_1 === other.y16_1))
+    if (!(this.o16_1 === other.o16_1))
       return false;
     return true;
   }
 }
 class sam$kotlin_Comparator$0 {
   constructor(function_0) {
-    this.d17_1 = function_0;
+    this.t16_1 = function_0;
   }
   ic(a, b) {
-    return this.d17_1(a, b);
+    return this.t16_1(a, b);
   }
   compare(a, b) {
     return this.ic(a, b);
   }
   i3() {
-    return this.d17_1;
+    return this.t16_1;
   }
   equals(other) {
     var tmp;
@@ -1499,28 +1403,28 @@ class PetMind {
     this.ux_1 = PetDoing_RESTING_getInstance();
     this.vx_1 = null;
   }
-  e17() {
-    return this.kx_1(this.rx_1).d15_1.equals(PetDoing_ASLEEP_getInstance());
+  u16() {
+    return this.kx_1(this.rx_1).t14_1.equals(PetDoing_ASLEEP_getInstance());
   }
-  f17(at, around) {
+  v16(at, around) {
     return feltAt(this.rx_1, around, at, this.hx_1, this.ux_1.equals(PetDoing_ASLEEP_getInstance()));
   }
-  iz(around) {
-    this.nx_1.g17();
-    this.mx_1.h17();
+  hz(around) {
+    this.nx_1.w16();
+    this.mx_1.x16();
     this.ux_1 = partOfDay(this);
     var tmp = this;
     tmp.vx_1 = around == null ? null : around.ht_1;
-    this.px_1.sp(pickMood(this, this.f17(null, around)));
+    this.px_1.sp(pickMood(this, this.v16(null, around)));
   }
-  fy(around, $super) {
+  ey(around, $super) {
     around = around === VOID ? null : around;
     var tmp;
     if ($super === VOID) {
-      this.iz(around);
+      this.hz(around);
       tmp = Unit_instance;
     } else {
-      tmp = $super.iz.call(this, around);
+      tmp = $super.hz.call(this, around);
     }
     return tmp;
   }
@@ -1529,22 +1433,22 @@ class PetMind {
       return Unit_instance;
     this.vx_1 = around.ht_1;
     if (!this.px_1.a3().equals(PetMood_GRUMPY_getInstance())) {
-      this.px_1.sp(pickMood(this, this.f17(null, around)));
+      this.px_1.sp(pickMood(this, this.v16(null, around)));
     }
   }
-  n11(nature) {
+  f11(nature) {
     var old = this.rx_1;
     if (nature.equals(old))
       return null;
     this.rx_1 = nature;
     this.ux_1 = partOfDay(this);
-    this.px_1.sp(pickMood(this, this.f17(null, null)));
-    return reactionTo(this, nature.e14_1 - old.e14_1, nature.f14_1 - old.f14_1, nature.g14_1 - old.g14_1, nature.h14_1 - old.h14_1);
+    this.px_1.sp(pickMood(this, this.v16(null, null)));
+    return reactionTo(this, nature.u13_1 - old.u13_1, nature.v13_1 - old.v13_1, nature.w13_1 - old.w13_1, nature.x13_1 - old.x13_1);
   }
-  i17(around) {
+  y16(around) {
     if (around.it_1.r1())
       return true;
-    var now = this.f17(null, around);
+    var now = this.v16(null, around);
     var tmp0 = around.it_1;
     var tmp$ret$0;
     $l$block_0: {
@@ -1562,7 +1466,7 @@ class PetMind {
       var _iterator__ex2g4s = tmp0.i1();
       while (_iterator__ex2g4s.j1()) {
         var element = _iterator__ex2g4s.k1();
-        if (this.j17(element, now)) {
+        if (this.z16(element, now)) {
           tmp$ret$0 = true;
           break $l$block_0;
         }
@@ -1570,16 +1474,16 @@ class PetMind {
       tmp$ret$0 = false;
     }
     if (tmp$ret$0)
-      return this.oz(0.1);
+      return this.nz(0.1);
     if (this.sx_1)
       return true;
-    var tmp0_0 = now.g14_1 * 0.9;
+    var tmp0_0 = now.w13_1 * 0.9;
     // Inline function 'kotlin.math.pow' call
     var n = around.it_1.l1();
     var tmp$ret$2 = Math.pow(tmp0_0, n);
-    return this.oz(tmp$ret$2);
+    return this.nz(tmp$ret$2);
   }
-  k17(app) {
+  a17(app) {
     var tmp;
     if (app == null) {
       tmp = 0;
@@ -1590,49 +1494,49 @@ class PetMind {
       while (_iterator__ex2g4s.j1()) {
         var element = _iterator__ex2g4s.k1();
         var tmp_0 = sum;
-        var tmp0_elvis_lhs = this.qx_1.a3().w16_1.d3(this.l17(app, element));
+        var tmp0_elvis_lhs = this.qx_1.a3().m16_1.d3(this.b17(app, element));
         sum = tmp_0 + (tmp0_elvis_lhs == null ? 0 : tmp0_elvis_lhs) | 0;
       }
       tmp = sum;
     }
     return tmp;
   }
-  j17(other, now) {
-    var bigger = other.f13_1.l1() / this.hx_1.l1() - 1;
-    return bigger > 0.2 && now.f14_1 + 0.05 * this.d14(other) < 0.22 * bigger;
+  z16(other, now) {
+    var bigger = other.t12_1.l1() / this.hx_1.l1() - 1;
+    return bigger > 0.2 && now.v13_1 + 0.05 * this.t13(other) < 0.22 * bigger;
   }
-  p11(other, at, around, now, asleep) {
-    var plan = this.ox_1.m17(other, at, around, now, asleep);
-    this.l13(other);
+  c17(other, at, around, now, asleep) {
+    var plan = this.ox_1.d17(other, at, around, now, asleep);
+    this.z12(other);
     return plan;
   }
-  d14(other) {
-    var tmp0_elvis_lhs = this.qx_1.a3().w16_1.d3(keyOf(this, other));
+  t13(other) {
+    var tmp0_elvis_lhs = this.qx_1.a3().m16_1.d3(keyOf(this, other));
     return tmp0_elvis_lhs == null ? 0 : tmp0_elvis_lhs;
   }
-  l13(other) {
+  z12(other) {
     return like(this, keyOf(this, other));
   }
-  d13() {
+  r12() {
     if (this.ux_1.equals(PetDoing_ASLEEP_getInstance()))
       this.ux_1 = PetDoing_RESTING_getInstance();
   }
-  n17(app, at) {
-    return like(this, this.l17(app, at.pt_1.pz_1));
+  e17(app, at) {
+    return like(this, this.b17(app, at.pt_1.oz_1));
   }
-  oz(of) {
+  nz(of) {
     return this.ix_1.ue() < of;
   }
-  z14(times) {
-    this.qx_1.sp(this.qx_1.a3().z16(times, this.jx_1()));
+  p14(times) {
+    this.qx_1.sp(this.qx_1.a3().p16(times, this.jx_1()));
   }
-  l17(app, kind) {
+  b17(app, kind) {
     // Inline function 'kotlin.hashCode' call
     var tmp1_elvis_lhs = app == null ? null : hashCode(app);
     var tmp$ret$0 = tmp1_elvis_lhs == null ? 0 : tmp1_elvis_lhs;
     return toString_0(tmp$ret$0, 16) + '_' + kind.g3_1;
   }
-  c17(choices) {
+  s16(choices) {
     var tmp = this.ix_1.ue();
     // Inline function 'kotlin.collections.sumOf' call
     var sum = 0;
@@ -1664,14 +1568,14 @@ class PetWay {
     this.ov_1 = up;
     this.pv_1 = over;
   }
-  o17(across, up, over) {
+  f17(across, up, over) {
     return new PetWay(across, up, over);
   }
   rv(across, up, over, $super) {
     across = across === VOID ? this.nv_1 : across;
     up = up === VOID ? this.ov_1 : up;
     over = over === VOID ? this.pv_1 : over;
-    return $super === VOID ? this.o17(across, up, over) : $super.o17.call(this, across, up, over);
+    return $super === VOID ? this.f17(across, up, over) : $super.f17.call(this, across, up, over);
   }
   toString() {
     return 'PetWay(across=' + this.nv_1 + ', up=' + this.ov_1 + ', over=' + this.pv_1 + ')';
@@ -1699,23 +1603,23 @@ class PetWay {
 class PetPace extends Enum {}
 class PetGait {
   constructor(pace, length, seconds, grounded, ramp, lift) {
-    this.p17_1 = pace;
-    this.q17_1 = length;
-    this.r17_1 = seconds;
-    this.s17_1 = grounded;
-    this.t17_1 = ramp;
-    this.u17_1 = lift;
+    this.g17_1 = pace;
+    this.h17_1 = length;
+    this.i17_1 = seconds;
+    this.j17_1 = grounded;
+    this.k17_1 = ramp;
+    this.l17_1 = lift;
   }
   toString() {
-    return 'PetGait(pace=' + this.p17_1.toString() + ', length=' + this.q17_1 + ', seconds=' + this.r17_1 + ', grounded=' + this.s17_1 + ', ramp=' + this.t17_1 + ', lift=' + this.u17_1 + ')';
+    return 'PetGait(pace=' + this.g17_1.toString() + ', length=' + this.h17_1 + ', seconds=' + this.i17_1 + ', grounded=' + this.j17_1 + ', ramp=' + this.k17_1 + ', lift=' + this.l17_1 + ')';
   }
   hashCode() {
-    var result = this.p17_1.hashCode();
-    result = imul(result, 31) + getNumberHashCode(this.q17_1) | 0;
-    result = imul(result, 31) + getNumberHashCode(this.r17_1) | 0;
-    result = imul(result, 31) + getNumberHashCode(this.s17_1) | 0;
-    result = imul(result, 31) + getNumberHashCode(this.t17_1) | 0;
-    result = imul(result, 31) + getNumberHashCode(this.u17_1) | 0;
+    var result = this.g17_1.hashCode();
+    result = imul(result, 31) + getNumberHashCode(this.h17_1) | 0;
+    result = imul(result, 31) + getNumberHashCode(this.i17_1) | 0;
+    result = imul(result, 31) + getNumberHashCode(this.j17_1) | 0;
+    result = imul(result, 31) + getNumberHashCode(this.k17_1) | 0;
+    result = imul(result, 31) + getNumberHashCode(this.l17_1) | 0;
     return result;
   }
   equals(other) {
@@ -1723,161 +1627,161 @@ class PetGait {
       return true;
     if (!(other instanceof PetGait))
       return false;
-    if (!this.p17_1.equals(other.p17_1))
+    if (!this.g17_1.equals(other.g17_1))
       return false;
-    if (!equals(this.q17_1, other.q17_1))
+    if (!equals(this.h17_1, other.h17_1))
       return false;
-    if (!equals(this.r17_1, other.r17_1))
+    if (!equals(this.i17_1, other.i17_1))
       return false;
-    if (!equals(this.s17_1, other.s17_1))
+    if (!equals(this.j17_1, other.j17_1))
       return false;
-    if (!equals(this.t17_1, other.t17_1))
+    if (!equals(this.k17_1, other.k17_1))
       return false;
-    if (!equals(this.u17_1, other.u17_1))
+    if (!equals(this.l17_1, other.l17_1))
       return false;
     return true;
   }
 }
 class PawStep {
   constructor() {
-    this.v17_1 = 0.0;
-    this.w17_1 = 0.0;
-    this.x17_1 = 0.0;
+    this.m17_1 = 0.0;
+    this.n17_1 = 0.0;
+    this.o17_1 = 0.0;
   }
 }
 class PetStride {
   constructor(gait, distance) {
-    this.k16_1 = gait;
-    this.l16_1 = distance;
+    this.a16_1 = gait;
+    this.b16_1 = distance;
     var tmp = this;
-    var tmp0 = this.l16_1 / this.k16_1.q17_1 + this.k16_1.t17_1;
+    var tmp0 = this.b16_1 / this.a16_1.h17_1 + this.a16_1.k17_1;
     // Inline function 'kotlin.comparisons.maxOf' call
-    var b = 2 * this.k16_1.t17_1;
-    tmp.m16_1 = Math.max(tmp0, b);
-    this.n16_1 = this.l16_1 / (this.m16_1 - this.k16_1.t17_1);
-    this.o16_1 = numberToLong((0.3 + this.m16_1 + 0.4) * this.k16_1.r17_1 * 1000);
+    var b = 2 * this.a16_1.k17_1;
+    tmp.c16_1 = Math.max(tmp0, b);
+    this.d16_1 = this.b16_1 / (this.c16_1 - this.a16_1.k17_1);
+    this.e16_1 = numberToLong((0.3 + this.c16_1 + 0.4) * this.a16_1.i17_1 * 1000);
   }
-  y17(time) {
-    return time / this.k16_1.r17_1;
+  p17(time) {
+    return time / this.a16_1.i17_1;
   }
-  z17(round) {
-    var at = coerceIn(round - 0.3, 0.0, this.m16_1);
-    var left = this.m16_1 - at;
-    return at < this.k16_1.t17_1 ? this.n16_1 * at * at / (2 * this.k16_1.t17_1) : left < this.k16_1.t17_1 ? this.l16_1 - this.n16_1 * left * left / (2 * this.k16_1.t17_1) : this.n16_1 * (at - this.k16_1.t17_1 / 2);
+  q17(round) {
+    var at = coerceIn(round - 0.3, 0.0, this.c16_1);
+    var left = this.c16_1 - at;
+    return at < this.a16_1.k17_1 ? this.d16_1 * at * at / (2 * this.a16_1.k17_1) : left < this.a16_1.k17_1 ? this.b16_1 - this.d16_1 * left * left / (2 * this.a16_1.k17_1) : this.d16_1 * (at - this.a16_1.k17_1 / 2);
   }
-  a18(round) {
-    var at = coerceIn(round - 0.3, 0.0, this.m16_1);
-    var tmp = this.n16_1 / this.k16_1.q17_1;
-    var tmp2 = at / this.k16_1.t17_1;
+  r17(round) {
+    var at = coerceIn(round - 0.3, 0.0, this.c16_1);
+    var tmp = this.d16_1 / this.a16_1.h17_1;
+    var tmp2 = at / this.a16_1.k17_1;
     // Inline function 'kotlin.comparisons.minOf' call
-    var c = (this.m16_1 - at) / this.k16_1.t17_1;
+    var c = (this.c16_1 - at) / this.a16_1.k17_1;
     return tmp * Math.min(1.0, tmp2, c);
   }
-  b18(round, lands, step) {
+  s17(round, lands, step) {
     var own = round - lands;
     // Inline function 'kotlin.math.floor' call
     var done = own - Math.floor(own);
-    var middle = round - done + this.k16_1.s17_1 / 2;
-    var from = this.z17(middle);
-    var to = this.z17(middle + 1);
+    var middle = round - done + this.a16_1.j17_1 / 2;
+    var from = this.q17(middle);
+    var to = this.q17(middle + 1);
     // Inline function 'kotlin.comparisons.minOf' call
-    var b = (to - from) / (0.5 * this.k16_1.q17_1);
+    var b = (to - from) / (0.5 * this.a16_1.h17_1);
     var size = Math.min(1.0, b);
-    if (done < this.k16_1.s17_1) {
-      step.v17_1 = from - this.z17(round);
-      step.w17_1 = 0.0;
-      step.x17_1 = 0.5 * soft(this, (done / this.k16_1.s17_1 - 0.58) / (1.0 - 0.58)) * size;
+    if (done < this.a16_1.j17_1) {
+      step.m17_1 = from - this.q17(round);
+      step.n17_1 = 0.0;
+      step.o17_1 = 0.5 * soft(this, (done / this.a16_1.j17_1 - 0.58) / (1.0 - 0.58)) * size;
       return Unit_instance;
     }
-    var swing = (done - this.k16_1.s17_1) / (1 - this.k16_1.s17_1);
-    step.v17_1 = from + (to - from) * soft(this, swing) - this.z17(round);
-    step.w17_1 = coerceAtLeast_1(6.75 * swing * (1 - swing) * (1 - swing) * size, 1.0E-4);
-    step.x17_1 = size * (swing < 0.22 ? 0.5 + 0.5 * soft(this, swing / 0.22) : swing < 0.8 ? 1.0 - 1.15 * soft(this, (swing - 0.22) / 0.58) : -0.15 * soft(this, (1.0 - swing) / 0.2));
+    var swing = (done - this.a16_1.j17_1) / (1 - this.a16_1.j17_1);
+    step.m17_1 = from + (to - from) * soft(this, swing) - this.q17(round);
+    step.n17_1 = coerceAtLeast_1(6.75 * swing * (1 - swing) * (1 - swing) * size, 1.0E-4);
+    step.o17_1 = size * (swing < 0.22 ? 0.5 + 0.5 * soft(this, swing / 0.22) : swing < 0.8 ? 1.0 - 1.15 * soft(this, (swing - 0.22) / 0.58) : -0.15 * soft(this, (1.0 - swing) / 0.2));
   }
 }
 class Companion_2 {
   constructor() {
-    this.c18_1 = 0.17;
+    this.t17_1 = 0.17;
   }
 }
 class PetJump {
   constructor(way, gravity) {
-    this.d16_1 = way;
-    this.e16_1 = gravity;
+    this.t15_1 = way;
+    this.u15_1 = gravity;
     var tmp = this;
     // Inline function 'kotlin.comparisons.maxOf' call
-    var a = this.d16_1.ov_1;
-    var tmp0 = Math.max(a, 0.0) + coerceAtMost(0.15 + 0.1 * this.d16_1.nv_1, 0.9);
+    var a = this.t15_1.ov_1;
+    var tmp0 = Math.max(a, 0.0) + coerceAtMost(0.15 + 0.1 * this.t15_1.nv_1, 0.9);
     // Inline function 'kotlin.comparisons.maxOf' call
-    var b = this.d16_1.pv_1;
-    tmp.f16_1 = Math.max(tmp0, b);
+    var b = this.t15_1.pv_1;
+    tmp.v15_1 = Math.max(tmp0, b);
     var tmp_0 = this;
     // Inline function 'kotlin.math.sqrt' call
-    var x = 2 * this.e16_1 * this.f16_1;
-    tmp_0.g16_1 = Math.sqrt(x);
+    var x = 2 * this.u15_1 * this.v15_1;
+    tmp_0.w15_1 = Math.sqrt(x);
     var tmp_1 = this;
-    var tmp_2 = this.g16_1 / this.e16_1;
+    var tmp_2 = this.w15_1 / this.u15_1;
     // Inline function 'kotlin.math.sqrt' call
-    var x_0 = 2 * (this.f16_1 - this.d16_1.ov_1) / this.e16_1;
-    tmp_1.h16_1 = tmp_2 + Math.sqrt(x_0);
-    this.i16_1 = numberToLong((0.17 + this.h16_1) * 1000);
-    this.j16_1 = coerceIn((this.h16_1 * this.e16_1 - this.g16_1) / 7.0, 0.25, 1.25);
+    var x_0 = 2 * (this.v15_1 - this.t15_1.ov_1) / this.u15_1;
+    tmp_1.x15_1 = tmp_2 + Math.sqrt(x_0);
+    this.y15_1 = numberToLong((0.17 + this.x15_1) * 1000);
+    this.z15_1 = coerceIn((this.x15_1 * this.u15_1 - this.w15_1) / 7.0, 0.25, 1.25);
   }
-  d18(time) {
-    var flown = coerceIn(time - 0.17, 0.0, this.h16_1);
-    return new PetWay(this.d16_1.nv_1 * flown / this.h16_1, this.g16_1 * flown - this.e16_1 * flown * flown / 2);
+  u17(time) {
+    var flown = coerceIn(time - 0.17, 0.0, this.x15_1);
+    return new PetWay(this.t15_1.nv_1 * flown / this.x15_1, this.w15_1 * flown - this.u15_1 * flown * flown / 2);
   }
-  e18(time) {
-    var flown = coerceIn(time - 0.17, 0.0, this.h16_1);
-    var tmp0 = this.g16_1 - this.e16_1 * flown;
+  v17(time) {
+    var flown = coerceIn(time - 0.17, 0.0, this.x15_1);
+    var tmp0 = this.w15_1 - this.u15_1 * flown;
     // Inline function 'kotlin.math.abs' call
-    var x = this.d16_1.nv_1;
+    var x = this.t15_1.nv_1;
     // Inline function 'kotlin.comparisons.maxOf' call
-    var a = Math.abs(x) / this.h16_1;
+    var a = Math.abs(x) / this.x15_1;
     // Inline function 'kotlin.math.atan2' call
     var x_0 = Math.max(a, 0.5);
     var steep = Math.atan2(tmp0, x_0);
-    return Math_instance.g18(steep);
+    return Math_instance.x17(steep);
   }
 }
 class Companion_3 {
   constructor() {
     Companion_instance_4 = this;
-    this.h18_1 = rangeTo(0.05, 0.95);
+    this.y17_1 = rangeTo(0.05, 0.95);
   }
 }
 class PetNature {
   constructor(lively, brave, social, curious) {
     Companion_getInstance_3();
-    this.e14_1 = lively;
-    this.f14_1 = brave;
-    this.g14_1 = social;
-    this.h14_1 = curious;
+    this.u13_1 = lively;
+    this.v13_1 = brave;
+    this.w13_1 = social;
+    this.x13_1 = curious;
   }
-  i18(o) {
-    return new PetNature(this.e14_1 + o.e14_1, this.f14_1 + o.f14_1, this.g14_1 + o.g14_1, this.h14_1 + o.h14_1);
+  z17(o) {
+    return new PetNature(this.u13_1 + o.u13_1, this.v13_1 + o.v13_1, this.w13_1 + o.w13_1, this.x13_1 + o.x13_1);
   }
-  j18() {
-    return new PetNature(coerceIn_1(this.e14_1, Companion_getInstance_3().h18_1), coerceIn_1(this.f14_1, Companion_getInstance_3().h18_1), coerceIn_1(this.g14_1, Companion_getInstance_3().h18_1), coerceIn_1(this.h14_1, Companion_getInstance_3().h18_1));
+  a18() {
+    return new PetNature(coerceIn_1(this.u13_1, Companion_getInstance_3().y17_1), coerceIn_1(this.v13_1, Companion_getInstance_3().y17_1), coerceIn_1(this.w13_1, Companion_getInstance_3().y17_1), coerceIn_1(this.x13_1, Companion_getInstance_3().y17_1));
   }
-  k18(lively, brave, social, curious) {
+  b18(lively, brave, social, curious) {
     return new PetNature(lively, brave, social, curious);
   }
-  l18(lively, brave, social, curious, $super) {
-    lively = lively === VOID ? this.e14_1 : lively;
-    brave = brave === VOID ? this.f14_1 : brave;
-    social = social === VOID ? this.g14_1 : social;
-    curious = curious === VOID ? this.h14_1 : curious;
-    return $super === VOID ? this.k18(lively, brave, social, curious) : $super.k18.call(this, lively, brave, social, curious);
+  c18(lively, brave, social, curious, $super) {
+    lively = lively === VOID ? this.u13_1 : lively;
+    brave = brave === VOID ? this.v13_1 : brave;
+    social = social === VOID ? this.w13_1 : social;
+    curious = curious === VOID ? this.x13_1 : curious;
+    return $super === VOID ? this.b18(lively, brave, social, curious) : $super.b18.call(this, lively, brave, social, curious);
   }
   toString() {
-    return 'PetNature(lively=' + this.e14_1 + ', brave=' + this.f14_1 + ', social=' + this.g14_1 + ', curious=' + this.h14_1 + ')';
+    return 'PetNature(lively=' + this.u13_1 + ', brave=' + this.v13_1 + ', social=' + this.w13_1 + ', curious=' + this.x13_1 + ')';
   }
   hashCode() {
-    var result = getNumberHashCode(this.e14_1);
-    result = imul(result, 31) + getNumberHashCode(this.f14_1) | 0;
-    result = imul(result, 31) + getNumberHashCode(this.g14_1) | 0;
-    result = imul(result, 31) + getNumberHashCode(this.h14_1) | 0;
+    var result = getNumberHashCode(this.u13_1);
+    result = imul(result, 31) + getNumberHashCode(this.v13_1) | 0;
+    result = imul(result, 31) + getNumberHashCode(this.w13_1) | 0;
+    result = imul(result, 31) + getNumberHashCode(this.x13_1) | 0;
     return result;
   }
   equals(other) {
@@ -1885,13 +1789,13 @@ class PetNature {
       return true;
     if (!(other instanceof PetNature))
       return false;
-    if (!equals(this.e14_1, other.e14_1))
+    if (!equals(this.u13_1, other.u13_1))
       return false;
-    if (!equals(this.f14_1, other.f14_1))
+    if (!equals(this.v13_1, other.v13_1))
       return false;
-    if (!equals(this.g14_1, other.g14_1))
+    if (!equals(this.w13_1, other.w13_1))
       return false;
-    if (!equals(this.h14_1, other.h14_1))
+    if (!equals(this.x13_1, other.x13_1))
       return false;
     return true;
   }
@@ -1899,29 +1803,29 @@ class PetNature {
 class PetPlace extends Enum {
   constructor(name, ordinal, effect) {
     super(name, ordinal);
-    this.o18_1 = effect;
+    this.f18_1 = effect;
   }
 }
 class PetMark {
   constructor(at, to) {
     to = to === VOID ? at : to;
-    this.f12_1 = at;
-    this.g12_1 = to;
+    this.t11_1 = at;
+    this.u11_1 = to;
   }
-  p18(at, to) {
+  g18(at, to) {
     return new PetMark(at, to);
   }
-  q18(at, to, $super) {
-    at = at === VOID ? this.f12_1 : at;
-    to = to === VOID ? this.g12_1 : to;
-    return $super === VOID ? this.p18(at, to) : $super.p18.call(this, at, to);
+  h18(at, to, $super) {
+    at = at === VOID ? this.t11_1 : at;
+    to = to === VOID ? this.u11_1 : to;
+    return $super === VOID ? this.g18(at, to) : $super.g18.call(this, at, to);
   }
   toString() {
-    return 'PetMark(at=' + this.f12_1 + ', to=' + this.g12_1 + ')';
+    return 'PetMark(at=' + this.t11_1 + ', to=' + this.u11_1 + ')';
   }
   hashCode() {
-    var result = this.f12_1;
-    result = imul(result, 31) + this.g12_1 | 0;
+    var result = this.t11_1;
+    result = imul(result, 31) + this.u11_1 | 0;
     return result;
   }
   equals(other) {
@@ -1929,9 +1833,9 @@ class PetMark {
       return true;
     if (!(other instanceof PetMark))
       return false;
-    if (!(this.f12_1 === other.f12_1))
+    if (!(this.t11_1 === other.t11_1))
       return false;
-    if (!(this.g12_1 === other.g12_1))
+    if (!(this.u11_1 === other.u11_1))
       return false;
     return true;
   }
@@ -1939,47 +1843,47 @@ class PetMark {
 class PetAct {
   constructor(meeting, hostLeads, seed, begins, ready, millis, host, visitor, moment) {
     moment = moment === VOID ? 0n : moment;
-    this.h12_1 = meeting;
-    this.i12_1 = hostLeads;
-    this.j12_1 = seed;
-    this.k12_1 = begins;
-    this.l12_1 = ready;
-    this.m12_1 = millis;
-    this.n12_1 = host;
-    this.o12_1 = visitor;
-    this.p12_1 = moment;
+    this.v11_1 = meeting;
+    this.w11_1 = hostLeads;
+    this.x11_1 = seed;
+    this.y11_1 = begins;
+    this.z11_1 = ready;
+    this.a12_1 = millis;
+    this.b12_1 = host;
+    this.c12_1 = visitor;
+    this.d12_1 = moment;
   }
-  c13() {
-    return add(add(this.k12_1, this.l12_1), this.m12_1);
+  q12() {
+    return add(add(this.y11_1, this.z11_1), this.a12_1);
   }
-  r18(meeting, hostLeads, seed, begins, ready, millis, host, visitor, moment) {
+  i18(meeting, hostLeads, seed, begins, ready, millis, host, visitor, moment) {
     return new PetAct(meeting, hostLeads, seed, begins, ready, millis, host, visitor, moment);
   }
-  s18(meeting, hostLeads, seed, begins, ready, millis, host, visitor, moment, $super) {
-    meeting = meeting === VOID ? this.h12_1 : meeting;
-    hostLeads = hostLeads === VOID ? this.i12_1 : hostLeads;
-    seed = seed === VOID ? this.j12_1 : seed;
-    begins = begins === VOID ? this.k12_1 : begins;
-    ready = ready === VOID ? this.l12_1 : ready;
-    millis = millis === VOID ? this.m12_1 : millis;
-    host = host === VOID ? this.n12_1 : host;
-    visitor = visitor === VOID ? this.o12_1 : visitor;
-    moment = moment === VOID ? this.p12_1 : moment;
-    return $super === VOID ? this.r18(meeting, hostLeads, seed, begins, ready, millis, host, visitor, moment) : $super.r18.call(this, meeting, hostLeads, seed, begins, ready, millis, host, visitor, moment);
+  j18(meeting, hostLeads, seed, begins, ready, millis, host, visitor, moment, $super) {
+    meeting = meeting === VOID ? this.v11_1 : meeting;
+    hostLeads = hostLeads === VOID ? this.w11_1 : hostLeads;
+    seed = seed === VOID ? this.x11_1 : seed;
+    begins = begins === VOID ? this.y11_1 : begins;
+    ready = ready === VOID ? this.z11_1 : ready;
+    millis = millis === VOID ? this.a12_1 : millis;
+    host = host === VOID ? this.b12_1 : host;
+    visitor = visitor === VOID ? this.c12_1 : visitor;
+    moment = moment === VOID ? this.d12_1 : moment;
+    return $super === VOID ? this.i18(meeting, hostLeads, seed, begins, ready, millis, host, visitor, moment) : $super.i18.call(this, meeting, hostLeads, seed, begins, ready, millis, host, visitor, moment);
   }
   toString() {
-    return 'PetAct(meeting=' + this.h12_1.toString() + ', hostLeads=' + this.i12_1 + ', seed=' + this.j12_1 + ', begins=' + this.k12_1.toString() + ', ready=' + this.l12_1.toString() + ', millis=' + this.m12_1.toString() + ', host=' + this.n12_1.toString() + ', visitor=' + this.o12_1.toString() + ', moment=' + this.p12_1.toString() + ')';
+    return 'PetAct(meeting=' + this.v11_1.toString() + ', hostLeads=' + this.w11_1 + ', seed=' + this.x11_1 + ', begins=' + this.y11_1.toString() + ', ready=' + this.z11_1.toString() + ', millis=' + this.a12_1.toString() + ', host=' + this.b12_1.toString() + ', visitor=' + this.c12_1.toString() + ', moment=' + this.d12_1.toString() + ')';
   }
   hashCode() {
-    var result = this.h12_1.hashCode();
-    result = imul(result, 31) + getBooleanHashCode(this.i12_1) | 0;
-    result = imul(result, 31) + this.j12_1 | 0;
-    result = imul(result, 31) + getBigIntHashCode(this.k12_1) | 0;
-    result = imul(result, 31) + getBigIntHashCode(this.l12_1) | 0;
-    result = imul(result, 31) + getBigIntHashCode(this.m12_1) | 0;
-    result = imul(result, 31) + this.n12_1.hashCode() | 0;
-    result = imul(result, 31) + this.o12_1.hashCode() | 0;
-    result = imul(result, 31) + getBigIntHashCode(this.p12_1) | 0;
+    var result = this.v11_1.hashCode();
+    result = imul(result, 31) + getBooleanHashCode(this.w11_1) | 0;
+    result = imul(result, 31) + this.x11_1 | 0;
+    result = imul(result, 31) + getBigIntHashCode(this.y11_1) | 0;
+    result = imul(result, 31) + getBigIntHashCode(this.z11_1) | 0;
+    result = imul(result, 31) + getBigIntHashCode(this.a12_1) | 0;
+    result = imul(result, 31) + this.b12_1.hashCode() | 0;
+    result = imul(result, 31) + this.c12_1.hashCode() | 0;
+    result = imul(result, 31) + getBigIntHashCode(this.d12_1) | 0;
     return result;
   }
   equals(other) {
@@ -1987,38 +1891,38 @@ class PetAct {
       return true;
     if (!(other instanceof PetAct))
       return false;
-    if (!this.h12_1.equals(other.h12_1))
+    if (!this.v11_1.equals(other.v11_1))
       return false;
-    if (!(this.i12_1 === other.i12_1))
+    if (!(this.w11_1 === other.w11_1))
       return false;
-    if (!(this.j12_1 === other.j12_1))
+    if (!(this.x11_1 === other.x11_1))
       return false;
-    if (!(this.k12_1 === other.k12_1))
+    if (!(this.y11_1 === other.y11_1))
       return false;
-    if (!(this.l12_1 === other.l12_1))
+    if (!(this.z11_1 === other.z11_1))
       return false;
-    if (!(this.m12_1 === other.m12_1))
+    if (!(this.a12_1 === other.a12_1))
       return false;
-    if (!this.n12_1.equals(other.n12_1))
+    if (!this.b12_1.equals(other.b12_1))
       return false;
-    if (!this.o12_1.equals(other.o12_1))
+    if (!this.c12_1.equals(other.c12_1))
       return false;
-    if (!(this.p12_1 === other.p12_1))
+    if (!(this.d12_1 === other.d12_1))
       return false;
     return true;
   }
 }
 class PetPlan {
   constructor(since, acts) {
-    this.q12_1 = since;
-    this.r12_1 = acts;
+    this.e12_1 = since;
+    this.f12_1 = acts;
   }
   toString() {
-    return 'PetPlan(since=' + this.q12_1.toString() + ', acts=' + toString(this.r12_1) + ')';
+    return 'PetPlan(since=' + this.e12_1.toString() + ', acts=' + toString(this.f12_1) + ')';
   }
   hashCode() {
-    var result = getBigIntHashCode(this.q12_1);
-    result = imul(result, 31) + hashCode(this.r12_1) | 0;
+    var result = getBigIntHashCode(this.e12_1);
+    result = imul(result, 31) + hashCode(this.f12_1) | 0;
     return result;
   }
   equals(other) {
@@ -2026,38 +1930,38 @@ class PetPlan {
       return true;
     if (!(other instanceof PetPlan))
       return false;
-    if (!(this.q12_1 === other.q12_1))
+    if (!(this.e12_1 === other.e12_1))
       return false;
-    if (!equals(this.r12_1, other.r12_1))
+    if (!equals(this.f12_1, other.f12_1))
       return false;
     return true;
   }
 }
 class Actor {
   constructor(kind, unit, x) {
-    this.t18_1 = kind;
-    this.u18_1 = unit;
-    this.v18_1 = x;
+    this.k18_1 = kind;
+    this.l18_1 = unit;
+    this.m18_1 = x;
   }
 }
 class Companion_4 {
-  k13(leader, other) {
+  y12(leader, other) {
     return 0.62 * other.l1() / leader.l1() + 0.12;
   }
 }
 class PetPlanner {
   constructor(at, kind, unit, visitor, since) {
-    this.w18_1 = at;
-    this.x18_1 = since;
-    this.y18_1 = new Actor(kind, unit, this.w18_1.qt_1);
-    this.z18_1 = new Actor(visitor.f13_1, visitor.i13_1, visitor.g13_1);
+    this.n18_1 = at;
+    this.o18_1 = since;
+    this.p18_1 = new Actor(kind, unit, this.n18_1.qt_1);
+    this.q18_1 = new Actor(visitor.t12_1, visitor.w12_1, visitor.u12_1);
     var tmp = this;
     // Inline function 'kotlin.collections.mutableListOf' call
-    tmp.a19_1 = ArrayList.x1();
-    this.b19_1 = abs(visitor.h13_1 - this.w18_1.pt_1.sz_1 | 0) > 0.2 * unit || abs(visitor.g13_1 - this.w18_1.qt_1 | 0) > 1.5 * PetMeeting_NOSES_getInstance().s16(kind, unit, visitor.f13_1, visitor.i13_1);
+    tmp.r18_1 = ArrayList.x1();
+    this.s18_1 = abs(visitor.v12_1 - this.n18_1.pt_1.rz_1 | 0) > 0.2 * unit || abs(visitor.u12_1 - this.n18_1.qt_1 | 0) > 1.5 * PetMeeting_NOSES_getInstance().i16(kind, unit, visitor.t12_1, visitor.w12_1);
   }
-  c19(meeting) {
-    var tmp0 = this.a19_1;
+  t18(meeting) {
+    var tmp0 = this.r18_1;
     var tmp$ret$0;
     $l$block_0: {
       // Inline function 'kotlin.collections.any' call
@@ -2074,7 +1978,7 @@ class PetPlanner {
       var _iterator__ex2g4s = tmp0.i1();
       while (_iterator__ex2g4s.j1()) {
         var element = _iterator__ex2g4s.k1();
-        if (element.h12_1.equals(meeting)) {
+        if (element.v11_1.equals(meeting)) {
           tmp$ret$0 = true;
           break $l$block_0;
         }
@@ -2083,15 +1987,15 @@ class PetPlanner {
     }
     return tmp$ret$0;
   }
-  d19() {
-    var tmp0_safe_receiver = lastOrNull(this.a19_1);
-    var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.c13();
+  u18() {
+    var tmp0_safe_receiver = lastOrNull(this.r18_1);
+    var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.q12();
     return tmp1_elvis_lhs == null ? 0n : tmp1_elvis_lhs;
   }
-  e19() {
-    return new PetPlan(this.x18_1, toList(this.a19_1));
+  v18() {
+    return new PetPlan(this.o18_1, toList(this.r18_1));
   }
-  f19(meeting, hostLeads, seed, millis) {
+  w18(meeting, hostLeads, seed, millis) {
     var tmp0_elvis_lhs = places(this, meeting);
     var tmp;
     if (tmp0_elvis_lhs == null) {
@@ -2102,12 +2006,12 @@ class PetPlanner {
     var places_0 = tmp;
     var h = places_0.rd();
     var v = places_0.sd();
-    var tmp0 = abs(h - this.y18_1.v18_1 | 0) / this.y18_1.u18_1;
+    var tmp0 = abs(h - this.p18_1.m18_1 | 0) / this.p18_1.l18_1;
     // Inline function 'kotlin.comparisons.maxOf' call
-    var b = abs(v - this.z18_1.v18_1 | 0) / this.z18_1.u18_1;
+    var b = abs(v - this.q18_1.m18_1 | 0) / this.q18_1.l18_1;
     var way = Math.max(tmp0, b);
-    var ready = way === 0.0 ? 0n : this.y18_1.t18_1.jv(PetAction_SIDLE_getInstance(), new PetWay(way));
-    var begins = this.d19();
+    var ready = way === 0.0 ? 0n : this.p18_1.k18_1.jv(PetAction_SIDLE_getInstance(), new PetWay(way));
+    var begins = this.u18();
     var act = new PetAct(meeting, hostLeads, seed, begins, ready, millis, new PetMark(h), new PetMark(v));
     var tmp1_elvis_lhs = move(this, act);
     var tmp_0;
@@ -2118,9 +2022,9 @@ class PetPlanner {
     }
     var whole = tmp_0;
     // Inline function 'kotlin.collections.plusAssign' call
-    this.a19_1.e1(whole);
-    this.y18_1.v18_1 = whole.n12_1.g12_1;
-    this.z18_1.v18_1 = whole.o12_1.g12_1;
+    this.r18_1.e1(whole);
+    this.p18_1.m18_1 = whole.b12_1.u11_1;
+    this.q18_1.m18_1 = whole.c12_1.u11_1;
     return true;
   }
 }
@@ -2138,13 +2042,13 @@ class PetReaction extends Enum {
     this.ku_1 = trust;
     this.lu_1 = only;
   }
-  g19() {
+  x18() {
     return this.equals(PetReaction_SPIN_getInstance()) || this.equals(PetReaction_DANCE_getInstance());
   }
   mu() {
     return this.equals(PetReaction_EAT_getInstance()) || this.equals(PetReaction_DRINK_getInstance());
   }
-  h19(kind) {
+  y18(kind) {
     var tmp;
     // Inline function 'kotlin.collections.isEmpty' call
     if (this.lu_1.length === 0) {
@@ -2211,8 +2115,8 @@ class PetState {
     }
     return tmp;
   }
-  i19() {
-    return !(this.zs_1 == null) && this.ss_1.equals(PetAction_MEET_getInstance()) ? this.zs_1.t16().p16_1 * this.at() : this.ys_1 == null || (this.ys_1.hu_1.equals(PetStance_SITS_getInstance()) && this.ys_1.ju_1 === 0.0) ? turnOf(this, this.ss_1) : this.ys_1.ju_1 * this.at();
+  z18() {
+    return !(this.zs_1 == null) && this.ss_1.equals(PetAction_MEET_getInstance()) ? this.zs_1.j16().f16_1 * this.at() : this.ys_1 == null || (this.ys_1.hu_1.equals(PetStance_SITS_getInstance()) && this.ys_1.ju_1 === 0.0) ? turnOf(this, this.ss_1) : this.ys_1.ju_1 * this.at();
   }
   qu() {
     var tmp0_safe_receiver = this.ys_1;
@@ -2223,8 +2127,8 @@ class PetState {
       switch (this.ss_1.g3_1) {
         case 12:
           var tmp3_safe_receiver = this.zs_1;
-          var tmp4_safe_receiver = tmp3_safe_receiver == null ? null : tmp3_safe_receiver.t16();
-          var tmp5_elvis_lhs = tmp4_safe_receiver == null ? null : tmp4_safe_receiver.q16_1;
+          var tmp4_safe_receiver = tmp3_safe_receiver == null ? null : tmp3_safe_receiver.j16();
+          var tmp5_elvis_lhs = tmp4_safe_receiver == null ? null : tmp4_safe_receiver.g16_1;
           tmp_0 = tmp5_elvis_lhs == null ? PetStance_STANDS_getInstance() : tmp5_elvis_lhs;
           break;
         case 4:
@@ -2249,7 +2153,7 @@ class PetState {
     }
     return tmp;
   }
-  j19() {
+  a19() {
     var tmp;
     if (!(this.zs_1 == null)) {
       tmp = this.at() < 0;
@@ -2282,21 +2186,21 @@ class PetState {
     }
     return tmp;
   }
-  g19() {
+  x18() {
     var tmp;
     var tmp0_safe_receiver = this.ys_1;
-    if ((tmp0_safe_receiver == null ? null : tmp0_safe_receiver.g19()) === true) {
+    if ((tmp0_safe_receiver == null ? null : tmp0_safe_receiver.x18()) === true) {
       tmp = true;
     } else {
       var tmp_0;
       if (this.ss_1.equals(PetAction_MEET_getInstance())) {
         var tmp_1;
         var tmp1_safe_receiver = this.zs_1;
-        if (equals(tmp1_safe_receiver == null ? null : tmp1_safe_receiver.s12_1, PetMeeting_TWIRL_getInstance())) {
+        if (equals(tmp1_safe_receiver == null ? null : tmp1_safe_receiver.g12_1, PetMeeting_TWIRL_getInstance())) {
           tmp_1 = true;
         } else {
           var tmp2_safe_receiver = this.zs_1;
-          tmp_1 = equals(tmp2_safe_receiver == null ? null : tmp2_safe_receiver.s12_1, PetMeeting_JOIN_getInstance());
+          tmp_1 = equals(tmp2_safe_receiver == null ? null : tmp2_safe_receiver.g12_1, PetMeeting_JOIN_getInstance());
         }
         tmp_0 = tmp_1;
       } else {
@@ -2308,7 +2212,7 @@ class PetState {
   }
   tu(facing, quick) {
     // Inline function 'kotlin.math.abs' call
-    var x = 80.0 * facing - this.i19();
+    var x = 80.0 * facing - this.z18();
     var far = Math.abs(x);
     var lying = this.qu().equals(PetStance_LIES_getInstance());
     if (this.ss_1.equals(PetAction_AWAY_getInstance()) || (far < 14.0 && !lying))
@@ -2316,7 +2220,7 @@ class PetState {
     var millis = 200 + 3 * far + (lying ? 250 : 0);
     return numberToLong(quick ? millis * 0.55 : millis);
   }
-  k19(action, facing, millis, number, way, since, reaction, duet) {
+  b19(action, facing, millis, number, way, since, reaction, duet) {
     return new PetState(action, facing, millis, number, way, since, reaction, duet);
   }
   ou(action, facing, millis, number, way, since, reaction, duet, $super) {
@@ -2328,7 +2232,7 @@ class PetState {
     since = since === VOID ? this.xs_1 : since;
     reaction = reaction === VOID ? this.ys_1 : reaction;
     duet = duet === VOID ? this.zs_1 : duet;
-    return $super === VOID ? this.k19(action, facing, millis, number, way, since, reaction, duet) : $super.k19.call(this, action, facing, millis, number, way, since, reaction, duet);
+    return $super === VOID ? this.b19(action, facing, millis, number, way, since, reaction, duet) : $super.b19.call(this, action, facing, millis, number, way, since, reaction, duet);
   }
   toString() {
     return 'PetState(action=' + this.ss_1.toString() + ', facing=' + this.ts_1 + ', millis=' + this.us_1.toString() + ', number=' + this.vs_1 + ', way=' + this.ws_1.toString() + ', since=' + this.xs_1.toString() + ', reaction=' + toString_1(this.ys_1) + ', duet=' + toString_1(this.zs_1) + ')';
@@ -2370,22 +2274,22 @@ class PetState {
 }
 class SeenMeetings {
   constructor() {
-    this.l19_1 = ArrayDeque.ad();
-    this.m19_1 = new Int32Array(get_entries_0().l1());
+    this.c19_1 = ArrayDeque.ad();
+    this.d19_1 = new Int32Array(get_entries_0().l1());
   }
-  n19(meeting) {
-    var _array__4zh2yp = this.m19_1;
+  e19(meeting) {
+    var _array__4zh2yp = this.d19_1;
     var _index_0__fvwizt = meeting.g3_1;
     _array__4zh2yp[_index_0__fvwizt] = _array__4zh2yp[_index_0__fvwizt] + 1 | 0;
-    this.l19_1.hd(meeting);
-    this.l19_1.dd(meeting);
-    if (this.l19_1.xc_1 > 18) {
-      this.l19_1.ed();
+    this.c19_1.hd(meeting);
+    this.c19_1.dd(meeting);
+    if (this.c19_1.xc_1 > 18) {
+      this.c19_1.ed();
     }
   }
-  o19(among) {
+  f19(among) {
     // Inline function 'kotlin.collections.filter' call
-    var tmp0 = this.l19_1;
+    var tmp0 = this.c19_1;
     // Inline function 'kotlin.collections.filterTo' call
     var destination = ArrayList.x1();
     var _iterator__ex2g4s = tmp0.i1();
@@ -2399,45 +2303,45 @@ class SeenMeetings {
     var most = coerceAtLeast_0(among.l1() - 3 | 0, among.l1() / 2 | 0);
     return minus(among, toSet(takeLast(known, most)));
   }
-  p19(meeting) {
-    return 1.0 / (1.0 + (this.m19_1[meeting.g3_1] - min(this.m19_1) | 0));
+  g19(meeting) {
+    return 1.0 / (1.0 + (this.d19_1[meeting.g3_1] - min(this.d19_1) | 0));
   }
 }
 class PetStories {
   constructor(mind, random, seen) {
-    this.j14_1 = mind;
-    this.k14_1 = random;
-    this.l14_1 = seen;
-    this.m14_1 = null;
+    this.z13_1 = mind;
+    this.a14_1 = random;
+    this.b14_1 = seen;
+    this.c14_1 = null;
   }
-  n14(plan) {
-    if (plan === this.m14_1) {
-      var _iterator__ex2g4s = plan.r12_1.i1();
+  d14(plan) {
+    if (plan === this.c14_1) {
+      var _iterator__ex2g4s = plan.f12_1.i1();
       while (_iterator__ex2g4s.j1()) {
         var act = _iterator__ex2g4s.k1();
-        this.l14_1.n19(act.h12_1);
+        this.b14_1.e19(act.v11_1);
       }
     }
   }
-  m17(other, at, around, now, asleep) {
-    var planner = new PetPlanner(at, this.j14_1.hx_1, around.et_1, other, now);
-    var feels = this.j14_1.f17(at, around);
+  d17(other, at, around, now, asleep) {
+    var planner = new PetPlanner(at, this.z13_1.hx_1, around.et_1, other, now);
+    var feels = this.z13_1.v16(at, around);
     if (asleep) {
       visitSleeper(this, planner, other);
-    } else if (this.j14_1.j17(other, feels)) {
-      if (!planner.b19_1) {
-        planner.f19(PetMeeting_FLEE_getInstance(), true, 0, 1800n);
+    } else if (this.z13_1.z16(other, feels)) {
+      if (!planner.s18_1) {
+        planner.w18(PetMeeting_FLEE_getInstance(), true, 0, 1800n);
       }
-    } else if (this.j14_1.px_1.a3().equals(PetMood_GRUMPY_getInstance()) || this.k14_1.ue() > feels.g14_1 * 2.5) {
+    } else if (this.z13_1.px_1.a3().equals(PetMood_GRUMPY_getInstance()) || this.a14_1.ue() > feels.w13_1 * 2.5) {
       quarrel(this, planner, other, feels);
     } else {
       getOnWell(this, planner, other, feels);
     }
     // Inline function 'kotlin.takeIf' call
-    var this_0 = planner.e19();
+    var this_0 = planner.v18();
     var tmp;
     // Inline function 'kotlin.collections.isNotEmpty' call
-    if (!this_0.r12_1.r1()) {
+    if (!this_0.f12_1.r1()) {
       tmp = this_0;
     } else {
       tmp = null;
@@ -2448,7 +2352,7 @@ class PetStories {
       tmp_0 = null;
     } else {
       // Inline function 'kotlin.also' call
-      this.m14_1 = tmp0_safe_receiver;
+      this.c14_1 = tmp0_safe_receiver;
       tmp_0 = tmp0_safe_receiver;
     }
     return tmp_0;
@@ -2457,12 +2361,12 @@ class PetStories {
 class Companion_5 {
   constructor() {
     Companion_instance_6 = this;
-    this.r14_1 = listOf([PetReaction_SULK_getInstance(), PetReaction_TURN_AWAY_getInstance(), PetReaction_HUFF_getInstance()]);
-    this.s14_1 = listOf([PetReaction_EAT_getInstance(), PetReaction_DRINK_getInstance()]);
-    this.t14_1 = plus_2(plus_1(this.r14_1, this.s14_1), PetReaction_DROWSY_getInstance());
-    this.u14_1 = rangeTo(0.35, 0.9);
-    this.v14_1 = setOf([PetReaction_TILT_getInstance(), PetReaction_PAW_getInstance(), PetReaction_NUZZLE_getInstance(), PetReaction_SPEAK_getInstance(), PetReaction_REACH_getInstance(), PetReaction_DIG_getInstance()]);
-    this.w14_1 = plus_3(this.v14_1, setOf([PetReaction_KISS_getInstance(), PetReaction_BELLY_getInstance(), PetReaction_LEAN_getInstance(), PetReaction_CHIN_getInstance(), PetReaction_ARCH_getInstance(), PetReaction_RAISE_getInstance(), PetReaction_ROLL_ABOUT_getInstance(), PetReaction_HIDE_getInstance(), PetReaction_KNEAD_getInstance(), PetReaction_BLINK_getInstance(), PetReaction_BEG_getInstance(), PetReaction_RUMBLE_getInstance()]));
+    this.h14_1 = listOf([PetReaction_SULK_getInstance(), PetReaction_TURN_AWAY_getInstance(), PetReaction_HUFF_getInstance()]);
+    this.i14_1 = listOf([PetReaction_EAT_getInstance(), PetReaction_DRINK_getInstance()]);
+    this.j14_1 = plus_2(plus_1(this.h14_1, this.i14_1), PetReaction_DROWSY_getInstance());
+    this.k14_1 = rangeTo(0.35, 0.9);
+    this.l14_1 = setOf([PetReaction_TILT_getInstance(), PetReaction_PAW_getInstance(), PetReaction_NUZZLE_getInstance(), PetReaction_SPEAK_getInstance(), PetReaction_REACH_getInstance(), PetReaction_DIG_getInstance()]);
+    this.m14_1 = plus_3(this.l14_1, setOf([PetReaction_KISS_getInstance(), PetReaction_BELLY_getInstance(), PetReaction_LEAN_getInstance(), PetReaction_CHIN_getInstance(), PetReaction_ARCH_getInstance(), PetReaction_RAISE_getInstance(), PetReaction_ROLL_ABOUT_getInstance(), PetReaction_HIDE_getInstance(), PetReaction_KNEAD_getInstance(), PetReaction_BLINK_getInstance(), PetReaction_BEG_getInstance(), PetReaction_RUMBLE_getInstance()]));
   }
 }
 class PetTouch {
@@ -2478,7 +2382,7 @@ class PetTouch {
     var _iterator__ex2g4s = tmp0.i1();
     while (_iterator__ex2g4s.j1()) {
       var element = _iterator__ex2g4s.k1();
-      if (element.h19(this.wx_1.hx_1) && !Companion_getInstance_5().t14_1.y1(element)) {
+      if (element.y18(this.wx_1.hx_1) && !Companion_getInstance_5().j14_1.y1(element)) {
         destination.e1(element);
       }
     }
@@ -2490,65 +2394,65 @@ class PetTouch {
   cy() {
     return this.wx_1.px_1.a3().equals(PetMood_GRUMPY_getInstance());
   }
-  y14() {
+  o14() {
     return this.cy() ? 0.0 : coerceIn((this.ay_1 / _get_patience__ito9a2(this) - 0.6) / 0.4, 0.0, 1.0);
   }
-  g17() {
+  w16() {
     this.ay_1 = 0;
     this.by_1 = this.by_1 + 1 | 0;
   }
-  l10(asleep, stance, part) {
-    this.r19(asleep);
+  k10(asleep, stance, part) {
+    this.i19(asleep);
     if (asleep && this.ay_1 === 1)
       return answer(this, PetReaction_DROWSY_getInstance());
-    this.wx_1.d13();
+    this.wx_1.r12();
     return answer(this, asleep ? PetReaction_YAWN_getInstance() : this.cy() ? cross(this) : begin(this, stance, part, false));
   }
-  r19(asleep) {
+  i19(asleep) {
     this.ay_1 = this.ay_1 + 1 | 0;
     if (this.ay_1 > _get_patience__ito9a2(this)) {
       this.wx_1.px_1.sp(PetMood_GRUMPY_getInstance());
     }
-    this.wx_1.z14(this.cy() && !asleep ? -2 : 1);
+    this.wx_1.p14(this.cy() && !asleep ? -2 : 1);
   }
-  a15(asleep, $super) {
+  q14(asleep, $super) {
     asleep = asleep === VOID ? false : asleep;
     var tmp;
     if ($super === VOID) {
-      this.r19(asleep);
+      this.i19(asleep);
       tmp = Unit_instance;
     } else {
-      tmp = $super.r19.call(this, asleep);
+      tmp = $super.i19.call(this, asleep);
     }
     return tmp;
   }
-  b15(at, app) {
+  r14(at, app) {
     this.ay_1 = 0;
     var mood = this.wx_1.px_1;
     if (mood.a3().equals(PetMood_GRUMPY_getInstance()) || mood.a3().equals(PetMood_SHY_getInstance())) {
       mood.sp(PetMood_CURIOUS_getInstance());
     }
-    this.wx_1.z14(1);
+    this.wx_1.p14(1);
     if (!(at == null) && !(app == null)) {
-      this.wx_1.n17(app, at);
+      this.wx_1.e17(app, at);
     }
   }
-  q10(at, app, asleep, stance, part) {
-    this.b15(at, app);
+  p10(at, app, asleep, stance, part) {
+    this.r14(at, app);
     return answer(this, asleep ? PetReaction_DROWSY_getInstance() : begin(this, stance, part, true), 1.25);
   }
-  o14(now, millis, part) {
+  e14(now, millis, part) {
     var tmp;
     if (get_lasts(now) && !this.cy() && answers(now, part) >= 0.5) {
       // Inline function 'kotlin.Long.div' call
       var tmp$ret$0 = toNumber(millis) / 9000.0;
-      tmp = this.wx_1.oz(1.15 - tmp$ret$0);
+      tmp = this.wx_1.nz(1.15 - tmp$ret$0);
     } else {
       tmp = false;
     }
     return tmp;
   }
-  q14(now, part) {
+  g14(now, part) {
     var tmp;
     if (get_lasts(now) && !now.hu_1.equals(PetStance_LIES_getInstance()) && answers(now, part) < 1.5) {
       var tmp0 = this.yx_1;
@@ -2581,16 +2485,16 @@ class PetTouch {
     }
     return tmp;
   }
-  p14() {
+  f14() {
     return this.xx_1.qe(900n, 1500n);
   }
-  x14(now, part, strokes) {
+  n14(now, part, strokes) {
     if (now.equals(PetReaction_DROWSY_getInstance())) {
-      this.wx_1.d13();
+      this.wx_1.r12();
     }
     return answer(this, this.cy() ? cross(this) : next_0(this, now, part, strokes), strokes ? 1.25 : 1.0);
   }
-  b11() {
+  j19() {
     // Inline function 'kotlin.collections.filter' call
     var tmp0 = this.yx_1;
     // Inline function 'kotlin.collections.filterTo' call
@@ -2598,22 +2502,22 @@ class PetTouch {
     var _iterator__ex2g4s = tmp0.i1();
     while (_iterator__ex2g4s.j1()) {
       var element = _iterator__ex2g4s.k1();
-      if (Companion_getInstance_5().w14_1.y1(element)) {
+      if (Companion_getInstance_5().m14_1.y1(element)) {
         destination.e1(element);
       }
     }
     var tmp = destination;
     return answer(this, choose_0(this, tmp, VOID, PetTouch$longs$lambda));
   }
-  c15(joy, stance, asked) {
-    var tmp0_safe_receiver = this.s19(asked);
+  s14(joy, stance, asked) {
+    var tmp0_safe_receiver = this.k19(asked);
     if (tmp0_safe_receiver == null)
       null;
     else {
       // Inline function 'kotlin.let' call
       return tmp0_safe_receiver;
     }
-    if (asked > 0 || this.cy() || !this.wx_1.oz(joy))
+    if (asked > 0 || this.cy() || !this.wx_1.nz(joy))
       return null;
     var tmp1_elvis_lhs = this.zx_1.bd();
     var plays = (tmp1_elvis_lhs == null ? PetReaction_TILT_getInstance() : tmp1_elvis_lhs).iu_1 > 0.42;
@@ -2631,12 +2535,12 @@ class PetTouch {
     var tmp = destination;
     return answer(this, choose_0(this, tmp, VOID, PetTouch$afterwards$lambda));
   }
-  s19(asked) {
+  k19(asked) {
     if (this.wx_1.sx_1)
-      return this.wx_1.oz(0.95 - 0.2 * asked) ? this.b11() : null;
+      return this.wx_1.nz(0.95 - 0.2 * asked) ? this.j19() : null;
     if (asked > 0 || this.cy())
       return null;
-    if (!this.wx_1.oz(0.7 * this.wx_1.rx_1.g14_1 * _get_trust__asok1z(this)))
+    if (!this.wx_1.nz(0.7 * this.wx_1.rx_1.w13_1 * _get_trust__asok1z(this)))
       return null;
     // Inline function 'kotlin.collections.filter' call
     var tmp0 = this.yx_1;
@@ -2645,7 +2549,7 @@ class PetTouch {
     var _iterator__ex2g4s = tmp0.i1();
     while (_iterator__ex2g4s.j1()) {
       var element = _iterator__ex2g4s.k1();
-      if (Companion_getInstance_5().v14_1.y1(element) && !this.zx_1.y1(element)) {
+      if (Companion_getInstance_5().l14_1.y1(element) && !this.zx_1.y1(element)) {
         destination.e1(element);
       }
     }
@@ -2655,49 +2559,49 @@ class PetTouch {
 }
 class PetVisits {
   constructor(mind, random) {
-    this.ry_1 = mind;
-    this.sy_1 = random;
+    this.qy_1 = mind;
+    this.ry_1 = random;
   }
-  hz() {
-    var tmp0 = seconds(this, this.ry_1.tx_1.ls_1);
+  gz() {
+    var tmp0 = seconds(this, this.qy_1.tx_1.ls_1);
     // Inline function 'kotlin.Long.times' call
-    var other = this.ry_1.sx_1 ? 2 : 1;
+    var other = this.qy_1.sx_1 ? 2 : 1;
     return multiply(tmp0, fromInt(other));
   }
-  uz() {
-    var tmp0 = seconds(this, this.ry_1.tx_1.ms_1);
+  tz() {
+    var tmp0 = seconds(this, this.qy_1.tx_1.ms_1);
     // Inline function 'kotlin.Long.times' call
-    var other = 1.5 - this.ry_1.rx_1.e14_1;
+    var other = 1.5 - this.qy_1.rx_1.u13_1;
     var tmp$ret$0 = toNumber(tmp0) * other;
-    return numberToLong(tmp$ret$0 * (this.ry_1.sx_1 ? 0.3 : 1.0));
+    return numberToLong(tmp$ret$0 * (this.qy_1.sx_1 ? 0.3 : 1.0));
   }
-  k11() {
-    return this.ry_1.sx_1 ? this.sy_1.qe(5000n, 15000n) : this.sy_1.qe(15000n, 60000n);
+  c11() {
+    return this.qy_1.sx_1 ? this.ry_1.qe(5000n, 15000n) : this.ry_1.qe(15000n, 60000n);
   }
-  vy(around) {
-    return this.ry_1.e17() && !this.ry_1.oz(0.3) ? this.uz() : !this.ry_1.i17(around) ? this.sy_1.qe(20000n, 60000n) : 0n;
+  uy(around) {
+    return this.qy_1.u16() && !this.qy_1.nz(0.3) ? this.tz() : !this.qy_1.y16(around) ? this.ry_1.qe(20000n, 60000n) : 0n;
   }
-  ty(around) {
-    return !this.ry_1.e17() && this.ry_1.oz(0.5) && this.ry_1.i17(around) ? this.sy_1.qe(7000n, 25000n) : null;
+  sy(around) {
+    return !this.qy_1.u16() && this.qy_1.nz(0.5) && this.qy_1.y16(around) ? this.ry_1.qe(7000n, 25000n) : null;
   }
-  wy(again) {
-    return again ? this.sy_1.qe(3000n, 8000n) : this.sy_1.qe(12000n, 30000n);
+  vy(again) {
+    return again ? this.ry_1.qe(3000n, 8000n) : this.ry_1.qe(12000n, 30000n);
   }
-  uy(app) {
-    return this.ry_1.oz(coerceAtMost(this.ry_1.k17(app) * 0.02, 0.4));
+  ty(app) {
+    return this.qy_1.nz(coerceAtMost(this.qy_1.a17(app) * 0.02, 0.4));
   }
 }
 class Rest {
   constructor(action, millis) {
-    this.py_1 = action;
-    this.qy_1 = millis;
+    this.oy_1 = action;
+    this.py_1 = millis;
   }
   toString() {
-    return 'Rest(action=' + this.py_1.toString() + ', millis=' + this.qy_1.toString() + ')';
+    return 'Rest(action=' + this.oy_1.toString() + ', millis=' + this.py_1.toString() + ')';
   }
   hashCode() {
-    var result = this.py_1.hashCode();
-    result = imul(result, 31) + getBigIntHashCode(this.qy_1) | 0;
+    var result = this.oy_1.hashCode();
+    result = imul(result, 31) + getBigIntHashCode(this.py_1) | 0;
     return result;
   }
   equals(other) {
@@ -2705,24 +2609,24 @@ class Rest {
       return true;
     if (!(other instanceof Rest))
       return false;
-    if (!this.py_1.equals(other.py_1))
+    if (!this.oy_1.equals(other.oy_1))
       return false;
-    if (!(this.qy_1 === other.qy_1))
+    if (!(this.py_1 === other.py_1))
       return false;
     return true;
   }
 }
 class Go {
   constructor(action, to) {
-    this.xy_1 = action;
-    this.yy_1 = to;
+    this.wy_1 = action;
+    this.xy_1 = to;
   }
   toString() {
-    return 'Go(action=' + this.xy_1.toString() + ', to=' + this.yy_1.toString() + ')';
+    return 'Go(action=' + this.wy_1.toString() + ', to=' + this.xy_1.toString() + ')';
   }
   hashCode() {
-    var result = this.xy_1.hashCode();
-    result = imul(result, 31) + this.yy_1.hashCode() | 0;
+    var result = this.wy_1.hashCode();
+    result = imul(result, 31) + this.xy_1.hashCode() | 0;
     return result;
   }
   equals(other) {
@@ -2730,44 +2634,44 @@ class Go {
       return true;
     if (!(other instanceof Go))
       return false;
-    if (!this.xy_1.equals(other.xy_1))
+    if (!this.wy_1.equals(other.wy_1))
       return false;
-    if (!this.yy_1.equals(other.yy_1))
+    if (!this.xy_1.equals(other.xy_1))
       return false;
     return true;
   }
 }
 class Beg {
   constructor(answer) {
-    this.oy_1 = answer;
+    this.ny_1 = answer;
   }
   toString() {
-    return 'Beg(answer=' + this.oy_1.toString() + ')';
+    return 'Beg(answer=' + this.ny_1.toString() + ')';
   }
   hashCode() {
-    return this.oy_1.hashCode();
+    return this.ny_1.hashCode();
   }
   equals(other) {
     if (this === other)
       return true;
     if (!(other instanceof Beg))
       return false;
-    if (!this.oy_1.equals(other.oy_1))
+    if (!this.ny_1.equals(other.ny_1))
       return false;
     return true;
   }
 }
 class Meet {
   constructor(to, who) {
-    this.b14_1 = to;
-    this.c14_1 = who;
+    this.r13_1 = to;
+    this.s13_1 = who;
   }
   toString() {
-    return 'Meet(to=' + this.b14_1.toString() + ', who=' + this.c14_1.toString() + ')';
+    return 'Meet(to=' + this.r13_1.toString() + ', who=' + this.s13_1.toString() + ')';
   }
   hashCode() {
-    var result = this.b14_1.hashCode();
-    result = imul(result, 31) + this.c14_1.hashCode() | 0;
+    var result = this.r13_1.hashCode();
+    result = imul(result, 31) + this.s13_1.hashCode() | 0;
     return result;
   }
   equals(other) {
@@ -2775,29 +2679,29 @@ class Meet {
       return true;
     if (!(other instanceof Meet))
       return false;
-    if (!this.b14_1.equals(other.b14_1))
+    if (!this.r13_1.equals(other.r13_1))
       return false;
-    if (!this.c14_1.equals(other.c14_1))
+    if (!this.s13_1.equals(other.s13_1))
       return false;
     return true;
   }
 }
 class Call {
   constructor(who) {
-    this.zy_1 = who;
+    this.yy_1 = who;
   }
   toString() {
-    return 'Call(who=' + this.zy_1.toString() + ')';
+    return 'Call(who=' + this.yy_1.toString() + ')';
   }
   hashCode() {
-    return this.zy_1.hashCode();
+    return this.yy_1.hashCode();
   }
   equals(other) {
     if (this === other)
       return true;
     if (!(other instanceof Call))
       return false;
-    if (!this.zy_1.equals(other.zy_1))
+    if (!this.yy_1.equals(other.yy_1))
       return false;
     return true;
   }
@@ -2819,30 +2723,10 @@ class Duck {
 }
 class ClimbUp {
   constructor(to) {
-    this.nz_1 = to;
-  }
-  toString() {
-    return 'ClimbUp(to=' + this.nz_1.toString() + ')';
-  }
-  hashCode() {
-    return this.nz_1.hashCode();
-  }
-  equals(other) {
-    if (this === other)
-      return true;
-    if (!(other instanceof ClimbUp))
-      return false;
-    if (!this.nz_1.equals(other.nz_1))
-      return false;
-    return true;
-  }
-}
-class DropIn {
-  constructor(to) {
     this.mz_1 = to;
   }
   toString() {
-    return 'DropIn(to=' + this.mz_1.toString() + ')';
+    return 'ClimbUp(to=' + this.mz_1.toString() + ')';
   }
   hashCode() {
     return this.mz_1.hashCode();
@@ -2850,24 +2734,44 @@ class DropIn {
   equals(other) {
     if (this === other)
       return true;
-    if (!(other instanceof DropIn))
+    if (!(other instanceof ClimbUp))
       return false;
     if (!this.mz_1.equals(other.mz_1))
       return false;
     return true;
   }
 }
-class WalkIn {
-  constructor(to, fromRight) {
-    this.kz_1 = to;
-    this.lz_1 = fromRight;
+class DropIn {
+  constructor(to) {
+    this.lz_1 = to;
   }
   toString() {
-    return 'WalkIn(to=' + this.kz_1.toString() + ', fromRight=' + this.lz_1 + ')';
+    return 'DropIn(to=' + this.lz_1.toString() + ')';
   }
   hashCode() {
-    var result = this.kz_1.hashCode();
-    result = imul(result, 31) + getBooleanHashCode(this.lz_1) | 0;
+    return this.lz_1.hashCode();
+  }
+  equals(other) {
+    if (this === other)
+      return true;
+    if (!(other instanceof DropIn))
+      return false;
+    if (!this.lz_1.equals(other.lz_1))
+      return false;
+    return true;
+  }
+}
+class WalkIn {
+  constructor(to, fromRight) {
+    this.jz_1 = to;
+    this.kz_1 = fromRight;
+  }
+  toString() {
+    return 'WalkIn(to=' + this.jz_1.toString() + ', fromRight=' + this.kz_1 + ')';
+  }
+  hashCode() {
+    var result = this.jz_1.hashCode();
+    result = imul(result, 31) + getBooleanHashCode(this.kz_1) | 0;
     return result;
   }
   equals(other) {
@@ -2875,42 +2779,42 @@ class WalkIn {
       return true;
     if (!(other instanceof WalkIn))
       return false;
-    if (!this.kz_1.equals(other.kz_1))
+    if (!this.jz_1.equals(other.jz_1))
       return false;
-    if (!(this.lz_1 === other.lz_1))
+    if (!(this.kz_1 === other.kz_1))
       return false;
     return true;
   }
 }
 class Habits {
   constructor(sit, look, groom, stretch, bat, play, dangle, duck) {
-    this.t19_1 = sit;
-    this.u19_1 = look;
-    this.v19_1 = groom;
-    this.w19_1 = stretch;
-    this.x19_1 = bat;
-    this.y19_1 = play;
-    this.z19_1 = dangle;
-    this.a1a_1 = duck;
+    this.l19_1 = sit;
+    this.m19_1 = look;
+    this.n19_1 = groom;
+    this.o19_1 = stretch;
+    this.p19_1 = bat;
+    this.q19_1 = play;
+    this.r19_1 = dangle;
+    this.s19_1 = duck;
   }
 }
 class PetWishes {
   constructor(mind, random) {
-    this.gy_1 = mind;
-    this.hy_1 = random;
-    this.iy_1 = this.gy_1.hx_1;
-    this.jy_1 = getValue(get_HABITS(), this.iy_1);
-    this.ky_1 = PetAction_SIT_getInstance();
-    this.ly_1 = false;
-    this.my_1 = 0.0;
+    this.fy_1 = mind;
+    this.gy_1 = random;
+    this.hy_1 = this.fy_1.hx_1;
+    this.iy_1 = getValue(get_HABITS(), this.hy_1);
+    this.jy_1 = PetAction_SIT_getInstance();
+    this.ky_1 = false;
+    this.ly_1 = 0.0;
   }
-  q19() {
-    return this.my_1 > 0.6;
+  h19() {
+    return this.ly_1 > 0.6;
   }
-  h17() {
-    this.my_1 = 0.0;
+  x16() {
+    this.ly_1 = 0.0;
   }
-  jz(around) {
+  iz(around) {
     // Inline function 'kotlin.collections.filter' call
     var tmp0 = around.ft_1;
     // Inline function 'kotlin.collections.filterTo' call
@@ -2918,7 +2822,7 @@ class PetWishes {
     var _iterator__ex2g4s = tmp0.i1();
     while (_iterator__ex2g4s.j1()) {
       var element = _iterator__ex2g4s.k1();
-      if (!element.pz_1.equals(LedgeKind_FLOOR_getInstance())) {
+      if (!element.oz_1.equals(LedgeKind_FLOOR_getInstance())) {
         destination.e1(element);
       }
     }
@@ -2930,7 +2834,7 @@ class PetWishes {
     var _iterator__ex2g4s_0 = tmp0_0.i1();
     while (_iterator__ex2g4s_0.j1()) {
       var element_0 = _iterator__ex2g4s_0.k1();
-      if (!element_0.pz_1.equals(LedgeKind_ICON_getInstance())) {
+      if (!element_0.oz_1.equals(LedgeKind_ICON_getInstance())) {
         destination_0.e1(element_0);
       }
     }
@@ -2941,23 +2845,23 @@ class PetWishes {
     var _iterator__ex2g4s_1 = hiding.i1();
     while (_iterator__ex2g4s_1.j1()) {
       var item = _iterator__ex2g4s_1.k1();
-      var tmp$ret$8 = to(item, item.pz_1.equals(LedgeKind_FLOOR_getInstance()) ? 1.0 : 3.0);
+      var tmp$ret$8 = to(item, item.oz_1.equals(LedgeKind_FLOOR_getInstance()) ? 1.0 : 3.0);
       destination_1.e1(tmp$ret$8);
     }
-    var climb = this.gy_1.c17(destination_1);
+    var climb = this.fy_1.s16(destination_1);
     // Inline function 'kotlin.collections.buildList' call
     // Inline function 'kotlin.collections.buildListInternal' call
     // Inline function 'kotlin.apply' call
     var this_0 = ArrayList.x1();
-    var shy = this.gy_1.px_1.a3().equals(PetMood_SHY_getInstance());
-    this_0.e1(to(new ClimbUp(this.m13(climb, around)), shy ? 6.0 : 2.0));
+    var shy = this.fy_1.px_1.a3().equals(PetMood_SHY_getInstance());
+    this_0.e1(to(new ClimbUp(this.b13(climb, around)), shy ? 6.0 : 2.0));
     // Inline function 'kotlin.collections.filter' call
     // Inline function 'kotlin.collections.filterTo' call
     var destination_2 = ArrayList.x1();
     var _iterator__ex2g4s_2 = perches.i1();
     while (_iterator__ex2g4s_2.j1()) {
       var element_1 = _iterator__ex2g4s_2.k1();
-      if (equals(around.d1a((element_1.qz_1 + element_1.rz_1 | 0) / 2 | 0, 0), element_1)) {
+      if (equals(around.v19((element_1.pz_1 + element_1.qz_1 | 0) / 2 | 0, 0), element_1)) {
         destination_2.e1(element_1);
       }
     }
@@ -2971,12 +2875,12 @@ class PetWishes {
       tmp_0 = false;
     }
     if (tmp_0) {
-      tmp = this.iy_1.equals(PetKind_CAT_getInstance());
+      tmp = this.hy_1.equals(PetKind_CAT_getInstance());
     } else {
       tmp = false;
     }
     if (tmp) {
-      this_0.e1(to(new DropIn(this.m13(random_0(open, this.hy_1), around)), 3.0));
+      this_0.e1(to(new DropIn(this.b13(random_0(open, this.gy_1), around)), 3.0));
     }
     // Inline function 'kotlin.collections.filter' call
     // Inline function 'kotlin.collections.filterTo' call
@@ -2997,33 +2901,33 @@ class PetWishes {
       tmp_1 = false;
     }
     if (tmp_1) {
-      var spot = this.m13(random_0(sides, this.hy_1), around);
-      this_0.e1(to(new WalkIn(spot, this.hy_1.re()), this.iy_1.equals(PetKind_DOG_getInstance()) ? 5.0 : 1.0));
+      var spot = this.b13(random_0(sides, this.gy_1), around);
+      this_0.e1(to(new WalkIn(spot, this.gy_1.re()), this.hy_1.equals(PetKind_DOG_getInstance()) ? 5.0 : 1.0));
     }
     var choices = this_0.r5();
-    return this.gy_1.c17(choices);
+    return this.fy_1.s16(choices);
   }
-  ny(at, around) {
-    this.gy_1.nx_1.g17();
-    var feels = this.gy_1.px_1.a3();
+  my(at, around) {
+    this.fy_1.nx_1.w16();
+    var feels = this.fy_1.px_1.a3();
     // Inline function 'kotlin.run' call
-    var $this$run = this.gy_1.f17(at, around);
-    var now = $this$run.l18($this$run.e14_1 * (1 - 0.8 * this.my_1));
+    var $this$run = this.fy_1.v16(at, around);
+    var now = $this$run.c18($this$run.u13_1 * (1 - 0.8 * this.ly_1));
     // Inline function 'kotlin.collections.buildList' call
     // Inline function 'kotlin.collections.buildListInternal' call
     // Inline function 'kotlin.apply' call
     var this_0 = ArrayList.x1();
     var watchful = feels.equals(PetMood_CURIOUS_getInstance()) || feels.equals(PetMood_SHY_getInstance());
-    next$rest(this, this_0, PetAction_SIT_getInstance(), this.jy_1.t19_1, rangeTo_0(2.0, 5.0));
-    next$rest(this, this_0, PetAction_LOOK_getInstance(), this.jy_1.u19_1 * (watchful ? 2.5 : 1.0) * 2 * now.h14_1, rangeTo_0(2.5, 5.0));
-    next$rest(this, this_0, PetAction_GROOM_getInstance(), this.jy_1.v19_1, rangeTo_0(2.5, 5.0));
-    next$rest(this, this_0, PetAction_STRETCH_getInstance(), this.jy_1.w19_1 * (this.ky_1.equals(PetAction_SLEEP_getInstance()) ? 25.0 : 1.0), rangeTo_0(1.8, 2.2));
-    next$rest(this, this_0, PetAction_SLEEP_getInstance(), (feels.equals(PetMood_SLEEPY_getInstance()) ? 6.0 : 0.15) * 2 * (1 - now.e14_1), rangeTo_0(10.0, 25.0));
-    if (at == null && this.gy_1.ux_1.equals(PetDoing_ASLEEP_getInstance())) {
+    next$rest(this, this_0, PetAction_SIT_getInstance(), this.iy_1.l19_1, rangeTo_0(2.0, 5.0));
+    next$rest(this, this_0, PetAction_LOOK_getInstance(), this.iy_1.m19_1 * (watchful ? 2.5 : 1.0) * 2 * now.x13_1, rangeTo_0(2.5, 5.0));
+    next$rest(this, this_0, PetAction_GROOM_getInstance(), this.iy_1.n19_1, rangeTo_0(2.5, 5.0));
+    next$rest(this, this_0, PetAction_STRETCH_getInstance(), this.iy_1.o19_1 * (this.jy_1.equals(PetAction_SLEEP_getInstance()) ? 25.0 : 1.0), rangeTo_0(1.8, 2.2));
+    next$rest(this, this_0, PetAction_SLEEP_getInstance(), (feels.equals(PetMood_SLEEPY_getInstance()) ? 6.0 : 0.15) * 2 * (1 - now.u13_1), rangeTo_0(10.0, 25.0));
+    if (at == null && this.fy_1.ux_1.equals(PetDoing_ASLEEP_getInstance())) {
       this_0.e1(to(PetWishes$next$lambda, 60.0));
     }
-    next$rest(this, this_0, PetAction_BAT_getInstance(), this.jy_1.x19_1 * (feels.equals(PetMood_PLAYFUL_getInstance()) ? 3.5 : 1.0) * 2 * now.e14_1, rangeTo_0(1.6, 3.2));
-    next$rest(this, this_0, PetAction_PLAY_getInstance(), this.jy_1.y19_1 * (feels.equals(PetMood_PLAYFUL_getInstance()) ? 3.0 : 0.3) * 2 * now.e14_1, rangeTo_0(1.5, 3.0));
+    next$rest(this, this_0, PetAction_BAT_getInstance(), this.iy_1.p19_1 * (feels.equals(PetMood_PLAYFUL_getInstance()) ? 3.5 : 1.0) * 2 * now.u13_1, rangeTo_0(1.6, 3.2));
+    next$rest(this, this_0, PetAction_PLAY_getInstance(), this.iy_1.q19_1 * (feels.equals(PetMood_PLAYFUL_getInstance()) ? 3.0 : 0.3) * 2 * now.u13_1, rangeTo_0(1.5, 3.0));
     if (feels.equals(PetMood_GRUMPY_getInstance())) {
       next$rest(this, this_0, PetAction_GRUMPY_getInstance(), 5.0, rangeTo_0(3.0, 6.0));
     }
@@ -3041,22 +2945,22 @@ class PetWishes {
         sum = tmp_0 + element.nd_1;
       }
       var tmp$ret$6 = sum;
-      this_0.e1(to(tmp, tmp$ret$6 * (this.ly_1 ? 0.8 : 2.5)));
+      this_0.e1(to(tmp, tmp$ret$6 * (this.ky_1 ? 0.8 : 2.5)));
     }
     var choices = this_0.r5();
-    var step = this.gy_1.c17(choices)();
+    var step = this.fy_1.s16(choices)();
     var tmp_1 = this;
-    tmp_1.ly_1 = step instanceof Beg;
+    tmp_1.ky_1 = step instanceof Beg;
     var tmp_2 = this;
     var tmp_3;
     if (step instanceof Rest) {
-      tmp_3 = step.py_1;
+      tmp_3 = step.oy_1;
     } else {
       if (step instanceof Go) {
-        tmp_3 = step.xy_1;
+        tmp_3 = step.wy_1;
       } else {
         if (step instanceof Beg) {
-          tmp_3 = step.oy_1.au_1.fu_1;
+          tmp_3 = step.ny_1.au_1.fu_1;
         } else {
           var tmp_4;
           if (step instanceof Meet) {
@@ -3076,23 +2980,23 @@ class PetWishes {
         }
       }
     }
-    tmp_2.ky_1 = tmp_3;
-    this.my_1 = coerceIn(this.my_1 + effort(this, this.ky_1) * (1.4 - now.e14_1), 0.0, 1.0);
+    tmp_2.jy_1 = tmp_3;
+    this.ly_1 = coerceIn(this.ly_1 + effort(this, this.jy_1) * (1.4 - now.u13_1), 0.0, 1.0);
     return step;
   }
-  i14(other, at, around) {
-    var gap = numberToInt(PetMeeting_NOSES_getInstance().s16(this.iy_1, around.et_1, other.f13_1, other.i13_1));
-    var side = at.qt_1 < other.g13_1 ? -1 : 1;
+  y13(other, at, around) {
+    var gap = numberToInt(PetMeeting_NOSES_getInstance().i16(this.hy_1, around.et_1, other.t12_1, other.w12_1));
+    var side = at.qt_1 < other.u12_1 ? -1 : 1;
     var margin = numberToInt(around.et_1 * 0.3);
     // Inline function 'kotlin.collections.filter' call
-    var tmp0 = listOf([other.g13_1 + imul(side, gap) | 0, other.g13_1 - imul(side, gap) | 0]);
+    var tmp0 = listOf([other.u12_1 + imul(side, gap) | 0, other.u12_1 - imul(side, gap) | 0]);
     // Inline function 'kotlin.collections.filterTo' call
     var destination = ArrayList.x1();
     var _iterator__ex2g4s = tmp0.i1();
     while (_iterator__ex2g4s.j1()) {
       var element = _iterator__ex2g4s.k1();
-      var containsLower = at.pt_1.qz_1 + margin | 0;
-      if (element <= (at.pt_1.rz_1 - margin | 0) ? containsLower <= element : false) {
+      var containsLower = at.pt_1.pz_1 + margin | 0;
+      if (element <= (at.pt_1.qz_1 - margin | 0) ? containsLower <= element : false) {
         destination.e1(element);
       }
     }
@@ -3103,7 +3007,7 @@ class PetWishes {
       var _iterator__ex2g4s_0 = destination.i1();
       while (_iterator__ex2g4s_0.j1()) {
         var element_0 = _iterator__ex2g4s_0.k1();
-        var tmp0_0 = around.c1a(at.pt_1);
+        var tmp0_0 = around.u19(at.pt_1);
         var tmp$ret$6;
         $l$block_0: {
           // Inline function 'kotlin.collections.none' call
@@ -3120,7 +3024,7 @@ class PetWishes {
           var _iterator__ex2g4s_1 = tmp0_0.i1();
           while (_iterator__ex2g4s_1.j1()) {
             var element_1 = _iterator__ex2g4s_1.k1();
-            if (!(element_1.e13_1 === other.e13_1) && abs(element_1.g13_1 - element_0 | 0) < 0.4 * element_1.i13_1) {
+            if (!(element_1.s12_1 === other.s12_1) && abs(element_1.u12_1 - element_0 | 0) < 0.4 * element_1.w12_1) {
               tmp$ret$6 = false;
               break $l$block_0;
             }
@@ -3144,7 +3048,7 @@ class PetWishes {
     }
     return tmp_0;
   }
-  tz(at, around) {
+  sz(at, around) {
     // Inline function 'kotlin.collections.filter' call
     var tmp0 = around.ft_1;
     // Inline function 'kotlin.collections.filterTo' call
@@ -3152,7 +3056,7 @@ class PetWishes {
     var _iterator__ex2g4s = tmp0.i1();
     while (_iterator__ex2g4s.j1()) {
       var element = _iterator__ex2g4s.k1();
-      if (!element.pz_1.equals(LedgeKind_ICON_getInstance())) {
+      if (!element.oz_1.equals(LedgeKind_ICON_getInstance())) {
         destination.e1(element);
       }
     }
@@ -3170,15 +3074,15 @@ class PetWishes {
         break $l$block_0;
       }
       var it = minElem;
-      var tmp0_0 = coerceIn_0(at.qt_1, it.qz_1, it.rz_1) - at.qt_1 | 0;
+      var tmp0_0 = coerceIn_0(at.qt_1, it.pz_1, it.qz_1) - at.qt_1 | 0;
       // Inline function 'kotlin.math.hypot' call
-      var y = it.sz_1 - at.pt_1.sz_1 | 0;
+      var y = it.rz_1 - at.pt_1.rz_1 | 0;
       var minValue = hypot(tmp0_0, y);
       do {
         var e = iterator.k1();
-        var tmp0_1 = coerceIn_0(at.qt_1, e.qz_1, e.rz_1) - at.qt_1 | 0;
+        var tmp0_1 = coerceIn_0(at.qt_1, e.pz_1, e.qz_1) - at.qt_1 | 0;
         // Inline function 'kotlin.math.hypot' call
-        var y_0 = e.sz_1 - at.pt_1.sz_1 | 0;
+        var y_0 = e.rz_1 - at.pt_1.rz_1 | 0;
         var v = hypot(tmp0_1, y_0);
         if (compareTo(minValue, v) > 0) {
           minElem = e;
@@ -3194,22 +3098,22 @@ class PetWishes {
       tmp = null;
     } else {
       // Inline function 'kotlin.let' call
-      tmp = this.m13(tmp0_safe_receiver, around);
+      tmp = this.b13(tmp0_safe_receiver, around);
     }
     return tmp;
   }
-  m13(ledge, around) {
+  b13(ledge, around) {
     var tmp0 = around.et_1 * 0.5;
     // Inline function 'kotlin.comparisons.minOf' call
     var b = ledge.rt() / 2.0;
     var tmp$ret$0 = Math.min(tmp0, b);
     var margin = numberToInt(tmp$ret$0);
-    var left = ledge.qz_1 + margin | 0;
-    var right = ledge.rz_1 - margin | 0;
+    var left = ledge.pz_1 + margin | 0;
+    var right = ledge.qz_1 - margin | 0;
     if (right <= left)
-      return new PetSpot(ledge, (ledge.qz_1 + ledge.rz_1 | 0) / 2 | 0);
-    if (around.c1a(ledge).r1())
-      return new PetSpot(ledge, this.hy_1.oe(left, right));
+      return new PetSpot(ledge, (ledge.pz_1 + ledge.qz_1 | 0) / 2 | 0);
+    if (around.u19(ledge).r1())
+      return new PetSpot(ledge, this.gy_1.oe(left, right));
     // Inline function 'kotlin.collections.List' call
     // Inline function 'kotlin.collections.MutableList' call
     var list = ArrayList.p1(6);
@@ -3219,7 +3123,7 @@ class PetWishes {
       do {
         var index = inductionVariable;
         inductionVariable = inductionVariable + 1 | 0;
-        var tmp$ret$5 = this.hy_1.oe(left, right);
+        var tmp$ret$5 = this.gy_1.oe(left, right);
         list.e1(tmp$ret$5);
       }
        while (inductionVariable < 6);
@@ -3231,7 +3135,7 @@ class PetWishes {
       var _iterator__ex2g4s = places.i1();
       while (_iterator__ex2g4s.j1()) {
         var element = _iterator__ex2g4s.k1();
-        if (around.b1a(ledge, element) > 0) {
+        if (around.t19(ledge, element) > 0) {
           tmp$ret$7 = element;
           break $l$block;
         }
@@ -3253,10 +3157,10 @@ class PetWishes {
           break $l$block_0;
         }
         var it = maxElem;
-        var maxValue = around.b1a(ledge, it);
+        var maxValue = around.t19(ledge, it);
         do {
           var e = iterator.k1();
-          var v = around.b1a(ledge, e);
+          var v = around.t19(ledge, e);
           if (compareTo(maxValue, v) < 0) {
             maxElem = e;
             maxValue = v;
@@ -3314,22 +3218,22 @@ class Box {
 class LedgeKind extends Enum {}
 class Ledge {
   constructor(kind, left, right, y) {
-    this.pz_1 = kind;
-    this.qz_1 = left;
-    this.rz_1 = right;
-    this.sz_1 = y;
+    this.oz_1 = kind;
+    this.pz_1 = left;
+    this.qz_1 = right;
+    this.rz_1 = y;
   }
   rt() {
-    return this.rz_1 - this.qz_1 | 0;
+    return this.qz_1 - this.pz_1 | 0;
   }
   toString() {
-    return 'Ledge(kind=' + this.pz_1.toString() + ', left=' + this.qz_1 + ', right=' + this.rz_1 + ', y=' + this.sz_1 + ')';
+    return 'Ledge(kind=' + this.oz_1.toString() + ', left=' + this.pz_1 + ', right=' + this.qz_1 + ', y=' + this.rz_1 + ')';
   }
   hashCode() {
-    var result = this.pz_1.hashCode();
+    var result = this.oz_1.hashCode();
+    result = imul(result, 31) + this.pz_1 | 0;
     result = imul(result, 31) + this.qz_1 | 0;
     result = imul(result, 31) + this.rz_1 | 0;
-    result = imul(result, 31) + this.sz_1 | 0;
     return result;
   }
   equals(other) {
@@ -3337,13 +3241,13 @@ class Ledge {
       return true;
     if (!(other instanceof Ledge))
       return false;
-    if (!this.pz_1.equals(other.pz_1))
+    if (!this.oz_1.equals(other.oz_1))
+      return false;
+    if (!(this.pz_1 === other.pz_1))
       return false;
     if (!(this.qz_1 === other.qz_1))
       return false;
     if (!(this.rz_1 === other.rz_1))
-      return false;
-    if (!(this.sz_1 === other.sz_1))
       return false;
     return true;
   }
@@ -3376,35 +3280,35 @@ class PetSpot {
 class Neighbor {
   constructor(id, kind, x, y, unit, with_0) {
     with_0 = with_0 === VOID ? null : with_0;
-    this.e13_1 = id;
-    this.f13_1 = kind;
-    this.g13_1 = x;
-    this.h13_1 = y;
-    this.i13_1 = unit;
-    this.j13_1 = with_0;
+    this.s12_1 = id;
+    this.t12_1 = kind;
+    this.u12_1 = x;
+    this.v12_1 = y;
+    this.w12_1 = unit;
+    this.x12_1 = with_0;
   }
-  e1a(id, kind, x, y, unit, with_0) {
+  w19(id, kind, x, y, unit, with_0) {
     return new Neighbor(id, kind, x, y, unit, with_0);
   }
-  f1a(id, kind, x, y, unit, with_0, $super) {
-    id = id === VOID ? this.e13_1 : id;
-    kind = kind === VOID ? this.f13_1 : kind;
-    x = x === VOID ? this.g13_1 : x;
-    y = y === VOID ? this.h13_1 : y;
-    unit = unit === VOID ? this.i13_1 : unit;
-    with_0 = with_0 === VOID ? this.j13_1 : with_0;
-    return $super === VOID ? this.e1a(id, kind, x, y, unit, with_0) : $super.e1a.call(this, id, kind, x, y, unit, with_0);
+  x19(id, kind, x, y, unit, with_0, $super) {
+    id = id === VOID ? this.s12_1 : id;
+    kind = kind === VOID ? this.t12_1 : kind;
+    x = x === VOID ? this.u12_1 : x;
+    y = y === VOID ? this.v12_1 : y;
+    unit = unit === VOID ? this.w12_1 : unit;
+    with_0 = with_0 === VOID ? this.x12_1 : with_0;
+    return $super === VOID ? this.w19(id, kind, x, y, unit, with_0) : $super.w19.call(this, id, kind, x, y, unit, with_0);
   }
   toString() {
-    return 'Neighbor(id=' + this.e13_1.toString() + ', kind=' + this.f13_1.toString() + ', x=' + this.g13_1 + ', y=' + this.h13_1 + ', unit=' + this.i13_1 + ', with=' + toString_1(this.j13_1) + ')';
+    return 'Neighbor(id=' + this.s12_1.toString() + ', kind=' + this.t12_1.toString() + ', x=' + this.u12_1 + ', y=' + this.v12_1 + ', unit=' + this.w12_1 + ', with=' + toString_1(this.x12_1) + ')';
   }
   hashCode() {
-    var result = getBigIntHashCode(this.e13_1);
-    result = imul(result, 31) + this.f13_1.hashCode() | 0;
-    result = imul(result, 31) + this.g13_1 | 0;
-    result = imul(result, 31) + this.h13_1 | 0;
-    result = imul(result, 31) + getNumberHashCode(this.i13_1) | 0;
-    result = imul(result, 31) + (this.j13_1 == null ? 0 : getBigIntHashCode(this.j13_1)) | 0;
+    var result = getBigIntHashCode(this.s12_1);
+    result = imul(result, 31) + this.t12_1.hashCode() | 0;
+    result = imul(result, 31) + this.u12_1 | 0;
+    result = imul(result, 31) + this.v12_1 | 0;
+    result = imul(result, 31) + getNumberHashCode(this.w12_1) | 0;
+    result = imul(result, 31) + (this.x12_1 == null ? 0 : getBigIntHashCode(this.x12_1)) | 0;
     return result;
   }
   equals(other) {
@@ -3412,17 +3316,17 @@ class Neighbor {
       return true;
     if (!(other instanceof Neighbor))
       return false;
-    if (!(this.e13_1 === other.e13_1))
+    if (!(this.s12_1 === other.s12_1))
       return false;
-    if (!this.f13_1.equals(other.f13_1))
+    if (!this.t12_1.equals(other.t12_1))
       return false;
-    if (!(this.g13_1 === other.g13_1))
+    if (!(this.u12_1 === other.u12_1))
       return false;
-    if (!(this.h13_1 === other.h13_1))
+    if (!(this.v12_1 === other.v12_1))
       return false;
-    if (!equals(this.i13_1, other.i13_1))
+    if (!equals(this.w12_1, other.w12_1))
       return false;
-    if (!(this.j13_1 == other.j13_1))
+    if (!(this.x12_1 == other.x12_1))
       return false;
     return true;
   }
@@ -3440,7 +3344,7 @@ class Surroundings {
     this.ht_1 = place;
     this.it_1 = others;
   }
-  c1a(ledge) {
+  u19(ledge) {
     // Inline function 'kotlin.collections.filter' call
     var tmp0 = this.it_1;
     // Inline function 'kotlin.collections.filterTo' call
@@ -3449,10 +3353,10 @@ class Surroundings {
     while (_iterator__ex2g4s.j1()) {
       var element = _iterator__ex2g4s.k1();
       var tmp;
-      if (abs(element.h13_1 - ledge.sz_1 | 0) <= this.et_1 * 0.2) {
-        var containsLower = ledge.qz_1;
-        var containsUpper = ledge.rz_1;
-        var containsArg = element.g13_1;
+      if (abs(element.v12_1 - ledge.rz_1 | 0) <= this.et_1 * 0.2) {
+        var containsLower = ledge.pz_1;
+        var containsUpper = ledge.qz_1;
+        var containsArg = element.u12_1;
         tmp = containsLower <= containsArg ? containsArg <= containsUpper : false;
       } else {
         tmp = false;
@@ -3463,8 +3367,8 @@ class Surroundings {
     }
     return destination;
   }
-  b1a(ledge, x) {
-    var tmp0 = this.c1a(ledge);
+  t19(ledge, x) {
+    var tmp0 = this.u19(ledge);
     var tmp$ret$0;
     $l$block: {
       // Inline function 'kotlin.collections.minOfOrNull' call
@@ -3474,10 +3378,10 @@ class Surroundings {
         break $l$block;
       }
       var it = iterator.k1();
-      var minValue = abs(it.g13_1 - x | 0) - (it.i13_1 + this.et_1) * 0.4;
+      var minValue = abs(it.u12_1 - x | 0) - (it.w12_1 + this.et_1) * 0.4;
       while (iterator.j1()) {
         var it_0 = iterator.k1();
-        var v = abs(it_0.g13_1 - x | 0) - (it_0.i13_1 + this.et_1) * 0.4;
+        var v = abs(it_0.u12_1 - x | 0) - (it_0.w12_1 + this.et_1) * 0.4;
         // Inline function 'kotlin.comparisons.minOf' call
         var a = minValue;
         minValue = Math.min(a, v);
@@ -3487,7 +3391,7 @@ class Surroundings {
     var tmp0_elvis_lhs = tmp$ret$0;
     var room = tmp0_elvis_lhs == null ? 3.4028235E38 : tmp0_elvis_lhs;
     var tmp;
-    if (this.n13(ledge, x)) {
+    if (this.c13(ledge, x)) {
       // Inline function 'kotlin.comparisons.minOf' call
       var b = -this.et_1;
       tmp = Math.min(room, b);
@@ -3496,8 +3400,8 @@ class Surroundings {
     }
     return tmp;
   }
-  n13(ledge, x) {
-    var here = this.c1a(ledge);
+  c13(ledge, x) {
+    var here = this.u19(ledge);
     var tmp$ret$0;
     $l$block_2: {
       // Inline function 'kotlin.collections.any' call
@@ -3523,7 +3427,7 @@ class Surroundings {
             var _iterator__ex2g4s_0 = here.i1();
             while (_iterator__ex2g4s_0.j1()) {
               var element_0 = _iterator__ex2g4s_0.k1();
-              if (element_0.e13_1 === element.j13_1) {
+              if (element_0.s12_1 === element.x12_1) {
                 tmp$ret$3 = element_0;
                 break $l$block_0;
               }
@@ -3539,14 +3443,14 @@ class Surroundings {
             tmp_0 = tmp0_elvis_lhs;
           }
           var other = tmp_0;
-          var tmp0 = element.g13_1;
+          var tmp0 = element.u12_1;
           // Inline function 'kotlin.comparisons.minOf' call
-          var b = other.g13_1;
+          var b = other.u12_1;
           var containsLower = Math.min(tmp0, b);
           var tmp_1;
-          var tmp0_0 = element.g13_1;
+          var tmp0_0 = element.u12_1;
           // Inline function 'kotlin.comparisons.maxOf' call
-          var b_0 = other.g13_1;
+          var b_0 = other.u12_1;
           if (x <= Math.max(tmp0_0, b_0)) {
             tmp_1 = containsLower <= x;
           } else {
@@ -3563,7 +3467,7 @@ class Surroundings {
     }
     return tmp$ret$0;
   }
-  d1a(x, y) {
+  v19(x, y) {
     // Inline function 'kotlin.collections.filter' call
     var tmp0 = this.ft_1;
     // Inline function 'kotlin.collections.filterTo' call
@@ -3572,9 +3476,9 @@ class Surroundings {
     while (_iterator__ex2g4s.j1()) {
       var element = _iterator__ex2g4s.k1();
       var tmp;
-      var containsLower = element.qz_1;
-      if (x <= element.rz_1 ? containsLower <= x : false) {
-        tmp = element.sz_1 >= y;
+      var containsLower = element.pz_1;
+      if (x <= element.qz_1 ? containsLower <= x : false) {
+        tmp = element.rz_1 >= y;
       } else {
         tmp = false;
       }
@@ -3595,10 +3499,10 @@ class Surroundings {
         tmp$ret$3 = minElem;
         break $l$block_0;
       }
-      var minValue = minElem.sz_1;
+      var minValue = minElem.rz_1;
       do {
         var e = iterator.k1();
-        var v = e.sz_1;
+        var v = e.rz_1;
         if (compareTo(minValue, v) > 0) {
           minElem = e;
           minValue = v;
@@ -3609,7 +3513,7 @@ class Surroundings {
     }
     return tmp$ret$3;
   }
-  g1a(x, y, placed) {
+  y19(x, y, placed) {
     var reach = numberToInt(this.et_1 * 0.6);
     if (placed) {
       // Inline function 'kotlin.collections.filter' call
@@ -3620,9 +3524,9 @@ class Surroundings {
       while (_iterator__ex2g4s.j1()) {
         var element = _iterator__ex2g4s.k1();
         var tmp;
-        var containsLower = element.qz_1 - (reach / 2 | 0) | 0;
-        if (x <= (element.rz_1 + (reach / 2 | 0) | 0) ? containsLower <= x : false) {
-          tmp = abs(element.sz_1 - y | 0) <= this.et_1 * 0.75;
+        var containsLower = element.pz_1 - (reach / 2 | 0) | 0;
+        if (x <= (element.qz_1 + (reach / 2 | 0) | 0) ? containsLower <= x : false) {
+          tmp = abs(element.rz_1 - y | 0) <= this.et_1 * 0.75;
         } else {
           tmp = false;
         }
@@ -3644,10 +3548,10 @@ class Surroundings {
           break $l$block_0;
         }
         var it = minElem;
-        var minValue = abs(it.sz_1 - y | 0);
+        var minValue = abs(it.rz_1 - y | 0);
         do {
           var e = iterator.k1();
-          var v = abs(e.sz_1 - y | 0);
+          var v = abs(e.rz_1 - y | 0);
           if (compareTo(minValue, v) > 0) {
             minElem = e;
             minValue = v;
@@ -3661,10 +3565,10 @@ class Surroundings {
         null;
       else {
         // Inline function 'kotlin.let' call
-        return new PetSpot(tmp0_safe_receiver, coerceIn_0(x, tmp0_safe_receiver.qz_1, tmp0_safe_receiver.rz_1));
+        return new PetSpot(tmp0_safe_receiver, coerceIn_0(x, tmp0_safe_receiver.pz_1, tmp0_safe_receiver.qz_1));
       }
     }
-    var tmp1_elvis_lhs = this.d1a(x, y);
+    var tmp1_elvis_lhs = this.v19(x, y);
     var tmp_0;
     if (tmp1_elvis_lhs == null) {
       // Inline function 'kotlin.collections.filter' call
@@ -3675,9 +3579,9 @@ class Surroundings {
       while (_iterator__ex2g4s_0.j1()) {
         var element_0 = _iterator__ex2g4s_0.k1();
         var tmp_1;
-        var containsLower_0 = element_0.qz_1 - reach | 0;
-        if (x <= (element_0.rz_1 + reach | 0) ? containsLower_0 <= x : false) {
-          tmp_1 = element_0.sz_1 >= y;
+        var containsLower_0 = element_0.pz_1 - reach | 0;
+        if (x <= (element_0.qz_1 + reach | 0) ? containsLower_0 <= x : false) {
+          tmp_1 = element_0.rz_1 >= y;
         } else {
           tmp_1 = false;
         }
@@ -3698,10 +3602,10 @@ class Surroundings {
           tmp$ret$11 = minElem_0;
           break $l$block_2;
         }
-        var minValue_0 = minElem_0.sz_1;
+        var minValue_0 = minElem_0.rz_1;
         do {
           var e_0 = iterator_0.k1();
-          var v_0 = e_0.sz_1;
+          var v_0 = e_0.rz_1;
           if (compareTo(minValue_0, v_0) > 0) {
             minElem_0 = e_0;
             minValue_0 = v_0;
@@ -3722,7 +3626,7 @@ class Surroundings {
       tmp_2 = tmp2_elvis_lhs;
     }
     var ledge = tmp_2;
-    return new PetSpot(ledge, coerceIn_0(x, ledge.qz_1, ledge.rz_1));
+    return new PetSpot(ledge, coerceIn_0(x, ledge.pz_1, ledge.qz_1));
   }
   toString() {
     return 'Surroundings(app=' + this.ct_1 + ', screen=' + this.dt_1.toString() + ', unit=' + this.et_1 + ', ledges=' + toString(this.ft_1) + ', busy=' + this.gt_1 + ', place=' + this.ht_1.toString() + ', others=' + toString(this.it_1) + ')';
@@ -3761,113 +3665,113 @@ class Surroundings {
 }
 class Manners {
   constructor(chewing, lifts, tug, shake) {
-    this.d1b_1 = chewing;
-    this.e1b_1 = lifts;
-    this.f1b_1 = tug;
-    this.g1b_1 = shake;
+    this.v1a_1 = chewing;
+    this.w1a_1 = lifts;
+    this.x1a_1 = tug;
+    this.y1a_1 = shake;
   }
 }
 class PetAnimator {
   constructor(kind, gaze, hand) {
     gaze = gaze === VOID ? new PetGaze() : gaze;
     hand = hand === VOID ? new PetHand() : hand;
-    this.j1c_1 = kind;
-    this.k1c_1 = hand;
-    this.l1c_1 = Companion_getInstance_13().m1b(this.j1c_1);
-    this.m1c_1 = new PetBones(this.l1c_1);
-    this.n1c_1 = new PetFeet(this.l1c_1);
-    this.o1c_1 = new PetSprings(this.l1c_1);
-    this.p1c_1 = new PetBreath(this.j1c_1);
-    this.q1c_1 = new PetWatch(gaze);
-    this.r1c_1 = new PetFeel(this.k1c_1, this.j1c_1);
-    this.s1c_1 = new PetBlend();
-    this.t1c_1 = new Spring(13.0, 0.9);
-    this.u1c_1 = new Spring(11.0, 1.0);
-    this.v1c_1 = new Spring(2.6, 0.7);
-    this.w1c_1 = 0.0;
-    this.x1c_1 = new PetPose();
-    this.y1c_1 = new PetPose();
-    this.z1c_1 = new PetPose();
-    this.a1d_1 = new PetPose();
-    this.b1d_1 = 0n;
+    this.b1c_1 = kind;
+    this.c1c_1 = hand;
+    this.d1c_1 = Companion_getInstance_13().e1b(this.b1c_1);
+    this.e1c_1 = new PetBones(this.d1c_1);
+    this.f1c_1 = new PetFeet(this.d1c_1);
+    this.g1c_1 = new PetSprings(this.d1c_1);
+    this.h1c_1 = new PetBreath(this.b1c_1);
+    this.i1c_1 = new PetWatch(gaze);
+    this.j1c_1 = new PetFeel(this.c1c_1, this.b1c_1);
+    this.k1c_1 = new PetBlend();
+    this.l1c_1 = new Spring(13.0, 0.9);
+    this.m1c_1 = new Spring(11.0, 1.0);
+    this.n1c_1 = new Spring(2.6, 0.7);
+    this.o1c_1 = 0.0;
+    this.p1c_1 = new PetPose();
+    this.q1c_1 = new PetPose();
+    this.r1c_1 = new PetPose();
+    this.s1c_1 = new PetPose();
+    this.t1c_1 = 0n;
+    this.u1c_1 = 0n;
+    this.v1c_1 = new PetPose();
+    this.w1c_1 = new PetPose();
+    this.x1c_1 = new PetMove(this.b1c_1, new PetState(PetAction_SIT_getInstance()));
+    this.y1c_1 = 0n;
+    this.z1c_1 = 0n;
+    this.a1d_1 = false;
+    this.b1d_1 = 0.3;
     this.c1d_1 = 0n;
-    this.d1d_1 = new PetPose();
-    this.e1d_1 = new PetPose();
-    this.f1d_1 = new PetMove(this.j1c_1, new PetState(PetAction_SIT_getInstance()));
-    this.g1d_1 = 0n;
-    this.h1d_1 = 0n;
-    this.i1d_1 = false;
-    this.j1d_1 = 0.3;
-    this.k1d_1 = 0n;
-    this.l1d_1 = 1.0;
-    this.m1d_1 = 0.0;
-    this.n1d_1 = 0.0;
-    this.o1d_1 = 0.3;
-    this.p1d_1 = 0.0;
-    this.q1d_1 = 0.0;
-    this.r1d_1 = 0.0;
-    this.s1d_1 = 0.0;
-    this.t1d_1 = true;
+    this.d1d_1 = 1.0;
+    this.e1d_1 = 0.0;
+    this.f1d_1 = 0.0;
+    this.g1d_1 = 0.3;
+    this.h1d_1 = 0.0;
+    this.i1d_1 = 0.0;
+    this.j1d_1 = 0.0;
+    this.k1d_1 = 0.0;
+    this.l1d_1 = true;
   }
-  s1g(newState, now) {
-    if (this.i1d_1 && newState.equals(this.f1d_1.k1a_1))
+  k1g(newState, now) {
+    if (this.a1d_1 && newState.equals(this.x1c_1.c1a_1))
       return Unit_instance;
-    if (this.i1d_1) {
+    if (this.a1d_1) {
       update(this, now);
     }
-    var old = this.f1d_1.k1a_1;
-    if (this.i1d_1 && newState.vs_1 === old.vs_1 && !(newState.ys_1 == null) && equals(newState.ys_1, old.ys_1))
+    var old = this.x1c_1.c1a_1;
+    if (this.a1d_1 && newState.vs_1 === old.vs_1 && !(newState.ys_1 == null) && equals(newState.ys_1, old.ys_1))
       return stay(this, newState, now);
-    this.f1d_1 = new PetMove(this.j1c_1, newState, this.i1d_1 ? headStart(this, old, newState) : 0.0);
-    this.m1d_1 = this.i1d_1 ? this.y1c_1.z1a(Bend_TURN_getInstance()) : newState.i19();
-    this.n1d_1 = newState.i19();
-    this.o1d_1 = secondsToTurn(this, newState);
+    this.x1c_1 = new PetMove(this.b1c_1, newState, this.a1d_1 ? headStart(this, old, newState) : 0.0);
+    this.e1d_1 = this.a1d_1 ? this.q1c_1.r1a(Bend_TURN_getInstance()) : newState.z18();
+    this.f1d_1 = newState.z18();
+    this.g1d_1 = secondsToTurn(this, newState);
     unwind(this);
-    if (newState.g19())
-      this.n1d_1 = this.n1d_1 + 360.0 * newState.at();
-    if (!this.i1d_1) {
-      setAction(this.z1c_1, this.f1d_1, 0.0);
+    if (newState.x18())
+      this.f1d_1 = this.f1d_1 + 360.0 * newState.at();
+    if (!this.a1d_1) {
+      setAction(this.r1c_1, this.x1c_1, 0.0);
     }
-    this.j1d_1 = secondsToBlend(this, old, newState);
+    this.b1d_1 = secondsToBlend(this, old, newState);
     var tmp0_elvis_lhs = old.ys_1;
     var isPetted = !((tmp0_elvis_lhs == null ? newState.ys_1 : tmp0_elvis_lhs) == null);
-    this.s1c_1.t1g(this.z1c_1, this.a1d_1, sinceBefore(this, now), this.j1d_1, this.i1d_1 && isPetted);
-    this.k1d_1 = now;
-    this.l1d_1 = this.m1c_1.d1e_1;
-    this.r1d_1 = this.r1d_1 + this.q1d_1;
-    this.p1d_1 = 0.0;
-    this.q1d_1 = 0.0;
-    this.g1d_1 = now;
-    if (!this.i1d_1) {
+    this.k1c_1.l1g(this.r1c_1, this.s1c_1, sinceBefore(this, now), this.b1d_1, this.a1d_1 && isPetted);
+    this.c1d_1 = now;
+    this.d1d_1 = this.e1c_1.v1d_1;
+    this.j1d_1 = this.j1d_1 + this.i1d_1;
+    this.h1d_1 = 0.0;
+    this.i1d_1 = 0.0;
+    this.y1c_1 = now;
+    if (!this.a1d_1) {
       var tmp = this;
       // Inline function 'kotlin.Long.minus' call
-      tmp.h1d_1 = subtract(now, fromInt(1000));
+      tmp.z1c_1 = subtract(now, fromInt(1000));
     }
-    this.i1d_1 = true;
+    this.a1d_1 = true;
   }
-  u1g(newWeight) {
-    this.w1c_1 = newWeight;
-    if (!this.i1d_1) {
-      this.v1c_1.v1g(this.w1c_1);
+  m1g(newWeight) {
+    this.o1c_1 = newWeight;
+    if (!this.a1d_1) {
+      this.n1c_1.n1g(this.o1c_1);
     }
   }
-  w1g(now) {
+  o1g(now) {
     update(this, now);
-    return this.m1c_1.b1e_1;
+    return this.e1c_1.t1d_1;
   }
 }
 class Companion_6 {
   constructor() {
     Companion_instance_7 = this;
-    this.x1g_1 = get_entries_3();
-    this.y1g_1 = 1.5;
+    this.p1g_1 = get_entries_3();
+    this.q1g_1 = 1.5;
     var tmp = this;
     var tmp_0 = 0;
-    var tmp_1 = this.x1g_1.l1();
+    var tmp_1 = this.p1g_1.l1();
     var tmp_2 = new Float32Array(tmp_1);
     while (tmp_0 < tmp_1) {
       var tmp_3 = tmp_0;
-      switch (Companion_getInstance_6().x1g_1.s1(tmp_3).g3_1) {
+      switch (Companion_getInstance_6().p1g_1.s1(tmp_3).g3_1) {
         case 20:
         case 24:
         case 25:
@@ -3898,74 +3802,74 @@ class Companion_6 {
       tmp_2[tmp_3] = tmp$ret$0;
       tmp_0 = tmp_0 + 1 | 0;
     }
-    tmp.z1g_1 = tmp_2;
+    tmp.r1g_1 = tmp_2;
     var tmp_4 = this;
     // Inline function 'kotlin.let' call
     var lengths = setOf([Bend_LIFT_getInstance(), Bend_SINK_getInstance(), Bend_SHIFT_getInstance(), Bend_SQUASH_getInstance(), Bend_SHADOW_getInstance(), Bend_BREATH_getInstance(), Bend_EYES_getInstance(), Bend_SMILE_getInstance(), Bend_PUPILS_getInstance(), Bend_MOUTH_getInstance(), Bend_TONGUE_getInstance(), Bend_FRONT_LEFT_UP_getInstance(), Bend_FRONT_LEFT_FORWARD_getInstance(), Bend_FRONT_RIGHT_UP_getInstance(), Bend_FRONT_RIGHT_FORWARD_getInstance(), Bend_HIND_LEFT_UP_getInstance(), Bend_HIND_LEFT_FORWARD_getInstance(), Bend_HIND_RIGHT_UP_getInstance(), Bend_HIND_RIGHT_FORWARD_getInstance(), Bend_FRONT_LEFT_SIDE_getInstance(), Bend_FRONT_RIGHT_SIDE_getInstance(), Bend_HIND_LEFT_SIDE_getInstance(), Bend_HIND_RIGHT_SIDE_getInstance(), Bend_LOOSE_getInstance(), Bend_FRONT_HANG_getInstance(), Bend_FRONT_REACH_getInstance(), Bend_HIND_HANG_getInstance(), Bend_HIND_REACH_getInstance()]);
     var tmp_5 = 0;
-    var tmp_6 = Companion_getInstance_6().x1g_1.l1();
+    var tmp_6 = Companion_getInstance_6().p1g_1.l1();
     var tmp_7 = booleanArray(tmp_6);
     while (tmp_5 < tmp_6) {
       var tmp_8 = tmp_5;
-      tmp_7[tmp_8] = lengths.y1(Companion_getInstance_6().x1g_1.s1(tmp_8));
+      tmp_7[tmp_8] = lengths.y1(Companion_getInstance_6().p1g_1.s1(tmp_8));
       tmp_5 = tmp_5 + 1 | 0;
     }
-    tmp_4.a1h_1 = tmp_7;
+    tmp_4.s1g_1 = tmp_7;
     var tmp_9 = this;
     // Inline function 'kotlin.let' call
     var those = setOf([Bend_LIFT_getInstance(), Bend_EYES_getInstance(), Bend_SMILE_getInstance(), Bend_MOUTH_getInstance(), Bend_TONGUE_getInstance(), Bend_LOOSE_getInstance(), Bend_FRONT_LEFT_UP_getInstance(), Bend_FRONT_RIGHT_UP_getInstance(), Bend_HIND_LEFT_UP_getInstance(), Bend_HIND_RIGHT_UP_getInstance(), Bend_FRONT_LEFT_FOLD_getInstance(), Bend_FRONT_RIGHT_FOLD_getInstance(), Bend_HIND_LEFT_FOLD_getInstance(), Bend_HIND_RIGHT_FOLD_getInstance()]);
     var tmp_10 = 0;
-    var tmp_11 = Companion_getInstance_6().x1g_1.l1();
+    var tmp_11 = Companion_getInstance_6().p1g_1.l1();
     var tmp_12 = booleanArray(tmp_11);
     while (tmp_10 < tmp_11) {
       var tmp_13 = tmp_10;
-      tmp_12[tmp_13] = those.y1(Companion_getInstance_6().x1g_1.s1(tmp_13));
+      tmp_12[tmp_13] = those.y1(Companion_getInstance_6().p1g_1.s1(tmp_13));
       tmp_10 = tmp_10 + 1 | 0;
     }
-    tmp_9.b1h_1 = tmp_12;
+    tmp_9.t1g_1 = tmp_12;
   }
-  c1h(_this__u8e3s4, bend) {
+  u1g(_this__u8e3s4, bend) {
     return _this__u8e3s4[bend.g3_1];
   }
 }
 class PetBlend {
   constructor() {
     Companion_getInstance_6();
-    this.u1d_1 = new Float32Array(get_entries_3().l1());
-    this.v1d_1 = new Float32Array(get_entries_3().l1());
-    this.w1d_1 = 0.3;
-    this.x1d_1 = false;
-    this.y1d_1 = false;
+    this.m1d_1 = new Float32Array(get_entries_3().l1());
+    this.n1d_1 = new Float32Array(get_entries_3().l1());
+    this.o1d_1 = 0.3;
+    this.p1d_1 = false;
+    this.q1d_1 = false;
   }
-  t1g(plain, before, passed, seconds, isAlive) {
-    this.w1d_1 = seconds;
-    this.x1d_1 = isAlive;
-    this.y1d_1 = false;
-    var _iterator__ex2g4s = Companion_getInstance_6().x1g_1.i1();
+  l1g(plain, before, passed, seconds, isAlive) {
+    this.o1d_1 = seconds;
+    this.p1d_1 = isAlive;
+    this.q1d_1 = false;
+    var _iterator__ex2g4s = Companion_getInstance_6().p1g_1.i1();
     while (_iterator__ex2g4s.j1()) {
       var bend = _iterator__ex2g4s.k1();
-      this.u1d_1[bend.g3_1] = plain.z1a(bend);
-      setSpeed(this, bend, plain.z1a(bend) - before.z1a(bend), passed);
+      this.m1d_1[bend.g3_1] = plain.r1a(bend);
+      setSpeed(this, bend, plain.r1a(bend) - before.r1a(bend), passed);
     }
   }
-  z1d(plain, before, next, soon, passed, seconds) {
-    this.w1d_1 = seconds;
-    this.x1d_1 = true;
-    this.y1d_1 = true;
-    var _iterator__ex2g4s = Companion_getInstance_6().x1g_1.i1();
+  r1d(plain, before, next, soon, passed, seconds) {
+    this.o1d_1 = seconds;
+    this.p1d_1 = true;
+    this.q1d_1 = true;
+    var _iterator__ex2g4s = Companion_getInstance_6().p1g_1.i1();
     while (_iterator__ex2g4s.j1()) {
       var bend = _iterator__ex2g4s.k1();
-      this.u1d_1[bend.g3_1] = plain.z1a(bend) - next.z1a(bend);
-      setSpeed(this, bend, plain.z1a(bend) - before.z1a(bend) - soon.z1a(bend) + next.z1a(bend), passed);
+      this.m1d_1[bend.g3_1] = plain.r1a(bend) - next.r1a(bend);
+      setSpeed(this, bend, plain.r1a(bend) - before.r1a(bend) - soon.r1a(bend) + next.r1a(bend), passed);
     }
   }
-  k1g(time) {
-    return time < (this.x1d_1 ? this.w1d_1 * 1.5 : this.w1d_1);
+  c1g(time) {
+    return time < (this.p1d_1 ? this.o1d_1 * 1.5 : this.o1d_1);
   }
-  m1e(pose, time) {
-    if (!this.k1g(time))
+  e1e(pose, time) {
+    if (!this.c1g(time))
       return Unit_instance;
-    var _iterator__ex2g4s = Companion_getInstance_6().x1g_1.i1();
+    var _iterator__ex2g4s = Companion_getInstance_6().p1g_1.i1();
     $l$loop: while (_iterator__ex2g4s.j1()) {
       var bend = _iterator__ex2g4s.k1();
       var i = bend.g3_1;
@@ -3975,10 +3879,10 @@ class PetBlend {
         continue $l$loop;
       var left = 1.0 - part;
       var blended = ease(part);
-      var old = this.y1d_1 ? pose.z1a(bend) + this.u1d_1[i] * (1.0 - blended) : mix_0(this.u1d_1[i], pose.z1a(bend), blended);
-      pose.i1a(bend, old + this.v1d_1[i] * whole * part * left * left * left);
-      if (this.x1d_1 && Companion_getInstance_6().c1h(Companion_getInstance_6().b1h_1, bend)) {
-        pose.i1a(bend, coerceAtLeast_1(pose.z1a(bend), 0.0));
+      var old = this.q1d_1 ? pose.r1a(bend) + this.m1d_1[i] * (1.0 - blended) : mix_0(this.m1d_1[i], pose.r1a(bend), blended);
+      pose.a1a(bend, old + this.n1d_1[i] * whole * part * left * left * left);
+      if (this.p1d_1 && Companion_getInstance_6().u1g(Companion_getInstance_6().t1g_1, bend)) {
+        pose.a1a(bend, coerceAtLeast_1(pose.r1a(bend), 0.0));
       }
     }
   }
@@ -3988,24 +3892,24 @@ class Companion_7 {
     Companion_instance_8 = this;
     var tmp = this;
     // Inline function 'kotlin.collections.toTypedArray' call
-    var this_0 = Companion_getInstance_11().v1i_1;
-    tmp.d1h_1 = copyToArray(this_0);
+    var this_0 = Companion_getInstance_11().n1i_1;
+    tmp.v1g_1 = copyToArray(this_0);
     var tmp_0 = this;
     // Inline function 'kotlin.arrayOf' call
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
-    tmp_0.e1h_1 = [PetJoint_SPINE_getInstance(), PetJoint_CHEST_getInstance()];
+    tmp_0.w1g_1 = [PetJoint_SPINE_getInstance(), PetJoint_CHEST_getInstance()];
     var tmp_1 = this;
     // Inline function 'kotlin.arrayOf' call
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
-    tmp_1.f1h_1 = [PetJoint_SPINE_getInstance(), PetJoint_PELVIS_getInstance(), PetJoint_CHEST_getInstance(), PetJoint_NECK_getInstance(), PetJoint_HIND_LEFT_UPPER_getInstance(), PetJoint_HIND_RIGHT_UPPER_getInstance(), PetJoint_FRONT_LEFT_UPPER_getInstance(), PetJoint_FRONT_RIGHT_UPPER_getInstance()];
+    tmp_1.x1g_1 = [PetJoint_SPINE_getInstance(), PetJoint_PELVIS_getInstance(), PetJoint_CHEST_getInstance(), PetJoint_NECK_getInstance(), PetJoint_HIND_LEFT_UPPER_getInstance(), PetJoint_HIND_RIGHT_UPPER_getInstance(), PetJoint_FRONT_LEFT_UPPER_getInstance(), PetJoint_FRONT_RIGHT_UPPER_getInstance()];
   }
 }
 class PetBones {
   constructor(shape) {
     Companion_getInstance_7();
-    this.a1e_1 = shape;
+    this.s1d_1 = shape;
     var tmp = this;
     var tmp_0 = 0;
     var tmp_1 = get_entries_4().l1();
@@ -4019,130 +3923,130 @@ class PetBones {
       tmp_2[tmp_3] = this_0;
       tmp_0 = tmp_0 + 1 | 0;
     }
-    tmp.b1e_1 = tmp_2;
-    this.c1e_1 = 0.0;
-    this.d1e_1 = 1.0;
-    this.e1e_1 = new PetLegs(this.a1e_1, this.b1e_1);
-    this.f1e_1 = new PetGround(this.a1e_1, this.b1e_1);
-    this.g1e_1 = 0.0;
-    this.h1e_1 = 0.0;
-    this.i1e_1 = 0.0;
+    tmp.t1d_1 = tmp_2;
+    this.u1d_1 = 0.0;
+    this.v1d_1 = 1.0;
+    this.w1d_1 = new PetLegs(this.s1d_1, this.t1d_1);
+    this.x1d_1 = new PetGround(this.s1d_1, this.t1d_1);
+    this.y1d_1 = 0.0;
+    this.z1d_1 = 0.0;
+    this.a1e_1 = 0.0;
     var tmp_4 = this;
     // Inline function 'kotlin.also' call
     var this_1 = new Float32Array(16);
     this_1[15] = 1.0;
-    tmp_4.j1e_1 = this_1;
+    tmp_4.b1e_1 = this_1;
   }
-  j1g(pose, feet, tail) {
-    var squash = 1.0 - pose.z1a(Bend_SQUASH_getInstance());
+  b1g(pose, feet, tail) {
+    var squash = 1.0 - pose.r1a(Bend_SQUASH_getInstance());
     var wide = 1.0 / squash;
-    set(this, PetJoint_ROOT_getInstance(), pose.z1a(Bend_TURN_getInstance()) * 0.017453292, VOID, VOID, pose.z1a(Bend_LIFT_getInstance()), VOID, wide, squash, wide);
-    var shadow = coerceAtLeast_1(pose.z1a(Bend_SHADOW_getInstance()), 0.001);
-    set(this, PetJoint_SHADOW_getInstance(), VOID, VOID, VOID, -pose.z1a(Bend_LIFT_getInstance()) / squash, VOID, shadow, VOID, shadow);
-    var body = pose.z1a(Bend_BODY_getInstance()) * 0.017453292;
-    var back = pose.z1a(Bend_BACK_getInstance()) * 0.017453292;
-    var neck = body + back + pose.z1a(Bend_NECK_getInstance()) * 0.017453292;
-    var curl = pose.z1a(Bend_CURL_getInstance()) * 0.017453292;
-    var coil = pose.z1a(Bend_COIL_getInstance()) * 0.017453292;
-    var sway = pose.z1a(Bend_SWAY_getInstance()) * 0.017453292;
-    set(this, PetJoint_PELVIS_getInstance(), sway + coil * -0.75, body, pose.z1a(Bend_ROLL_getInstance()) * 0.017453292, -pose.z1a(Bend_SINK_getInstance()), pose.z1a(Bend_SHIFT_getInstance()));
+    set(this, PetJoint_ROOT_getInstance(), pose.r1a(Bend_TURN_getInstance()) * 0.017453292, VOID, VOID, pose.r1a(Bend_LIFT_getInstance()), VOID, wide, squash, wide);
+    var shadow = coerceAtLeast_1(pose.r1a(Bend_SHADOW_getInstance()), 0.001);
+    set(this, PetJoint_SHADOW_getInstance(), VOID, VOID, VOID, -pose.r1a(Bend_LIFT_getInstance()) / squash, VOID, shadow, VOID, shadow);
+    var body = pose.r1a(Bend_BODY_getInstance()) * 0.017453292;
+    var back = pose.r1a(Bend_BACK_getInstance()) * 0.017453292;
+    var neck = body + back + pose.r1a(Bend_NECK_getInstance()) * 0.017453292;
+    var curl = pose.r1a(Bend_CURL_getInstance()) * 0.017453292;
+    var coil = pose.r1a(Bend_COIL_getInstance()) * 0.017453292;
+    var sway = pose.r1a(Bend_SWAY_getInstance()) * 0.017453292;
+    set(this, PetJoint_PELVIS_getInstance(), sway + coil * -0.75, body, pose.r1a(Bend_ROLL_getInstance()) * 0.017453292, -pose.r1a(Bend_SINK_getInstance()), pose.r1a(Bend_SHIFT_getInstance()));
     set(this, PetJoint_SPINE_getInstance(), curl * 0.2 + coil * 0.5 - sway * 0.8, back * 0.5);
     set(this, PetJoint_CHEST_getInstance(), curl * 0.2 + coil * 0.5 - sway * 0.8, back * 0.5);
-    rest(this, pose, feet, pose.z1a(Bend_LIFT_getInstance()) / squash);
+    rest(this, pose, feet, pose.r1a(Bend_LIFT_getInstance()) / squash);
     set(this, PetJoint_NECK_getInstance(), curl * 0.35 + sway * 0.3, neck - body - back);
-    set(this, PetJoint_HEAD_getInstance(), pose.z1a(Bend_HEAD_TURN_getInstance()) * 0.017453292 + curl * 0.25 + sway * 0.3, pose.z1a(Bend_HEAD_getInstance()) * 0.017453292 - neck, pose.z1a(Bend_HEAD_TILT_getInstance()) * 0.017453292, VOID, VOID, this.a1e_1.y1h_1, this.a1e_1.y1h_1, this.a1e_1.y1h_1);
+    set(this, PetJoint_HEAD_getInstance(), pose.r1a(Bend_HEAD_TURN_getInstance()) * 0.017453292 + curl * 0.25 + sway * 0.3, pose.r1a(Bend_HEAD_getInstance()) * 0.017453292 - neck, pose.r1a(Bend_HEAD_TILT_getInstance()) * 0.017453292, VOID, VOID, this.s1d_1.q1h_1, this.s1d_1.q1h_1, this.s1d_1.q1h_1);
     keepHeadDown(this);
     poseFace(this, pose);
     poseTail(this, tail);
     keepTailInside(this);
-    var indexedObject = Companion_getInstance_12().g1h_1;
+    var indexedObject = Companion_getInstance_12().y1g_1;
     var inductionVariable = 0;
     var last = indexedObject.length;
     while (inductionVariable < last) {
       var leg = indexedObject[inductionVariable];
       inductionVariable = inductionVariable + 1 | 0;
-      this.e1e_1.w1i(leg, pose, feet.h1h(leg), leg.i1c() ? this.h1e_1 : this.g1e_1);
+      this.w1d_1.o1i(leg, pose, feet.z1g(leg), leg.a1c() ? this.z1d_1 : this.y1d_1);
     }
-    breathe(this, pose.z1a(Bend_BREATH_getInstance()));
+    breathe(this, pose.r1a(Bend_BREATH_getInstance()));
   }
 }
 class Hold {
   constructor($outer, pose, much) {
-    this.z1i_1 = $outer;
-    this.x1i_1 = pose;
-    this.y1i_1 = much;
+    this.r1i_1 = $outer;
+    this.p1i_1 = pose;
+    this.q1i_1 = much;
   }
-  b1j(pressed, towards) {
+  t1i(pressed, towards) {
     add_2(this, Bend_SINK_getInstance(), 0.011 * pressed);
     add_2(this, Bend_SQUASH_getInstance(), 0.012 * pressed);
-    add_2(this, Bend_HEAD_getInstance(), 8.0 * pressed * this.z1i_1.k1f_1.r1f_1);
-    add_2(this, Bend_NECK_getInstance(), 4.0 * pressed * this.z1i_1.k1f_1.r1f_1);
-    add_2(this, Bend_HEAD_TILT_getInstance(), -8.0 * towards * this.z1i_1.k1f_1.r1f_1);
-    add_2(this, Bend_HEAD_TURN_getInstance(), 6.0 * towards * this.z1i_1.k1f_1.r1f_1);
+    add_2(this, Bend_HEAD_getInstance(), 8.0 * pressed * this.r1i_1.c1f_1.j1f_1);
+    add_2(this, Bend_NECK_getInstance(), 4.0 * pressed * this.r1i_1.c1f_1.j1f_1);
+    add_2(this, Bend_HEAD_TILT_getInstance(), -8.0 * towards * this.r1i_1.c1f_1.j1f_1);
+    add_2(this, Bend_HEAD_TURN_getInstance(), 6.0 * towards * this.r1i_1.c1f_1.j1f_1);
     var tmp = Bend_GAZE_UP_getInstance();
     // Inline function 'kotlin.math.abs' call
     var tmp$ret$0 = Math.abs(towards);
-    add_2(this, tmp, 5.0 * tmp$ret$0 * this.z1i_1.k1f_1.r1f_1);
-    add_2(this, Bend_BACK_getInstance(), -7.0 * pressed * this.z1i_1.l1f_1.r1f_1);
-    add_2(this, Bend_BODY_getInstance(), -4.0 * pressed * this.z1i_1.m1f_1.r1f_1);
-    add_2(this, Bend_TAIL_LIFT_getInstance(), 12.0 * pressed * (this.z1i_1.m1f_1.r1f_1 + 0.4 * this.z1i_1.l1f_1.r1f_1));
-    var _array__4zh2yp = this.x1i_1;
+    add_2(this, tmp, 5.0 * tmp$ret$0 * this.r1i_1.c1f_1.j1f_1);
+    add_2(this, Bend_BACK_getInstance(), -7.0 * pressed * this.r1i_1.d1f_1.j1f_1);
+    add_2(this, Bend_BODY_getInstance(), -4.0 * pressed * this.r1i_1.e1f_1.j1f_1);
+    add_2(this, Bend_TAIL_LIFT_getInstance(), 12.0 * pressed * (this.r1i_1.e1f_1.j1f_1 + 0.4 * this.r1i_1.d1f_1.j1f_1));
+    var _array__4zh2yp = this.p1i_1;
     var _index_0__fvwizt = Bend_EYES_getInstance();
-    _array__4zh2yp.i1a(_index_0__fvwizt, _array__4zh2yp.z1a(_index_0__fvwizt) * (1.0 - 0.55 * coerceIn(pressed, 0.0, 1.0)));
+    _array__4zh2yp.a1a(_index_0__fvwizt, _array__4zh2yp.r1a(_index_0__fvwizt) * (1.0 - 0.55 * coerceIn(pressed, 0.0, 1.0)));
   }
-  c1j(amount, on) {
+  u1i(amount, on) {
     if (amount < 0.01)
       return Unit_instance;
-    var slow = wave(this.z1i_1.b1f_1, 1.7) * 0.6 + wave(this.z1i_1.b1f_1, 2.63) * 0.4;
-    var push = (0.5 + 0.35 * wave(this.z1i_1.b1f_1 + 0.2, 1.31) + 0.15 * wave(this.z1i_1.b1f_1, 0.83)) * amount;
-    var chest = coerceIn(1.0 - this.z1i_1.k1f_1.r1f_1 - this.z1i_1.l1f_1.r1f_1 - this.z1i_1.m1f_1.r1f_1, 0.0, 1.0);
-    var nods = this.z1i_1.k1f_1.r1f_1 + 0.7 * chest + 0.35 * (this.z1i_1.l1f_1.r1f_1 + this.z1i_1.m1f_1.r1f_1);
-    add_2(this, Bend_HEAD_TILT_getInstance(), (-7.0 * on * this.z1i_1.k1f_1.r1f_1 + 6.0 * slow * nods) * amount);
+    var slow = wave(this.r1i_1.t1e_1, 1.7) * 0.6 + wave(this.r1i_1.t1e_1, 2.63) * 0.4;
+    var push = (0.5 + 0.35 * wave(this.r1i_1.t1e_1 + 0.2, 1.31) + 0.15 * wave(this.r1i_1.t1e_1, 0.83)) * amount;
+    var chest = coerceIn(1.0 - this.r1i_1.c1f_1.j1f_1 - this.r1i_1.d1f_1.j1f_1 - this.r1i_1.e1f_1.j1f_1, 0.0, 1.0);
+    var nods = this.r1i_1.c1f_1.j1f_1 + 0.7 * chest + 0.35 * (this.r1i_1.d1f_1.j1f_1 + this.r1i_1.e1f_1.j1f_1);
+    add_2(this, Bend_HEAD_TILT_getInstance(), (-7.0 * on * this.r1i_1.c1f_1.j1f_1 + 6.0 * slow * nods) * amount);
     add_2(this, Bend_HEAD_TURN_getInstance(), 5.0 * slow * amount * nods);
     add_2(this, Bend_HEAD_getInstance(), -7.0 * push * nods);
-    add_2(this, Bend_ROLL_getInstance(), (2.4 * on + 1.2 * slow) * amount * (this.z1i_1.k1f_1.r1f_1 + chest));
+    add_2(this, Bend_ROLL_getInstance(), (2.4 * on + 1.2 * slow) * amount * (this.r1i_1.c1f_1.j1f_1 + chest));
     add_2(this, Bend_SWAY_getInstance(), 3.0 * slow * amount * chest);
-    add_2(this, Bend_BACK_getInstance(), 7.0 * push * this.z1i_1.l1f_1.r1f_1);
-    add_2(this, Bend_SWAY_getInstance(), 4.0 * slow * amount * (this.z1i_1.l1f_1.r1f_1 + this.z1i_1.m1f_1.r1f_1));
-    add_2(this, Bend_BODY_getInstance(), 4.0 * push * this.z1i_1.m1f_1.r1f_1);
-    add_2(this, Bend_TAIL_LIFT_getInstance(), 9.0 * push * this.z1i_1.m1f_1.r1f_1);
+    add_2(this, Bend_BACK_getInstance(), 7.0 * push * this.r1i_1.d1f_1.j1f_1);
+    add_2(this, Bend_SWAY_getInstance(), 4.0 * slow * amount * (this.r1i_1.d1f_1.j1f_1 + this.r1i_1.e1f_1.j1f_1));
+    add_2(this, Bend_BODY_getInstance(), 4.0 * push * this.r1i_1.e1f_1.j1f_1);
+    add_2(this, Bend_TAIL_LIFT_getInstance(), 9.0 * push * this.r1i_1.e1f_1.j1f_1);
     add_2(this, Bend_SINK_getInstance(), -0.008 * push);
   }
 }
 class PetFeel {
   constructor(hand, kind) {
-    this.y1e_1 = hand;
-    this.z1e_1 = kind;
-    this.a1f_1 = this.y1e_1.c10_1;
-    this.b1f_1 = 0.0;
-    this.c1f_1 = new Spring(15.0, 0.4);
-    this.d1f_1 = new Spring(24.0, 0.35);
-    this.e1f_1 = new Spring(9.0, 0.8);
-    this.f1f_1 = new Spring(10.0, 1.0);
-    this.g1f_1 = 0.0;
-    this.h1f_1 = new Spring(4.0, 1.0);
-    this.i1f_1 = new Spring(1.8, 1.0);
-    this.j1f_1 = new Spring(3.0, 1.0);
-    this.k1f_1 = new Spring(9.0, 1.0);
-    this.l1f_1 = new Spring(9.0, 1.0);
-    this.m1f_1 = new Spring(9.0, 1.0);
-    this.n1f_1 = false;
+    this.q1e_1 = hand;
+    this.r1e_1 = kind;
+    this.s1e_1 = this.q1e_1.b10_1;
+    this.t1e_1 = 0.0;
+    this.u1e_1 = new Spring(15.0, 0.4);
+    this.v1e_1 = new Spring(24.0, 0.35);
+    this.w1e_1 = new Spring(9.0, 0.8);
+    this.x1e_1 = new Spring(10.0, 1.0);
+    this.y1e_1 = 0.0;
+    this.z1e_1 = new Spring(4.0, 1.0);
+    this.a1f_1 = new Spring(1.8, 1.0);
+    this.b1f_1 = new Spring(3.0, 1.0);
+    this.c1f_1 = new Spring(9.0, 1.0);
+    this.d1f_1 = new Spring(9.0, 1.0);
+    this.e1f_1 = new Spring(9.0, 1.0);
+    this.f1f_1 = false;
   }
-  o1f(pose, state, isFree, seconds) {
-    this.b1f_1 = this.b1f_1 + coerceAtMost(seconds, 1.0);
+  g1f(pose, state, isFree, seconds) {
+    this.t1e_1 = this.t1e_1 + coerceAtMost(seconds, 1.0);
     notice(this, seconds);
-    var pressed = coerceAtMost(this.c1f_1.t1f(0.0, seconds), 1.3);
-    var flicked = this.d1f_1.t1f(0.0, seconds);
-    var turned = this.e1f_1.t1f(this.g1f_1 > 0.0 || this.y1e_1.d10_1 ? 1.0 : 0.0, seconds);
-    var rubbed = this.h1f_1.t1f(this.y1e_1.d10_1 ? 1.0 : 0.0, seconds);
-    var enjoyed = this.i1f_1.t1f(this.y1e_1.g10_1, seconds);
-    var strained = this.j1f_1.t1f(this.y1e_1.h10_1, seconds);
-    var on = this.f1f_1.t1f(this.y1e_1.f10_1, seconds);
+    var pressed = coerceAtMost(this.u1e_1.l1f(0.0, seconds), 1.3);
+    var flicked = this.v1e_1.l1f(0.0, seconds);
+    var turned = this.w1e_1.l1f(this.y1e_1 > 0.0 || this.q1e_1.c10_1 ? 1.0 : 0.0, seconds);
+    var rubbed = this.z1e_1.l1f(this.q1e_1.c10_1 ? 1.0 : 0.0, seconds);
+    var enjoyed = this.a1f_1.l1f(this.q1e_1.f10_1, seconds);
+    var strained = this.b1f_1.l1f(this.q1e_1.g10_1, seconds);
+    var on = this.x1e_1.l1f(this.q1e_1.e10_1, seconds);
     var tmp = this;
     var tmp_0;
     var tmp_1;
     var tmp_2;
-    if (this.y1e_1.d10_1 || this.g1f_1 > 0.0) {
+    if (this.q1e_1.c10_1 || this.y1e_1 > 0.0) {
       tmp_2 = true;
     } else {
       // Inline function 'kotlin.math.abs' call
@@ -4158,8 +4062,8 @@ class PetFeel {
     } else {
       tmp_0 = rubbed > 0.02;
     }
-    tmp.n1f_1 = tmp_0;
-    if (!isFree || (!this.n1f_1 && enjoyed < 0.01 && strained < 0.01))
+    tmp.f1f_1 = tmp_0;
+    if (!isFree || (!this.f1f_1 && enjoyed < 0.01 && strained < 0.01))
       return Unit_instance;
     var tmp_3;
     var tmp0_safe_receiver = state.ys_1;
@@ -4173,116 +4077,116 @@ class PetFeel {
       }
     }
     var much = tmp_3;
-    var here = new Hold(this, pose, much * (this.z1e_1.equals(PetKind_CAT_getInstance()) || this.z1e_1.equals(PetKind_DOG_getInstance()) ? 1.0 : 0.75));
-    here.b1j(pressed, turned * on);
-    here.c1j(rubbed, on);
+    var here = new Hold(this, pose, much * (this.r1e_1.equals(PetKind_CAT_getInstance()) || this.r1e_1.equals(PetKind_DOG_getInstance()) ? 1.0 : 0.75));
+    here.t1i(pressed, turned * on);
+    here.u1i(rubbed, on);
     flickEar(this, pose, flicked, on);
     show_1(this, pose, state, enjoyed, strained);
   }
 }
 class PetPaw {
   constructor() {
-    this.d1j_1 = 0.0;
-    this.e1j_1 = 0.0;
-    this.f1j_1 = 0.0;
-    this.g1j_1 = 0.0;
-    this.h1j_1 = 0.0;
+    this.v1i_1 = 0.0;
+    this.w1i_1 = 0.0;
+    this.x1i_1 = 0.0;
+    this.y1i_1 = 0.0;
+    this.z1i_1 = 0.0;
   }
 }
 class Doing extends Enum {}
 class Foot {
   constructor(leg) {
-    this.i1j_1 = leg;
-    this.j1j_1 = new PetPaw();
-    this.k1j_1 = Doing_STANDS_getInstance();
+    this.a1j_1 = leg;
+    this.b1j_1 = new PetPaw();
+    this.c1j_1 = Doing_STANDS_getInstance();
+    this.d1j_1 = 0.0;
+    this.e1j_1 = 0.0;
+    this.f1j_1 = 0.0;
+    this.g1j_1 = 0.0;
+    this.h1j_1 = 0.0;
+    this.i1j_1 = 0.0;
+    this.j1j_1 = 0.0;
+    this.k1j_1 = 0.0;
     this.l1j_1 = 0.0;
     this.m1j_1 = 0.0;
     this.n1j_1 = 0.0;
     this.o1j_1 = 0.0;
-    this.p1j_1 = 0.0;
-    this.q1j_1 = 0.0;
-    this.r1j_1 = 0.0;
-    this.s1j_1 = 0.0;
-    this.t1j_1 = 0.0;
-    this.u1j_1 = 0.0;
-    this.v1j_1 = 0.0;
-    this.w1j_1 = 0.0;
-    this.x1j_1 = false;
+    this.p1j_1 = false;
   }
 }
 class PetFeet {
   constructor(shape) {
-    this.v1f_1 = shape;
+    this.n1f_1 = shape;
     var tmp = this;
     var tmp_0 = 0;
-    var tmp_1 = Companion_getInstance_12().g1h_1.length;
+    var tmp_1 = Companion_getInstance_12().y1g_1.length;
     // Inline function 'kotlin.arrayOfNulls' call
     var tmp_2 = Array(tmp_1);
     while (tmp_0 < tmp_1) {
       var tmp_3 = tmp_0;
-      tmp_2[tmp_3] = new Foot(Companion_getInstance_12().g1h_1[tmp_3]);
+      tmp_2[tmp_3] = new Foot(Companion_getInstance_12().y1g_1[tmp_3]);
       tmp_0 = tmp_0 + 1 | 0;
     }
-    tmp.w1f_1 = tmp_2;
-    this.x1f_1 = new PetPaw();
-    this.y1f_1 = 0.0;
-    this.z1f_1 = 0.0;
-    this.a1g_1 = false;
+    tmp.o1f_1 = tmp_2;
+    this.p1f_1 = new PetPaw();
+    this.q1f_1 = 0.0;
+    this.r1f_1 = 0.0;
+    this.s1f_1 = false;
   }
-  h1h(leg) {
-    return this.w1f_1[leg.g3_1].j1j_1;
+  z1g(leg) {
+    return this.o1f_1[leg.g3_1].b1j_1;
   }
-  m1g(across) {
-    var indexedObject = this.w1f_1;
+  e1g(across) {
+    var indexedObject = this.o1f_1;
     var inductionVariable = 0;
     var last = indexedObject.length;
     while (inductionVariable < last) {
       var foot = indexedObject[inductionVariable];
       inductionVariable = inductionVariable + 1 | 0;
-      foot.l1j_1 = foot.l1j_1 - across;
-      foot.u1j_1 = foot.u1j_1 - across;
+      foot.d1j_1 = foot.d1j_1 - across;
+      foot.m1j_1 = foot.m1j_1 - across;
     }
   }
-  l1g(circles) {
-    var indexedObject = this.w1f_1;
+  d1g(circles) {
+    var indexedObject = this.o1f_1;
     var inductionVariable = 0;
     var last = indexedObject.length;
     while (inductionVariable < last) {
       var foot = indexedObject[inductionVariable];
       inductionVariable = inductionVariable + 1 | 0;
-      foot.n1j_1 = foot.n1j_1 - circles;
-      foot.w1j_1 = foot.w1j_1 - circles;
-      if (foot.k1j_1.equals(Doing_STEPS_getInstance())) {
-        foot.s1j_1 = foot.s1j_1 - circles;
+      foot.f1j_1 = foot.f1j_1 - circles;
+      foot.o1j_1 = foot.o1j_1 - circles;
+      if (foot.c1j_1.equals(Doing_STEPS_getInstance())) {
+        foot.k1j_1 = foot.k1j_1 - circles;
       }
     }
   }
-  b1g(wish, shown, soon, way, seconds, quick, mayStep) {
-    this.y1f_1 = way;
-    var turn = shown.z1a(Bend_TURN_getInstance());
+  t1f(wish, shown, soon, way, seconds, quick, mayStep) {
+    this.q1f_1 = way;
+    var turn = shown.r1a(Bend_TURN_getInstance());
     var unseen = seconds > 0.25;
-    var floating = shown.z1a(Bend_LOOSE_getInstance()) > 0.02 || wish.z1a(Bend_LOOSE_getInstance()) > 0.02 || shown.z1a(Bend_LIFT_getInstance()) > 0.012;
+    var floating = shown.r1a(Bend_LOOSE_getInstance()) > 0.02 || wish.r1a(Bend_LOOSE_getInstance()) > 0.02 || shown.r1a(Bend_LIFT_getInstance()) > 0.012;
     // Inline function 'kotlin.math.abs' call
     var x = soon - turn;
     var turning = Math.abs(x) > 2.0;
-    var indexedObject = this.w1f_1;
+    var indexedObject = this.o1f_1;
     var inductionVariable = 0;
     var last = indexedObject.length;
     while (inductionVariable < last) {
       var foot = indexedObject[inductionVariable];
       inductionVariable = inductionVariable + 1 | 0;
-      var leg = foot.i1j_1;
-      var up = wish.z1a(leg.e1c_1);
+      var leg = foot.a1j_1;
+      var up = wish.r1a(leg.w1b_1);
       if (unseen) {
         stand(this, foot, wish, turn);
       }
       if (floating || !(up === 0.0)) {
         follow(this, foot, wish, turn, up, seconds);
       } else {
-        if (foot.k1j_1.equals(Doing_FOLLOWS_getInstance())) {
+        if (foot.c1j_1.equals(Doing_FOLLOWS_getInstance())) {
           putDown(this, foot);
         }
-        if (foot.k1j_1.equals(Doing_STEPS_getInstance())) {
+        if (foot.c1j_1.equals(Doing_STEPS_getInstance())) {
           step_0(this, foot, wish, turn, soon, seconds, quick);
         }
       }
@@ -4291,7 +4195,7 @@ class PetFeet {
     if (mayStep && !floating) {
       startSteps(this, wish, soon, least, quick);
     }
-    var indexedObject_0 = this.w1f_1;
+    var indexedObject_0 = this.o1f_1;
     var inductionVariable_0 = 0;
     var last_0 = indexedObject_0.length;
     while (inductionVariable_0 < last_0) {
@@ -4299,45 +4203,45 @@ class PetFeet {
       inductionVariable_0 = inductionVariable_0 + 1 | 0;
       show_2(this, foot_0, wish, shown);
     }
-    this.a1g_1 = false;
-    this.z1f_1 = 0.0;
-    var indexedObject_1 = this.w1f_1;
+    this.s1f_1 = false;
+    this.r1f_1 = 0.0;
+    var indexedObject_1 = this.o1f_1;
     var inductionVariable_1 = 0;
     var last_1 = indexedObject_1.length;
     $l$loop: while (inductionVariable_1 < last_1) {
       var foot_1 = indexedObject_1[inductionVariable_1];
       inductionVariable_1 = inductionVariable_1 + 1 | 0;
-      if (!foot_1.k1j_1.equals(Doing_STEPS_getInstance()))
+      if (!foot_1.c1j_1.equals(Doing_STEPS_getInstance()))
         continue $l$loop;
-      this.a1g_1 = true;
-      this.z1f_1 = this.z1f_1 + (this.v1f_1.q1i(foot_1.i1j_1.d1c_1).n1i_1 > 0 ? -arc(this, foot_1.t1j_1) : arc(this, foot_1.t1j_1));
+      this.s1f_1 = true;
+      this.r1f_1 = this.r1f_1 + (this.n1f_1.i1i(foot_1.a1j_1.v1b_1).f1i_1 > 0 ? -arc(this, foot_1.l1j_1) : arc(this, foot_1.l1j_1));
     }
   }
 }
 class PetGaze {
   constructor() {
-    this.a1k_1 = 0n;
-    this.b1k_1 = 0n;
+    this.s1j_1 = 0n;
+    this.t1j_1 = 0n;
   }
-  c1k(across, up, now) {
-    this.a1k_1 = shiftLeft(fromInt(toRawBits(across)), 32) | fromInt(toRawBits(up)) & 4294967295n;
-    this.b1k_1 = add(now, 1600n);
+  u1j(across, up, now) {
+    this.s1j_1 = shiftLeft(fromInt(toRawBits(across)), 32) | fromInt(toRawBits(up)) & 4294967295n;
+    this.t1j_1 = add(now, 1600n);
   }
-  d1k(now) {
-    return now < this.b1k_1;
+  v1j(now) {
+    return now < this.t1j_1;
   }
-  i19() {
+  z18() {
     // Inline function 'kotlin.fromBits' call
-    var bits = convertToInt(shiftRight(this.a1k_1, 32));
+    var bits = convertToInt(shiftRight(this.s1j_1, 32));
     var across = floatFromBits(bits);
     return degrees(this, across, 0.55);
   }
-  e1k() {
+  w1j() {
     // Inline function 'kotlin.fromBits' call
-    var bits = convertToInt(shiftRight(this.a1k_1, 32));
+    var bits = convertToInt(shiftRight(this.s1j_1, 32));
     var across = floatFromBits(bits);
     // Inline function 'kotlin.fromBits' call
-    var bits_0 = convertToInt(this.a1k_1);
+    var bits_0 = convertToInt(this.s1j_1);
     var tmp = floatFromBits(bits_0);
     // Inline function 'kotlin.math.abs' call
     var tmp$ret$2 = Math.abs(across);
@@ -4346,65 +4250,65 @@ class PetGaze {
 }
 class PetWatch {
   constructor(gaze) {
-    this.s1e_1 = gaze;
-    this.t1e_1 = new Spring(9.0, 1.0);
-    this.u1e_1 = new Spring(11.0, 0.9);
-    this.v1e_1 = new Spring(11.0, 0.9);
-    this.w1e_1 = false;
+    this.k1e_1 = gaze;
+    this.l1e_1 = new Spring(9.0, 1.0);
+    this.m1e_1 = new Spring(11.0, 0.9);
+    this.n1e_1 = new Spring(11.0, 0.9);
+    this.o1e_1 = false;
   }
-  x1e(pose, free, now, seconds) {
-    var holds = free && this.s1e_1.d1k(now);
-    var amount = coerceIn(this.t1e_1.t1f(holds ? 1.0 : 0.0, seconds), 0.0, 1.0);
-    this.w1e_1 = holds || amount > 0.01;
-    if (!this.w1e_1)
+  p1e(pose, free, now, seconds) {
+    var holds = free && this.k1e_1.v1j(now);
+    var amount = coerceIn(this.l1e_1.l1f(holds ? 1.0 : 0.0, seconds), 0.0, 1.0);
+    this.o1e_1 = holds || amount > 0.01;
+    if (!this.o1e_1)
       return Unit_instance;
-    var turnTo = coerceIn(this.s1e_1.i19() - pose.z1a(Bend_TURN_getInstance()), -62.0, 62.0);
-    var liftTo = coerceIn(this.s1e_1.e1k(), -34.0, 34.0);
-    var turned = this.u1e_1.t1f(turnTo, seconds);
-    var lifted = this.v1e_1.t1f(liftTo, seconds);
-    pose.i1a(Bend_HEAD_TURN_getInstance(), mix_0(pose.z1a(Bend_HEAD_TURN_getInstance()), turned, amount));
-    pose.i1a(Bend_HEAD_getInstance(), mix_0(pose.z1a(Bend_HEAD_getInstance()), -lifted, amount));
+    var turnTo = coerceIn(this.k1e_1.z18() - pose.r1a(Bend_TURN_getInstance()), -62.0, 62.0);
+    var liftTo = coerceIn(this.k1e_1.w1j(), -34.0, 34.0);
+    var turned = this.m1e_1.l1f(turnTo, seconds);
+    var lifted = this.n1e_1.l1f(liftTo, seconds);
+    pose.a1a(Bend_HEAD_TURN_getInstance(), mix_0(pose.r1a(Bend_HEAD_TURN_getInstance()), turned, amount));
+    pose.a1a(Bend_HEAD_getInstance(), mix_0(pose.r1a(Bend_HEAD_getInstance()), -lifted, amount));
     var _index_0__fvwizt = Bend_HEAD_TILT_getInstance();
-    pose.i1a(_index_0__fvwizt, pose.z1a(_index_0__fvwizt) * (1.0 - 0.7 * amount));
-    pose.i1a(Bend_GAZE_getInstance(), mix_0(pose.z1a(Bend_GAZE_getInstance()), coerceIn(0.6 * (turnTo - turned), -18.0, 18.0), amount));
-    pose.i1a(Bend_EARS_getInstance(), mix_0(pose.z1a(Bend_EARS_getInstance()), -8.0, amount * 0.7));
+    pose.a1a(_index_0__fvwizt, pose.r1a(_index_0__fvwizt) * (1.0 - 0.7 * amount));
+    pose.a1a(Bend_GAZE_getInstance(), mix_0(pose.r1a(Bend_GAZE_getInstance()), coerceIn(0.6 * (turnTo - turned), -18.0, 18.0), amount));
+    pose.a1a(Bend_EARS_getInstance(), mix_0(pose.r1a(Bend_EARS_getInstance()), -8.0, amount * 0.7));
     var _index_0__fvwizt_0 = Bend_PUPILS_getInstance();
-    pose.i1a(_index_0__fvwizt_0, pose.z1a(_index_0__fvwizt_0) + 0.15 * amount);
+    pose.a1a(_index_0__fvwizt_0, pose.r1a(_index_0__fvwizt_0) + 0.15 * amount);
   }
 }
 class BodyPart {
   constructor(joint, low, high, wide, back, front) {
-    this.f1k_1 = joint;
-    this.g1k_1 = low;
-    this.h1k_1 = high;
-    this.i1k_1 = wide;
-    this.j1k_1 = back;
-    this.k1k_1 = front;
+    this.x1j_1 = joint;
+    this.y1j_1 = low;
+    this.z1j_1 = high;
+    this.a1k_1 = wide;
+    this.b1k_1 = back;
+    this.c1k_1 = front;
   }
 }
 class PetGround {
   constructor(shape, matrices) {
-    this.t1h_1 = shape;
-    this.u1h_1 = matrices;
+    this.l1h_1 = shape;
+    this.m1h_1 = matrices;
   }
-  v1h(weight, only) {
+  n1h(weight, only) {
     var deepest = 0.0;
-    var indexedObject = this.t1h_1.m1i_1;
+    var indexedObject = this.l1h_1.e1i_1;
     var inductionVariable = 0;
     var last = indexedObject.length;
     $l$loop: while (inductionVariable < last) {
       var part = indexedObject[inductionVariable];
       inductionVariable = inductionVariable + 1 | 0;
-      if (!(only == null) && !part.f1k_1.equals(only))
+      if (!(only == null) && !part.x1j_1.equals(only))
         continue $l$loop;
-      var m = this.u1h_1[part.f1k_1.g3_1];
-      var place = this.t1h_1.q1i(part.f1k_1);
-      var wide = wideAt(this.t1h_1, part.f1k_1, weight);
-      var high = highAt(this.t1h_1, part.f1k_1, weight);
-      var middle = m[13] + m[5] * high * ((part.g1k_1 + part.h1k_1) / 2 - place.o1i_1) + m[9] * ((part.j1k_1 + part.k1k_1) / 2 - place.p1i_1);
-      var x = m[1] * wide * part.i1k_1;
-      var y = m[5] * high * (part.h1k_1 - part.g1k_1) / 2;
-      var z = m[9] * (part.k1k_1 - part.j1k_1) / 2;
+      var m = this.m1h_1[part.x1j_1.g3_1];
+      var place = this.l1h_1.i1i(part.x1j_1);
+      var wide = wideAt(this.l1h_1, part.x1j_1, weight);
+      var high = highAt(this.l1h_1, part.x1j_1, weight);
+      var middle = m[13] + m[5] * high * ((part.y1j_1 + part.z1j_1) / 2 - place.g1i_1) + m[9] * ((part.b1k_1 + part.c1k_1) / 2 - place.h1i_1);
+      var x = m[1] * wide * part.a1k_1;
+      var y = m[5] * high * (part.z1j_1 - part.y1j_1) / 2;
+      var z = m[9] * (part.c1k_1 - part.b1k_1) / 2;
       var tmp0 = deepest;
       // Inline function 'kotlin.math.sqrt' call
       var x_0 = x * x + y * y + z * z;
@@ -4417,99 +4321,99 @@ class PetGround {
 }
 class Fat {
   constructor(joint, round, slim) {
-    this.l1k_1 = joint;
-    this.m1k_1 = round;
-    this.n1k_1 = slim;
+    this.d1k_1 = joint;
+    this.e1k_1 = round;
+    this.f1k_1 = slim;
   }
 }
 class Build {
   constructor(leg, shape) {
-    this.o1k_1 = shape.q1i(leg.a1c_1);
-    this.p1k_1 = shape.q1i(leg.b1c_1);
+    this.g1k_1 = shape.i1i(leg.s1b_1);
+    this.h1k_1 = shape.i1i(leg.t1b_1);
     var tmp = this;
-    var tmp0_elvis_lhs = leg.c1c_1;
-    tmp.q1k_1 = shape.q1i(tmp0_elvis_lhs == null ? leg.d1c_1 : tmp0_elvis_lhs);
-    this.r1k_1 = shape.q1i(leg.d1c_1);
-    this.s1k_1 = shape.q1i(leg.i1c() ? PetJoint_CHEST_getInstance() : PetJoint_PELVIS_getInstance());
-    this.t1k_1 = this.p1k_1.o1i_1 - this.o1k_1.o1i_1 + this.r1k_1.o1i_1 - this.q1k_1.o1i_1;
-    this.u1k_1 = this.p1k_1.p1i_1 - this.o1k_1.p1i_1 + this.r1k_1.p1i_1 - this.q1k_1.p1i_1;
+    var tmp0_elvis_lhs = leg.u1b_1;
+    tmp.i1k_1 = shape.i1i(tmp0_elvis_lhs == null ? leg.v1b_1 : tmp0_elvis_lhs);
+    this.j1k_1 = shape.i1i(leg.v1b_1);
+    this.k1k_1 = shape.i1i(leg.a1c() ? PetJoint_CHEST_getInstance() : PetJoint_PELVIS_getInstance());
+    this.l1k_1 = this.h1k_1.g1i_1 - this.g1k_1.g1i_1 + this.j1k_1.g1i_1 - this.i1k_1.g1i_1;
+    this.m1k_1 = this.h1k_1.h1i_1 - this.g1k_1.h1i_1 + this.j1k_1.h1i_1 - this.i1k_1.h1i_1;
     var tmp_0 = this;
-    var tmp0 = this.t1k_1;
+    var tmp0 = this.l1k_1;
     // Inline function 'kotlin.math.hypot' call
-    var y = this.u1k_1;
-    tmp_0.v1k_1 = hypot(tmp0, y);
+    var y = this.m1k_1;
+    tmp_0.n1k_1 = hypot(tmp0, y);
     var tmp_1 = this;
-    var tmp0_0 = this.q1k_1.o1i_1 - this.p1k_1.o1i_1;
+    var tmp0_0 = this.i1k_1.g1i_1 - this.h1k_1.g1i_1;
     // Inline function 'kotlin.math.hypot' call
-    var y_0 = this.q1k_1.p1i_1 - this.p1k_1.p1i_1;
-    tmp_1.w1k_1 = hypot(tmp0_0, y_0);
+    var y_0 = this.i1k_1.h1i_1 - this.h1k_1.h1i_1;
+    tmp_1.o1k_1 = hypot(tmp0_0, y_0);
     var tmp_2 = this;
-    var tmp0_1 = this.u1k_1;
+    var tmp0_1 = this.m1k_1;
     // Inline function 'kotlin.math.atan2' call
-    var x = this.t1k_1;
-    tmp_2.x1k_1 = Math.atan2(tmp0_1, x);
+    var x = this.l1k_1;
+    tmp_2.p1k_1 = Math.atan2(tmp0_1, x);
     var tmp_3 = this;
-    var tmp0_2 = this.q1k_1.p1i_1 - this.p1k_1.p1i_1;
+    var tmp0_2 = this.i1k_1.h1i_1 - this.h1k_1.h1i_1;
     // Inline function 'kotlin.math.atan2' call
-    var x_0 = this.q1k_1.o1i_1 - this.p1k_1.o1i_1;
-    tmp_3.y1k_1 = Math.atan2(tmp0_2, x_0);
+    var x_0 = this.i1k_1.g1i_1 - this.h1k_1.g1i_1;
+    tmp_3.q1k_1 = Math.atan2(tmp0_2, x_0);
     var tmp_4 = this;
-    var tmp0_3 = this.r1k_1.n1i_1 - this.o1k_1.n1i_1;
+    var tmp0_3 = this.j1k_1.f1i_1 - this.g1k_1.f1i_1;
     // Inline function 'kotlin.math.atan2' call
-    var x_1 = this.o1k_1.o1i_1 - this.r1k_1.o1i_1;
-    tmp_4.z1k_1 = Math.atan2(tmp0_3, x_1);
-    this.a1l_1 = this.o1k_1.n1i_1 > 0 ? 1.0 : -1.0;
+    var x_1 = this.g1k_1.g1i_1 - this.j1k_1.g1i_1;
+    tmp_4.r1k_1 = Math.atan2(tmp0_3, x_1);
+    this.s1k_1 = this.g1k_1.f1i_1 > 0 ? 1.0 : -1.0;
   }
 }
 class Companion_8 {
   constructor() {
-    this.b1l_1 = 0.065;
+    this.t1k_1 = 0.065;
   }
 }
 class PetLegs {
   constructor(shape, matrices) {
-    this.i1h_1 = shape;
-    this.j1h_1 = matrices;
+    this.a1h_1 = shape;
+    this.b1h_1 = matrices;
     var tmp = this;
     var tmp_0 = 0;
-    var tmp_1 = Companion_getInstance_12().g1h_1.length;
+    var tmp_1 = Companion_getInstance_12().y1g_1.length;
     // Inline function 'kotlin.arrayOfNulls' call
     var tmp_2 = Array(tmp_1);
     while (tmp_0 < tmp_1) {
       var tmp_3 = tmp_0;
-      tmp_2[tmp_3] = new Build(Companion_getInstance_12().g1h_1[tmp_3], this.i1h_1);
+      tmp_2[tmp_3] = new Build(Companion_getInstance_12().y1g_1[tmp_3], this.a1h_1);
       tmp_0 = tmp_0 + 1 | 0;
     }
-    tmp.k1h_1 = tmp_2;
-    this.l1h_1 = new Float32Array(9);
-    this.m1h_1 = 0.0;
-    this.n1h_1 = 0.0;
-    this.o1h_1 = 0.0;
-    this.p1h_1 = 0.0;
-    this.q1h_1 = 0.0;
-    this.r1h_1 = 0.0;
+    tmp.c1h_1 = tmp_2;
+    this.d1h_1 = new Float32Array(9);
+    this.e1h_1 = 0.0;
+    this.f1h_1 = 0.0;
+    this.g1h_1 = 0.0;
+    this.h1h_1 = 0.0;
+    this.i1h_1 = 0.0;
+    this.j1h_1 = 0.0;
   }
-  s1h(leg, pose, paw) {
+  k1h(leg, pose, paw) {
     place(this, leg, pose, paw, 0.0);
-    var build = this.k1h_1[leg.g3_1];
-    var length = (build.v1k_1 + build.w1k_1) * 0.999;
+    var build = this.c1h_1[leg.g3_1];
+    var length = (build.n1k_1 + build.o1k_1) * 0.999;
     // Inline function 'kotlin.math.sqrt' call
-    var x = coerceAtLeast_1(length * length - this.p1h_1 * this.p1h_1 - this.r1h_1 * this.r1h_1, 0.0);
+    var x = coerceAtLeast_1(length * length - this.h1h_1 * this.h1h_1 - this.j1h_1 * this.j1h_1, 0.0);
     var high = Math.sqrt(x);
-    var stays = (1.0 - inAir(this, paw)) * (1.0 - pose.z1a(Bend_LOOSE_getInstance()));
-    return coerceAtLeast_1(high + this.q1h_1, 0.0) / coerceAtLeast_1(stays, 0.001);
+    var stays = (1.0 - inAir(this, paw)) * (1.0 - pose.r1a(Bend_LOOSE_getInstance()));
+    return coerceAtLeast_1(high + this.i1h_1, 0.0) / coerceAtLeast_1(stays, 0.001);
   }
-  w1i(leg, pose, paw, lift) {
+  o1i(leg, pose, paw, lift) {
     place(this, leg, pose, paw, lift);
-    var build = this.k1h_1[leg.g3_1];
-    var body = this.j1h_1[(leg.i1c() ? PetJoint_CHEST_getInstance() : PetJoint_PELVIS_getInstance()).g3_1];
-    var loose = pose.z1a(Bend_LOOSE_getInstance());
-    var x = body[0] * this.p1h_1 + body[1] * this.q1h_1 + body[2] * this.r1h_1;
-    var y = body[4] * this.p1h_1 + body[5] * this.q1h_1 + body[6] * this.r1h_1;
-    var z = body[8] * this.p1h_1 + body[9] * this.q1h_1 + body[10] * this.r1h_1;
-    var leans = leg.i1c() ? coerceIn(-y / 0.05, -1.0, 1.0) : 1.0;
+    var build = this.c1h_1[leg.g3_1];
+    var body = this.b1h_1[(leg.a1c() ? PetJoint_CHEST_getInstance() : PetJoint_PELVIS_getInstance()).g3_1];
+    var loose = pose.r1a(Bend_LOOSE_getInstance());
+    var x = body[0] * this.h1h_1 + body[1] * this.i1h_1 + body[2] * this.j1h_1;
+    var y = body[4] * this.h1h_1 + body[5] * this.i1h_1 + body[6] * this.j1h_1;
+    var z = body[8] * this.h1h_1 + body[9] * this.i1h_1 + body[10] * this.j1h_1;
+    var leans = leg.a1c() ? coerceIn(-y / 0.05, -1.0, 1.0) : 1.0;
     var tmp;
-    if (leg.i1c()) {
+    if (leg.a1c()) {
       var tmp0 = x * leans;
       // Inline function 'kotlin.math.abs' call
       var tmp$ret$0 = Math.abs(y);
@@ -4523,7 +4427,7 @@ class PetLegs {
     }
     var out = tmp;
     var tmp_0;
-    if (leg.i1c()) {
+    if (leg.a1c()) {
       // Inline function 'kotlin.math.cos' call
       tmp_0 = y / Math.cos(out);
     } else {
@@ -4531,46 +4435,46 @@ class PetLegs {
       tmp_0 = -hypot(x, y);
     }
     var down = tmp_0;
-    turnOut(this, body, out - build.z1k_1);
+    turnOut(this, body, out - build.r1k_1);
     // Inline function 'kotlin.math.hypot' call
     var tmp$ret$5 = hypot(down, z);
-    var far = coerceIn(tmp$ret$5, 0.065, (build.v1k_1 + build.w1k_1) * 0.999);
+    var far = coerceIn(tmp$ret$5, 0.065, (build.n1k_1 + build.o1k_1) * 0.999);
     // Inline function 'kotlin.math.acos' call
-    var x_2 = coerceIn((build.v1k_1 * build.v1k_1 + far * far - build.w1k_1 * build.w1k_1) / (2 * build.v1k_1 * far), -1.0, 1.0);
+    var x_2 = coerceIn((build.n1k_1 * build.n1k_1 + far * far - build.o1k_1 * build.o1k_1) / (2 * build.n1k_1 * far), -1.0, 1.0);
     var corner = Math.acos(x_2);
     // Inline function 'kotlin.math.atan2' call
     var aim = Math.atan2(z, down);
-    var upperAngle = aim + (leg.i1c() ? corner : -corner);
+    var upperAngle = aim + (leg.a1c() ? corner : -corner);
     // Inline function 'kotlin.math.sin' call
     var tmp_1 = far * Math.sin(aim);
     // Inline function 'kotlin.math.sin' call
     var tmp$ret$9 = Math.sin(upperAngle);
-    var tmp0_0 = tmp_1 - build.v1k_1 * tmp$ret$9;
+    var tmp0_0 = tmp_1 - build.n1k_1 * tmp$ret$9;
     // Inline function 'kotlin.math.cos' call
     var tmp_2 = far * Math.cos(aim);
     // Inline function 'kotlin.math.cos' call
     var tmp$ret$11 = Math.cos(upperAngle);
     // Inline function 'kotlin.math.atan2' call
-    var x_3 = tmp_2 - build.v1k_1 * tmp$ret$11;
+    var x_3 = tmp_2 - build.n1k_1 * tmp$ret$11;
     var lowerAngle = Math.atan2(tmp0_0, x_3);
-    var upperTurn = upperAngle - build.x1k_1;
-    var lowerTurn = lowerAngle - build.y1k_1;
-    var upper = this.j1h_1[leg.a1c_1.g3_1];
-    upper[12] = this.m1h_1;
-    upper[13] = this.n1h_1;
-    upper[14] = this.o1h_1;
+    var upperTurn = upperAngle - build.p1k_1;
+    var lowerTurn = lowerAngle - build.q1k_1;
+    var upper = this.b1h_1[leg.s1b_1.g3_1];
+    upper[12] = this.e1h_1;
+    upper[13] = this.f1h_1;
+    upper[14] = this.g1h_1;
     turn(this, upper, upperTurn);
-    var lower = this.j1h_1[leg.b1c_1.g3_1];
-    follow_0(this, upper, build.o1k_1, lower, build.p1k_1);
+    var lower = this.b1h_1[leg.t1b_1.g3_1];
+    follow_0(this, upper, build.g1k_1, lower, build.h1k_1);
     turn(this, lower, lowerTurn);
     var last = lower;
-    if (!(leg.c1c_1 == null)) {
-      last = this.j1h_1[leg.c1c_1.g3_1];
-      follow_0(this, lower, build.p1k_1, last, build.q1k_1);
+    if (!(leg.u1b_1 == null)) {
+      last = this.b1h_1[leg.u1b_1.g3_1];
+      follow_0(this, lower, build.h1k_1, last, build.i1k_1);
       turn(this, last, upperTurn);
     }
-    var end = this.j1h_1[leg.d1c_1.g3_1];
-    follow_0(this, last, !(leg.c1c_1 == null) ? build.q1k_1 : build.p1k_1, end, build.r1k_1);
+    var end = this.b1h_1[leg.v1b_1.g3_1];
+    follow_0(this, last, !(leg.u1b_1 == null) ? build.i1k_1 : build.h1k_1, end, build.j1k_1);
     layFlat(this, end, paw);
     if (loose > 0.0) {
       hangPaw(this, end, last, loose);
@@ -4580,26 +4484,26 @@ class PetLegs {
 class Companion_9 {
   constructor() {
     Companion_instance_10 = this;
-    this.h1b_1 = 0.24;
-    this.i1b_1 = new PetMeal(1.25, 0.74, 4, 0.75, new PetWay(0.52, 0.23), new PetWay(0.57, 0.147), new PetWay(0.4, 0.682));
-    this.j1b_1 = new PetMeal(1.0, 0.46, 6, 0.6, new PetWay(0.54, 0.27), new PetWay(0.618, 0.174), new PetWay(0.404, 0.719));
-    this.k1b_1 = new PetMeal(1.1, 0.4, 8, 0.7, new PetWay(0.41, 0.1), new PetWay(0.441, 0.16), new PetWay(0.289, 0.48));
-    this.l1b_1 = new PetMeal(1.0, 0.44, 7, 0.7, new PetWay(0.41, 0.16), new PetWay(0.424, 0.1), new PetWay(0.338, 0.323));
+    this.z1a_1 = 0.24;
+    this.a1b_1 = new PetMeal(1.25, 0.74, 4, 0.75, new PetWay(0.52, 0.23), new PetWay(0.57, 0.147), new PetWay(0.4, 0.682));
+    this.b1b_1 = new PetMeal(1.0, 0.46, 6, 0.6, new PetWay(0.54, 0.27), new PetWay(0.618, 0.174), new PetWay(0.404, 0.719));
+    this.c1b_1 = new PetMeal(1.1, 0.4, 8, 0.7, new PetWay(0.41, 0.1), new PetWay(0.441, 0.16), new PetWay(0.289, 0.48));
+    this.d1b_1 = new PetMeal(1.0, 0.44, 7, 0.7, new PetWay(0.41, 0.16), new PetWay(0.424, 0.1), new PetWay(0.338, 0.323));
   }
-  m1b(kind) {
+  e1b(kind) {
     var tmp;
     switch (kind.g3_1) {
       case 0:
-        tmp = this.i1b_1;
+        tmp = this.a1b_1;
         break;
       case 1:
-        tmp = this.j1b_1;
+        tmp = this.b1b_1;
         break;
       case 2:
-        tmp = this.k1b_1;
+        tmp = this.c1b_1;
         break;
       case 3:
-        tmp = this.l1b_1;
+        tmp = this.d1b_1;
         break;
       default:
         noWhenBranchMatchedException();
@@ -4611,27 +4515,27 @@ class Companion_9 {
 class PetMeal {
   constructor(first, every, bites, pause, place, mouth, sip) {
     Companion_getInstance_9();
-    this.n1b_1 = first;
-    this.o1b_1 = every;
-    this.p1b_1 = bites;
-    this.q1b_1 = pause;
-    this.r1b_1 = place;
-    this.s1b_1 = mouth;
-    this.t1b_1 = sip;
-    this.u1b_1 = this.w1b(this.p1b_1 - 1 | 0);
+    this.f1b_1 = first;
+    this.g1b_1 = every;
+    this.h1b_1 = bites;
+    this.i1b_1 = pause;
+    this.j1b_1 = place;
+    this.k1b_1 = mouth;
+    this.l1b_1 = sip;
+    this.m1b_1 = this.o1b(this.h1b_1 - 1 | 0);
   }
-  w1b(number) {
-    return this.n1b_1 + number * this.o1b_1 + (imul(number, 2) >= this.p1b_1 ? this.q1b_1 : 0.0);
+  o1b(number) {
+    return this.f1b_1 + number * this.g1b_1 + (imul(number, 2) >= this.h1b_1 ? this.i1b_1 : 0.0);
   }
-  v1b(time) {
+  n1b(time) {
     var number = 0;
-    while (number < (this.p1b_1 - 1 | 0) && time > this.w1b(number + 1 | 0) - 0.24) {
+    while (number < (this.h1b_1 - 1 | 0) && time > this.o1b(number + 1 | 0) - 0.24) {
       number = number + 1 | 0;
     }
     return number;
   }
-  x1b(number) {
-    return number === (this.p1b_1 - 1 | 0) ? 0.8 : this.w1b(number + 1 | 0) - this.w1b(number);
+  p1b(number) {
+    return number === (this.h1b_1 - 1 | 0) ? 0.8 : this.o1b(number + 1 | 0) - this.o1b(number);
   }
 }
 class Bend extends Enum {}
@@ -4642,38 +4546,38 @@ class Companion_10 {
     // Inline function 'kotlin.arrayOf' call
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
-    tmp.c1l_1 = [Bend_ROLL_getInstance(), Bend_SWAY_getInstance(), Bend_CURL_getInstance(), Bend_COIL_getInstance(), Bend_HEAD_TURN_getInstance(), Bend_HEAD_TILT_getInstance(), Bend_GAZE_getInstance(), Bend_TAIL_SWAY_getInstance(), Bend_FRONT_LEFT_SIDE_getInstance(), Bend_FRONT_RIGHT_SIDE_getInstance(), Bend_HIND_LEFT_SIDE_getInstance(), Bend_HIND_RIGHT_SIDE_getInstance()];
+    tmp.u1k_1 = [Bend_ROLL_getInstance(), Bend_SWAY_getInstance(), Bend_CURL_getInstance(), Bend_COIL_getInstance(), Bend_HEAD_TURN_getInstance(), Bend_HEAD_TILT_getInstance(), Bend_GAZE_getInstance(), Bend_TAIL_SWAY_getInstance(), Bend_FRONT_LEFT_SIDE_getInstance(), Bend_FRONT_RIGHT_SIDE_getInstance(), Bend_HIND_LEFT_SIDE_getInstance(), Bend_HIND_RIGHT_SIDE_getInstance()];
     var tmp_0 = this;
     // Inline function 'kotlin.arrayOf' call
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
-    tmp_0.d1l_1 = [Bend_EAR_LEFT_TURN_getInstance(), Bend_EAR_RIGHT_TURN_getInstance(), Bend_FRONT_LEFT_UP_getInstance(), Bend_FRONT_RIGHT_UP_getInstance(), Bend_FRONT_LEFT_FORWARD_getInstance(), Bend_FRONT_RIGHT_FORWARD_getInstance(), Bend_HIND_LEFT_UP_getInstance(), Bend_HIND_RIGHT_UP_getInstance(), Bend_HIND_LEFT_FORWARD_getInstance(), Bend_HIND_RIGHT_FORWARD_getInstance(), Bend_FRONT_LEFT_SIDE_getInstance(), Bend_FRONT_RIGHT_SIDE_getInstance(), Bend_HIND_LEFT_SIDE_getInstance(), Bend_HIND_RIGHT_SIDE_getInstance(), Bend_FRONT_LEFT_FOLD_getInstance(), Bend_FRONT_RIGHT_FOLD_getInstance(), Bend_HIND_LEFT_FOLD_getInstance(), Bend_HIND_RIGHT_FOLD_getInstance()];
+    tmp_0.v1k_1 = [Bend_EAR_LEFT_TURN_getInstance(), Bend_EAR_RIGHT_TURN_getInstance(), Bend_FRONT_LEFT_UP_getInstance(), Bend_FRONT_RIGHT_UP_getInstance(), Bend_FRONT_LEFT_FORWARD_getInstance(), Bend_FRONT_RIGHT_FORWARD_getInstance(), Bend_HIND_LEFT_UP_getInstance(), Bend_HIND_RIGHT_UP_getInstance(), Bend_HIND_LEFT_FORWARD_getInstance(), Bend_HIND_RIGHT_FORWARD_getInstance(), Bend_FRONT_LEFT_SIDE_getInstance(), Bend_FRONT_RIGHT_SIDE_getInstance(), Bend_HIND_LEFT_SIDE_getInstance(), Bend_HIND_RIGHT_SIDE_getInstance(), Bend_FRONT_LEFT_FOLD_getInstance(), Bend_FRONT_RIGHT_FOLD_getInstance(), Bend_HIND_LEFT_FOLD_getInstance(), Bend_HIND_RIGHT_FOLD_getInstance()];
   }
 }
 class PetPose {
   constructor() {
     Companion_getInstance_10();
-    this.h1a_1 = new Float32Array(get_entries_3().l1());
-    this.a1b();
+    this.z19_1 = new Float32Array(get_entries_3().l1());
+    this.s1a();
   }
-  z1a(bend) {
-    return this.h1a_1[bend.g3_1];
+  r1a(bend) {
+    return this.z19_1[bend.g3_1];
   }
-  i1a(bend, value) {
-    this.h1a_1[bend.g3_1] = value;
+  a1a(bend, value) {
+    this.z19_1[bend.g3_1] = value;
   }
-  a1b() {
-    fill(this.h1a_1, 0.0);
-    this.i1a(Bend_EYES_getInstance(), 1.0);
-    this.i1a(Bend_PUPILS_getInstance(), 0.88);
-    this.i1a(Bend_SHADOW_getInstance(), 1.0);
-    this.i1a(Bend_FRONT_HANG_getInstance(), -0.24);
-    this.i1a(Bend_HIND_HANG_getInstance(), -0.24);
+  s1a() {
+    fill(this.z19_1, 0.0);
+    this.a1a(Bend_EYES_getInstance(), 1.0);
+    this.a1a(Bend_PUPILS_getInstance(), 0.88);
+    this.a1a(Bend_SHADOW_getInstance(), 1.0);
+    this.a1a(Bend_FRONT_HANG_getInstance(), -0.24);
+    this.a1a(Bend_HIND_HANG_getInstance(), -0.24);
   }
-  l1e(other) {
-    var tmp0 = other.h1a_1;
+  d1e(other) {
+    var tmp0 = other.z19_1;
     // Inline function 'kotlin.collections.copyInto' call
-    var destination = this.h1a_1;
+    var destination = this.z19_1;
     var endIndex = tmp0.length;
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
@@ -4682,16 +4586,16 @@ class PetPose {
     // Inline function 'kotlin.js.asDynamic' call
     arrayCopy(tmp, destination, 0, 0, endIndex);
   }
-  k1e() {
-    var indexedObject = Companion_getInstance_10().c1l_1;
+  c1e() {
+    var indexedObject = Companion_getInstance_10().u1k_1;
     var inductionVariable = 0;
     var last = indexedObject.length;
     while (inductionVariable < last) {
       var bend = indexedObject[inductionVariable];
       inductionVariable = inductionVariable + 1 | 0;
-      this.i1a(bend, -this.z1a(bend));
+      this.a1a(bend, -this.r1a(bend));
     }
-    var progression = step(until(0, Companion_getInstance_10().d1l_1.length), 2);
+    var progression = step(until(0, Companion_getInstance_10().v1k_1.length), 2);
     var inductionVariable_0 = progression.n2_1;
     var last_0 = progression.o2_1;
     var step_0 = progression.p2_1;
@@ -4699,20 +4603,20 @@ class PetPose {
       do {
         var i = inductionVariable_0;
         inductionVariable_0 = inductionVariable_0 + step_0 | 0;
-        var left = this.z1a(Companion_getInstance_10().d1l_1[i]);
-        this.i1a(Companion_getInstance_10().d1l_1[i], this.z1a(Companion_getInstance_10().d1l_1[i + 1 | 0]));
-        this.i1a(Companion_getInstance_10().d1l_1[i + 1 | 0], left);
+        var left = this.r1a(Companion_getInstance_10().v1k_1[i]);
+        this.a1a(Companion_getInstance_10().v1k_1[i], this.r1a(Companion_getInstance_10().v1k_1[i + 1 | 0]));
+        this.a1a(Companion_getInstance_10().v1k_1[i + 1 | 0], left);
       }
        while (!(i === last_0));
   }
-  b1b(from, to, amount) {
+  t1a(from, to, amount) {
     var inductionVariable = 0;
-    var last = this.h1a_1.length - 1 | 0;
+    var last = this.z19_1.length - 1 | 0;
     if (inductionVariable <= last)
       do {
         var i = inductionVariable;
         inductionVariable = inductionVariable + 1 | 0;
-        this.h1a_1[i] = from.h1a_1[i] + (to.h1a_1[i] - from.h1a_1[i]) * amount;
+        this.z19_1[i] = from.z19_1[i] + (to.z19_1[i] - from.z19_1[i]) * amount;
       }
        while (inductionVariable <= last);
   }
@@ -4720,66 +4624,66 @@ class PetPose {
 class PetMove {
   constructor(kind, state, ahead) {
     ahead = ahead === VOID ? 0.0 : ahead;
-    this.j1a_1 = kind;
-    this.k1a_1 = state;
-    this.l1a_1 = ahead;
-    this.m1a_1 = this.j1a_1.c16(this.k1a_1.ss_1, this.k1a_1.ws_1);
-    this.n1a_1 = new PetStride(this.m1a_1, this.k1a_1.ws_1.nv_1);
-    this.o1a_1 = new PetJump(this.k1a_1.ws_1, this.j1a_1.b16());
-    this.p1a_1 = new PawStep();
-    this.q1a_1 = this.j1a_1.a16();
-    this.r1a_1 = new PetPose();
+    this.b1a_1 = kind;
+    this.c1a_1 = state;
+    this.d1a_1 = ahead;
+    this.e1a_1 = this.b1a_1.s15(this.c1a_1.ss_1, this.c1a_1.ws_1);
+    this.f1a_1 = new PetStride(this.e1a_1, this.c1a_1.ws_1.nv_1);
+    this.g1a_1 = new PetJump(this.c1a_1.ws_1, this.b1a_1.r15());
+    this.h1a_1 = new PawStep();
+    this.i1a_1 = this.b1a_1.q15();
+    this.j1a_1 = new PetPose();
     var tmp = this;
-    var tmp0_elvis_lhs = this.k1a_1.zs_1;
-    tmp.s1a_1 = tmp0_elvis_lhs == null ? new PetDuet(PetMeeting_TURNS_getInstance()) : tmp0_elvis_lhs;
+    var tmp0_elvis_lhs = this.c1a_1.zs_1;
+    tmp.k1a_1 = tmp0_elvis_lhs == null ? new PetDuet(PetMeeting_TURNS_getInstance()) : tmp0_elvis_lhs;
     var tmp_0 = this;
     var tmp_1;
-    if (this.k1a_1.ss_1.equals(PetAction_MEET_getInstance())) {
-      tmp_1 = this.s1a_1.z12_1;
+    if (this.c1a_1.ss_1.equals(PetAction_MEET_getInstance())) {
+      tmp_1 = this.k1a_1.n12_1;
     } else {
       // Inline function 'kotlin.Long.div' call
-      var this_0 = this.k1a_1.us_1;
-      tmp_1 = toNumber(this_0) / 1000.0 + this.l1a_1;
+      var this_0 = this.c1a_1.us_1;
+      tmp_1 = toNumber(this_0) / 1000.0 + this.d1a_1;
     }
-    tmp_0.t1a_1 = coerceAtLeast_1(tmp_1, 0.1);
+    tmp_0.l1a_1 = coerceAtLeast_1(tmp_1, 0.1);
     var tmp_2 = this;
-    var tmp0_safe_receiver = this.k1a_1.zs_1;
-    var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.u12_1;
-    tmp_2.u1a_1 = tmp1_elvis_lhs == null ? this.k1a_1.vs_1 : tmp1_elvis_lhs;
-    this.v1a_1 = chance(this.u1a_1, 8) < 0.5 ? -1.0 : 1.0;
-    this.w1a_1 = 0.88 + 0.24 * chance(this.u1a_1, 9);
+    var tmp0_safe_receiver = this.c1a_1.zs_1;
+    var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.i12_1;
+    tmp_2.m1a_1 = tmp1_elvis_lhs == null ? this.c1a_1.vs_1 : tmp1_elvis_lhs;
+    this.n1a_1 = chance(this.m1a_1, 8) < 0.5 ? -1.0 : 1.0;
+    this.o1a_1 = 0.88 + 0.24 * chance(this.m1a_1, 9);
     var tmp_3 = this;
     // Inline function 'kotlin.run' call
-    var up = this.s1a_1.w12_1.ov_1 - this.j1a_1.fv_1.ov_1;
-    var across = coerceAtLeast_1(this.s1a_1.w12_1.nv_1 - this.j1a_1.fv_1.nv_1, 0.45);
+    var up = this.k1a_1.k12_1.ov_1 - this.b1a_1.fv_1.ov_1;
+    var across = coerceAtLeast_1(this.k1a_1.k12_1.nv_1 - this.b1a_1.fv_1.nv_1, 0.45);
     var tmp_4 = Math_instance_0;
     // Inline function 'kotlin.math.atan2' call
     var tmp$ret$3 = Math.atan2(up, across);
-    tmp_3.x1a_1 = coerceIn(tmp_4.g18(tmp$ret$3), -26.0, 26.0);
+    tmp_3.p1a_1 = coerceIn(tmp_4.x17(tmp$ret$3), -26.0, 26.0);
   }
-  y1a(time, start, end) {
-    return ease(time / start) * ease((this.t1a_1 - time) / end);
+  q1a(time, start, end) {
+    return ease(time / start) * ease((this.l1a_1 - time) / end);
   }
-  c1b(time, start, end, $super) {
+  u1a(time, start, end, $super) {
     start = start === VOID ? 0.3 : start;
     end = end === VOID ? 0.35 : end;
-    return $super === VOID ? this.y1a(time, start, end) : $super.y1a.call(this, time, start, end);
+    return $super === VOID ? this.q1a(time, start, end) : $super.q1a.call(this, time, start, end);
   }
 }
 class Companion_11 {
   constructor() {
     Companion_instance_12 = this;
-    this.v1i_1 = listOf([PetJoint_TAIL_1_getInstance(), PetJoint_TAIL_2_getInstance(), PetJoint_TAIL_3_getInstance(), PetJoint_TAIL_4_getInstance(), PetJoint_TAIL_5_getInstance()]);
+    this.n1i_1 = listOf([PetJoint_TAIL_1_getInstance(), PetJoint_TAIL_2_getInstance(), PetJoint_TAIL_3_getInstance(), PetJoint_TAIL_4_getInstance(), PetJoint_TAIL_5_getInstance()]);
   }
 }
 class PetJoint extends Enum {
   constructor(name, ordinal, parent) {
     super(name, ordinal);
-    this.t1i_1 = parent;
+    this.l1i_1 = parent;
     var tmp = this;
     // Inline function 'kotlin.text.lowercase' call
     // Inline function 'kotlin.js.asDynamic' call
-    tmp.u1i_1 = this.f3_1.toLowerCase();
+    tmp.m1i_1 = this.f3_1.toLowerCase();
   }
 }
 class Companion_12 {
@@ -4788,41 +4692,41 @@ class Companion_12 {
     var tmp = this;
     // Inline function 'kotlin.collections.toTypedArray' call
     var this_0 = get_entries_5();
-    tmp.g1h_1 = copyToArray(this_0);
+    tmp.y1g_1 = copyToArray(this_0);
   }
 }
 class PetLeg extends Enum {
   constructor(name, ordinal, upper, lower, heel, paw, pawUp, pawForward, pawSide, pawFold) {
     super(name, ordinal);
-    this.a1c_1 = upper;
-    this.b1c_1 = lower;
-    this.c1c_1 = heel;
-    this.d1c_1 = paw;
-    this.e1c_1 = pawUp;
-    this.f1c_1 = pawForward;
-    this.g1c_1 = pawSide;
-    this.h1c_1 = pawFold;
+    this.s1b_1 = upper;
+    this.t1b_1 = lower;
+    this.u1b_1 = heel;
+    this.v1b_1 = paw;
+    this.w1b_1 = pawUp;
+    this.x1b_1 = pawForward;
+    this.y1b_1 = pawSide;
+    this.z1b_1 = pawFold;
   }
-  i1c() {
-    return this.c1c_1 == null;
+  a1c() {
+    return this.u1b_1 == null;
   }
-  y1j() {
+  q1j() {
     return get_entries_5().s1(3 - this.g3_1 | 0);
   }
 }
 class Place {
   constructor(x, y, z) {
-    this.n1i_1 = x;
-    this.o1i_1 = y;
-    this.p1i_1 = z;
+    this.f1i_1 = x;
+    this.g1i_1 = y;
+    this.h1i_1 = z;
   }
   toString() {
-    return 'Place(x=' + this.n1i_1 + ', y=' + this.o1i_1 + ', z=' + this.p1i_1 + ')';
+    return 'Place(x=' + this.f1i_1 + ', y=' + this.g1i_1 + ', z=' + this.h1i_1 + ')';
   }
   hashCode() {
-    var result = getNumberHashCode(this.n1i_1);
-    result = imul(result, 31) + getNumberHashCode(this.o1i_1) | 0;
-    result = imul(result, 31) + getNumberHashCode(this.p1i_1) | 0;
+    var result = getNumberHashCode(this.f1i_1);
+    result = imul(result, 31) + getNumberHashCode(this.g1i_1) | 0;
+    result = imul(result, 31) + getNumberHashCode(this.h1i_1) | 0;
     return result;
   }
   equals(other) {
@@ -4830,11 +4734,11 @@ class Place {
       return true;
     if (!(other instanceof Place))
       return false;
-    if (!equals(this.n1i_1, other.n1i_1))
+    if (!equals(this.f1i_1, other.f1i_1))
       return false;
-    if (!equals(this.o1i_1, other.o1i_1))
+    if (!equals(this.g1i_1, other.g1i_1))
       return false;
-    if (!equals(this.p1i_1, other.p1i_1))
+    if (!equals(this.h1i_1, other.h1i_1))
       return false;
     return true;
   }
@@ -4844,29 +4748,29 @@ class Builder {
     var tmp = this;
     // Inline function 'kotlin.arrayOfNulls' call
     var size = get_entries_4().l1();
-    tmp.e1l_1 = Array(size);
+    tmp.w1k_1 = Array(size);
     var tmp_0 = this;
     // Inline function 'kotlin.collections.mutableListOf' call
-    tmp_0.f1l_1 = ArrayList.x1();
+    tmp_0.x1k_1 = ArrayList.x1();
   }
-  j1l(joint, low, high, wide, back, front) {
-    var tmp0 = this.f1l_1;
+  b1l(joint, low, high, wide, back, front) {
+    var tmp0 = this.x1k_1;
     // Inline function 'kotlin.collections.plusAssign' call
     var element = new BodyPart(joint, low, high, wide, back, front);
     tmp0.e1(element);
   }
-  g1l(joint, y, z) {
-    this.e1l_1[joint.g3_1] = new Place(0.0, y, z);
+  y1k(joint, y, z) {
+    this.w1k_1[joint.g3_1] = new Place(0.0, y, z);
   }
-  h1l(left, right, x, y, z) {
-    this.e1l_1[left.g3_1] = new Place(x, y, z);
-    this.e1l_1[right.g3_1] = new Place(-x, y, z);
+  z1k(left, right, x, y, z) {
+    this.w1k_1[left.g3_1] = new Place(x, y, z);
+    this.w1k_1[right.g3_1] = new Place(-x, y, z);
   }
-  i1l(x, y, z) {
-    this.h1l(PetJoint_EYE_LEFT_getInstance(), PetJoint_EYE_RIGHT_getInstance(), x, y, z);
-    this.h1l(PetJoint_PUPIL_LEFT_getInstance(), PetJoint_PUPIL_RIGHT_getInstance(), x, y, z);
-    this.h1l(PetJoint_LID_LEFT_getInstance(), PetJoint_LID_RIGHT_getInstance(), x, y, z);
-    this.h1l(PetJoint_LOWER_LID_LEFT_getInstance(), PetJoint_LOWER_LID_RIGHT_getInstance(), x, y, z);
+  a1l(x, y, z) {
+    this.z1k(PetJoint_EYE_LEFT_getInstance(), PetJoint_EYE_RIGHT_getInstance(), x, y, z);
+    this.z1k(PetJoint_PUPIL_LEFT_getInstance(), PetJoint_PUPIL_RIGHT_getInstance(), x, y, z);
+    this.z1k(PetJoint_LID_LEFT_getInstance(), PetJoint_LID_RIGHT_getInstance(), x, y, z);
+    this.z1k(PetJoint_LOWER_LID_LEFT_getInstance(), PetJoint_LOWER_LID_RIGHT_getInstance(), x, y, z);
   }
 }
 class Companion_13 {
@@ -4874,32 +4778,32 @@ class Companion_13 {
     Companion_instance_14 = this;
     var tmp = this;
     var tmp_0 = new Place(0.8, -0.7, -1.0);
-    tmp.o1g_1 = new PetShape(1.1, 10.0, 20.0, 2.0, 1.0, true, tmp_0, 1.0, 1.0, 22.0, 60.0, VOID, PetShape$Companion$CAT$lambda);
+    tmp.g1g_1 = new PetShape(1.1, 10.0, 20.0, 2.0, 1.0, true, tmp_0, 1.0, 1.0, 22.0, 60.0, VOID, PetShape$Companion$CAT$lambda);
     var tmp_1 = this;
     var tmp_2 = -5.0;
     var tmp_3 = new Place(-0.35, 0.4, -0.15);
-    tmp_1.p1g_1 = new PetShape(1.16, 6.0, 12.0, tmp_2, 0.7, false, tmp_3, 0.2, 1.0, 48.0, 420.0, VOID, PetShape$Companion$DOG$lambda);
+    tmp_1.h1g_1 = new PetShape(1.16, 6.0, 12.0, tmp_2, 0.7, false, tmp_3, 0.2, 1.0, 48.0, 420.0, VOID, PetShape$Companion$DOG$lambda);
     var tmp_4 = this;
     var tmp_5 = new Place(0.1, -1.7, 0.1);
-    tmp_4.q1g_1 = new PetShape(1.1, 48.0, 52.0, 0.0, 0.85, false, tmp_5, 1.3, 0.12, 22.0, 120.0, true, PetShape$Companion$RABBIT$lambda);
+    tmp_4.i1g_1 = new PetShape(1.1, 48.0, 52.0, 0.0, 0.85, false, tmp_5, 1.3, 0.12, 22.0, 120.0, true, PetShape$Companion$RABBIT$lambda);
     var tmp_6 = this;
     var tmp_7 = new Place(0.35, 0.0, -0.6);
-    tmp_6.r1g_1 = new PetShape(1.16, 49.0, 53.0, 0.0, 1.12, false, tmp_7, 0.5, 0.0, 22.0, 200.0, true, PetShape$Companion$GUINEA_PIG$lambda);
+    tmp_6.j1g_1 = new PetShape(1.16, 49.0, 53.0, 0.0, 1.12, false, tmp_7, 0.5, 0.0, 22.0, 200.0, true, PetShape$Companion$GUINEA_PIG$lambda);
   }
-  m1b(kind) {
+  e1b(kind) {
     var tmp;
     switch (kind.g3_1) {
       case 0:
-        tmp = this.o1g_1;
+        tmp = this.g1g_1;
         break;
       case 1:
-        tmp = this.p1g_1;
+        tmp = this.h1g_1;
         break;
       case 2:
-        tmp = this.q1g_1;
+        tmp = this.i1g_1;
         break;
       case 3:
-        tmp = this.r1g_1;
+        tmp = this.j1g_1;
         break;
       default:
         noWhenBranchMatchedException();
@@ -4912,26 +4816,26 @@ class PetShape {
   constructor(headSize, eyeOut, lidOut, lidTilt, eyesOpen, slit, earsBack, earTurn, tailBend, tongueDrop, earSwing, isLow, build) {
     Companion_getInstance_13();
     isLow = isLow === VOID ? false : isLow;
-    this.y1h_1 = headSize;
-    this.z1h_1 = eyeOut;
-    this.a1i_1 = lidOut;
-    this.b1i_1 = lidTilt;
-    this.c1i_1 = eyesOpen;
-    this.d1i_1 = slit;
-    this.e1i_1 = earsBack;
-    this.f1i_1 = earTurn;
-    this.g1i_1 = tailBend;
-    this.h1i_1 = tongueDrop;
-    this.i1i_1 = earSwing;
-    this.j1i_1 = isLow;
+    this.q1h_1 = headSize;
+    this.r1h_1 = eyeOut;
+    this.s1h_1 = lidOut;
+    this.t1h_1 = lidTilt;
+    this.u1h_1 = eyesOpen;
+    this.v1h_1 = slit;
+    this.w1h_1 = earsBack;
+    this.x1h_1 = earTurn;
+    this.y1h_1 = tailBend;
+    this.z1h_1 = tongueDrop;
+    this.a1i_1 = earSwing;
+    this.b1i_1 = isLow;
     var tmp = this;
     // Inline function 'kotlin.apply' call
     var this_0 = new Builder();
     build(this_0);
-    tmp.k1i_1 = this_0;
+    tmp.c1i_1 = this_0;
     var tmp_0 = this;
     // Inline function 'kotlin.collections.map' call
-    var this_1 = this.k1i_1.e1l_1;
+    var this_1 = this.c1i_1.w1k_1;
     // Inline function 'kotlin.collections.mapTo' call
     var destination = ArrayList.p1(this_1.length);
     var inductionVariable = 0;
@@ -4954,26 +4858,26 @@ class PetShape {
       var tmp$ret$3 = tmp$ret$5;
       destination.e1(tmp$ret$3);
     }
-    tmp_0.l1i_1 = destination;
+    tmp_0.d1i_1 = destination;
     var tmp_1 = this;
     // Inline function 'kotlin.collections.toTypedArray' call
-    var this_2 = this.k1i_1.f1l_1;
-    tmp_1.m1i_1 = copyToArray(this_2);
+    var this_2 = this.c1i_1.x1k_1;
+    tmp_1.e1i_1 = copyToArray(this_2);
   }
-  q1i(joint) {
-    return this.l1i_1.s1(joint.g3_1);
+  i1i(joint) {
+    return this.d1i_1.s1(joint.g3_1);
   }
 }
 class Spring {
   constructor(speed, damping) {
-    this.p1f_1 = speed;
-    this.q1f_1 = damping;
-    this.r1f_1 = 0.0;
-    this.s1f_1 = 0.0;
+    this.h1f_1 = speed;
+    this.i1f_1 = damping;
+    this.j1f_1 = 0.0;
+    this.k1f_1 = 0.0;
   }
-  t1f(target, seconds) {
+  l1f(target, seconds) {
     if (seconds > 0.25) {
-      this.v1g(target);
+      this.n1g(target);
     } else if (seconds > 0.0) {
       // Inline function 'kotlin.math.ceil' call
       var x = seconds / 0.008;
@@ -4986,45 +4890,45 @@ class Spring {
         do {
           var index = inductionVariable;
           inductionVariable = inductionVariable + 1 | 0;
-          this.s1f_1 = this.s1f_1 + (this.p1f_1 * this.p1f_1 * (target - this.r1f_1) - 2.0 * this.q1f_1 * this.p1f_1 * this.s1f_1) * step;
-          this.r1f_1 = this.r1f_1 + this.s1f_1 * step;
+          this.k1f_1 = this.k1f_1 + (this.h1f_1 * this.h1f_1 * (target - this.j1f_1) - 2.0 * this.i1f_1 * this.h1f_1 * this.k1f_1) * step;
+          this.j1f_1 = this.j1f_1 + this.k1f_1 * step;
         }
          while (inductionVariable < steps);
     }
-    return this.r1f_1;
+    return this.j1f_1;
   }
-  u1f(target) {
+  m1f(target) {
     var tmp;
     // Inline function 'kotlin.math.abs' call
-    var x = this.r1f_1 - target;
+    var x = this.j1f_1 - target;
     if (Math.abs(x) < 0.002) {
       // Inline function 'kotlin.math.abs' call
-      var x_0 = this.s1f_1;
+      var x_0 = this.k1f_1;
       tmp = Math.abs(x_0) < 0.002;
     } else {
       tmp = false;
     }
     return tmp;
   }
-  a1j(by) {
-    this.s1f_1 = this.s1f_1 + by;
+  s1i(by) {
+    this.k1f_1 = this.k1f_1 + by;
   }
-  k1l(by) {
-    this.r1f_1 = this.r1f_1 + by;
+  c1l(by) {
+    this.j1f_1 = this.j1f_1 + by;
   }
-  v1g(target) {
-    this.r1f_1 = target;
-    this.s1f_1 = 0.0;
+  n1g(target) {
+    this.j1f_1 = target;
+    this.k1f_1 = 0.0;
   }
 }
 class PetBreath {
   constructor(kind) {
-    this.n1e_1 = kind;
-    this.o1e_1 = 0.0;
-    this.p1e_1 = 0.0;
-    this.q1e_1 = 1.0;
+    this.f1e_1 = kind;
+    this.g1e_1 = 0.0;
+    this.h1e_1 = 0.0;
+    this.i1e_1 = 1.0;
   }
-  r1e(state, seconds) {
+  j1e(state, seconds) {
     var action = state.ss_1;
     var passed = coerceAtMost(seconds, 1.0);
     var tmp;
@@ -5056,27 +4960,27 @@ class PetBreath {
         break;
     }
     var tiring = tmp;
-    this.o1e_1 = coerceIn(this.o1e_1 + tiring * passed, 0.0, 1.0);
-    var calm = (action.equals(PetAction_SLEEP_getInstance()) ? 0.26 : 0.4) / coerceIn(this.n1e_1.l1(), 0.8, 1.2);
-    this.p1e_1 = (this.p1e_1 + passed * (calm + 1.3 * this.o1e_1)) % 1.0;
-    var deepest = action.equals(PetAction_SLEEP_getInstance()) ? 1.5 : 1.0 + 0.8 * this.o1e_1;
-    this.q1e_1 = mix_0(this.q1e_1, deepest, passed);
-    return wave(this.p1e_1, 1.0) * this.q1e_1;
+    this.g1e_1 = coerceIn(this.g1e_1 + tiring * passed, 0.0, 1.0);
+    var calm = (action.equals(PetAction_SLEEP_getInstance()) ? 0.26 : 0.4) / coerceIn(this.f1e_1.l1(), 0.8, 1.2);
+    this.h1e_1 = (this.h1e_1 + passed * (calm + 1.3 * this.g1e_1)) % 1.0;
+    var deepest = action.equals(PetAction_SLEEP_getInstance()) ? 1.5 : 1.0 + 0.8 * this.g1e_1;
+    this.i1e_1 = mix_0(this.i1e_1, deepest, passed);
+    return wave(this.h1e_1, 1.0) * this.i1e_1;
   }
 }
 class PetTail {
   constructor() {
-    this.w1h_1 = new Float32Array(Companion_getInstance_11().v1i_1.l1());
-    this.x1h_1 = new Float32Array(Companion_getInstance_11().v1i_1.l1());
+    this.o1h_1 = new Float32Array(Companion_getInstance_11().n1i_1.l1());
+    this.p1h_1 = new Float32Array(Companion_getInstance_11().n1i_1.l1());
   }
 }
 class PetSprings {
   constructor(shape) {
-    this.c1g_1 = shape;
-    this.d1g_1 = new PetTail();
+    this.u1f_1 = shape;
+    this.v1f_1 = new PetTail();
     var tmp = this;
     var tmp_0 = 0;
-    var tmp_1 = this.d1g_1.w1h_1.length;
+    var tmp_1 = this.v1f_1.o1h_1.length;
     // Inline function 'kotlin.arrayOfNulls' call
     var tmp_2 = Array(tmp_1);
     while (tmp_0 < tmp_1) {
@@ -5084,10 +4988,10 @@ class PetSprings {
       tmp_2[tmp_3] = new Spring(34.0 - 2.0 * tmp_3, 0.62);
       tmp_0 = tmp_0 + 1 | 0;
     }
-    tmp.e1g_1 = tmp_2;
+    tmp.w1f_1 = tmp_2;
     var tmp_4 = this;
     var tmp_5 = 0;
-    var tmp_6 = this.d1g_1.x1h_1.length;
+    var tmp_6 = this.v1f_1.p1h_1.length;
     // Inline function 'kotlin.arrayOfNulls' call
     var tmp_7 = Array(tmp_6);
     while (tmp_5 < tmp_6) {
@@ -5095,191 +4999,191 @@ class PetSprings {
       tmp_7[tmp_8] = new Spring(34.0 - 2.0 * tmp_8, 0.58);
       tmp_5 = tmp_5 + 1 | 0;
     }
-    tmp_4.f1g_1 = tmp_7;
-    this.g1g_1 = new Spring(12.0, 0.5);
-    this.h1g_1 = new Spring(9.0, 0.7);
-    this.i1g_1 = new Spring(this.c1g_1.i1i_1 > 300.0 ? 15.0 : 22.0, 0.28);
+    tmp_4.x1f_1 = tmp_7;
+    this.y1f_1 = new Spring(12.0, 0.5);
+    this.z1f_1 = new Spring(9.0, 0.7);
+    this.a1g_1 = new Spring(this.u1f_1.a1i_1 > 300.0 ? 15.0 : 22.0, 0.28);
   }
-  l1g(circles) {
-    return this.h1g_1.k1l(-circles);
+  d1g(circles) {
+    return this.z1f_1.c1l(-circles);
   }
-  n1g(pose, head, hips, grounded, seconds) {
-    var behind = (this.g1g_1.t1f(hips, seconds) - hips) * (grounded ? 0.0 : 1.0);
-    var round = this.h1g_1.t1f(pose.z1a(Bend_TURN_getInstance()), seconds) - pose.z1a(Bend_TURN_getInstance());
-    var lift = pose.z1a(Bend_TAIL_LIFT_getInstance()) + pose.z1a(Bend_TAIL_CURL_getInstance()) + coerceIn(behind * 160.0, -22.0, 22.0);
-    var sway = pose.z1a(Bend_TAIL_SWAY_getInstance()) + coerceIn(round * (grounded ? 0.05 : 0.2), -16.0, 16.0);
+  f1g(pose, head, hips, grounded, seconds) {
+    var behind = (this.y1f_1.l1f(hips, seconds) - hips) * (grounded ? 0.0 : 1.0);
+    var round = this.z1f_1.l1f(pose.r1a(Bend_TURN_getInstance()), seconds) - pose.r1a(Bend_TURN_getInstance());
+    var lift = pose.r1a(Bend_TAIL_LIFT_getInstance()) + pose.r1a(Bend_TAIL_CURL_getInstance()) + coerceIn(behind * 160.0, -22.0, 22.0);
+    var sway = pose.r1a(Bend_TAIL_SWAY_getInstance()) + coerceIn(round * (grounded ? 0.05 : 0.2), -16.0, 16.0);
     var inductionVariable = 0;
-    var last = this.e1g_1.length - 1 | 0;
+    var last = this.w1f_1.length - 1 | 0;
     if (inductionVariable <= last)
       do {
         var i = inductionVariable;
         inductionVariable = inductionVariable + 1 | 0;
-        this.d1g_1.w1h_1[i] = this.e1g_1[i].t1f(lift, seconds);
-        this.d1g_1.x1h_1[i] = this.f1g_1[i].t1f(sway, seconds);
-        lift = i === 0 ? pose.z1a(Bend_TAIL_CURL_getInstance()) + (this.e1g_1[0].r1f_1 - pose.z1a(Bend_TAIL_LIFT_getInstance()) - pose.z1a(Bend_TAIL_CURL_getInstance())) * 0.5 : this.e1g_1[i].r1f_1;
-        sway = this.f1g_1[i].r1f_1;
+        this.v1f_1.o1h_1[i] = this.w1f_1[i].l1f(lift, seconds);
+        this.v1f_1.p1h_1[i] = this.x1f_1[i].l1f(sway, seconds);
+        lift = i === 0 ? pose.r1a(Bend_TAIL_CURL_getInstance()) + (this.w1f_1[0].j1f_1 - pose.r1a(Bend_TAIL_LIFT_getInstance()) - pose.r1a(Bend_TAIL_CURL_getInstance())) * 0.5 : this.w1f_1[i].j1f_1;
+        sway = this.x1f_1[i].j1f_1;
       }
        while (inductionVariable <= last);
-    var flying = this.i1g_1.t1f(head, seconds) - head;
+    var flying = this.a1g_1.l1f(head, seconds) - head;
     var _index_0__fvwizt = Bend_EARS_getInstance();
-    pose.i1a(_index_0__fvwizt, pose.z1a(_index_0__fvwizt) - coerceIn(flying * this.c1g_1.i1i_1, -34.0, 34.0));
+    pose.a1a(_index_0__fvwizt, pose.r1a(_index_0__fvwizt) - coerceIn(flying * this.u1f_1.a1i_1, -34.0, 34.0));
   }
 }
 class DayPet$live$slambda {
   constructor($slept, this$0, $next) {
-    this.k1m_1 = $slept;
-    this.l1m_1 = this$0;
-    this.m1m_1 = $next;
+    this.c1m_1 = $slept;
+    this.d1m_1 = this$0;
+    this.e1m_1 = $next;
   }
-  *wz($this$launch, $completion) {
-    if (this.k1m_1)
-      yield* this.l1m_1.s1l_1.xt(PetAction_STRETCH_getInstance(), 1800n, this.l1m_1.m1l_1 * 0.5, $completion);
-    switch (this.m1m_1) {
+  *vz($this$launch, $completion) {
+    if (this.c1m_1)
+      yield* this.d1m_1.k1l_1.xt(PetAction_STRETCH_getInstance(), 1800n, this.d1m_1.e1l_1 * 0.5, $completion);
+    switch (this.e1m_1) {
       case 'asleep':
-        yield* this.l1m_1.s1l_1.xt(PetAction_SLEEP_getInstance(), 3600000n, this.l1m_1.m1l_1 * 0.5, $completion);
+        yield* this.d1m_1.k1l_1.xt(PetAction_SLEEP_getInstance(), 3600000n, this.d1m_1.e1l_1 * 0.5, $completion);
         break;
       case 'resting':
         while (true)
-          yield* /*#__NOINLINE__*/rest_0(this.l1m_1, $completion);
+          yield* /*#__NOINLINE__*/rest_0(this.d1m_1, $completion);
         break;
       case 'exploring':
         while (true)
-          yield* /*#__NOINLINE__*/explore(this.l1m_1, $completion);
+          yield* /*#__NOINLINE__*/explore(this.d1m_1, $completion);
         break;
       default:
         while (true)
-          yield* /*#__NOINLINE__*/play_0(this.l1m_1, $completion);
+          yield* /*#__NOINLINE__*/play_0(this.d1m_1, $completion);
         break;
     }
     return Unit_instance;
   }
   ma(p1, $completion) {
-    return this.wz((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
+    return this.vz((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
   }
 }
 class DayPet {
   constructor(kind, size, width, side) {
     this.kind = kind;
     this.size = size;
-    this.l1l_1 = width;
-    this.m1l_1 = side;
-    this.n1l_1 = kindOf(this.kind);
-    this.o1l_1 = new PageSight();
-    this.p1l_1 = new PagePack(this.o1l_1);
-    this.q1l_1 = new PetGaze();
-    this.r1l_1 = new PageWalker(1n, this.n1l_1, this.size, this.p1l_1, this.q1l_1);
-    this.s1l_1 = new PetActor(this.r1l_1, this.n1l_1);
-    this.t1l_1 = new Figure(this.n1l_1, this.q1l_1, new PetHand());
-    this.u1l_1 = CoroutineScope_0(SupervisorJob().ce(Dispatchers_getInstance().zo()));
-    this.v1l_1 = null;
+    this.d1l_1 = width;
+    this.e1l_1 = side;
+    this.f1l_1 = kindOf(this.kind);
+    this.g1l_1 = new PageSight();
+    this.h1l_1 = new PagePack(this.g1l_1);
+    this.i1l_1 = new PetGaze();
+    this.j1l_1 = new PageWalker(1n, this.f1l_1, this.size, this.h1l_1, this.i1l_1);
+    this.k1l_1 = new PetActor(this.j1l_1, this.f1l_1);
+    this.l1l_1 = new Figure(this.f1l_1, this.i1l_1, new PetHand());
+    this.m1l_1 = CoroutineScope_0(SupervisorJob().ce(Dispatchers_getInstance().zo()));
+    this.n1l_1 = null;
     this.doing = '';
-    this.o1l_1.o1m_1 = this.l1l_1;
-    this.p1l_1.z1m(this.r1l_1);
-    this.r1l_1.fw(new PetSpot(this.o1l_1.a1n(), this.l1l_1 / 2 | 0));
-    this.r1l_1.gw(true);
-    this.s1l_1.ut(PetAction_SIT_getInstance(), this.m1l_1 * 0.4);
+    this.g1l_1.g1m_1 = this.d1l_1;
+    this.h1l_1.p1m(this.j1l_1);
+    this.j1l_1.fw(new PetSpot(this.g1l_1.q1m(), this.d1l_1 / 2 | 0));
+    this.j1l_1.gw(true);
+    this.k1l_1.ut(PetAction_SIT_getInstance(), this.e1l_1 * 0.4);
   }
-  b1n() {
+  r1m() {
     return this.kind;
   }
   l1() {
     return this.size;
   }
-  c1n() {
+  s1m() {
     return this.doing;
   }
-  d1n() {
-    return this.t1l_1.j1n_1;
+  t1m() {
+    return this.l1l_1.z1m_1;
   }
-  l1n() {
-    return this.t1l_1.k1n_1;
+  b1n() {
+    return this.l1l_1.a1n_1;
   }
-  m1n() {
-    return this.r1l_1.g1m_1;
+  c1n() {
+    return this.j1l_1.y1l_1;
   }
-  r11() {
-    return this.t1l_1.r11();
+  q13() {
+    return this.l1l_1.q13();
   }
   move(time) {
-    return this.r1l_1.n1n(time);
+    return this.j1l_1.d1n(time);
   }
   draw(time) {
-    return this.t1l_1.o1n(this.s1l_1.qs_1.a3(), numberToLong(time));
+    return this.l1l_1.e1n(this.k1l_1.qs_1.a3(), numberToLong(time));
   }
   destroy() {
-    return cancel(this.u1l_1);
+    return cancel(this.m1l_1);
   }
   live(next) {
     if (next === this.doing)
       return Unit_instance;
     var slept = this.doing === 'asleep';
     this.doing = next;
-    var tmp0_safe_receiver = this.v1l_1;
+    var tmp0_safe_receiver = this.n1l_1;
     if (tmp0_safe_receiver == null)
       null;
     else {
       tmp0_safe_receiver.th();
     }
     var tmp = this;
-    tmp.v1l_1 = launch(this.u1l_1, VOID, VOID, DayPet$live$slambda_0(slept, this, next));
+    tmp.n1l_1 = launch(this.m1l_1, VOID, VOID, DayPet$live$slambda_0(slept, this, next));
   }
   get bones() {
-    return this.d1n();
+    return this.t1m();
   }
   get root() {
-    return this.l1n();
+    return this.b1n();
   }
   get x() {
-    return this.m1n();
+    return this.c1n();
   }
   get isBusy() {
-    return this.r11();
+    return this.q13();
   }
 }
 class Companion_14 {
   constructor() {
     Companion_instance_15 = this;
-    this.p1n_1 = setOf([PetAction_SIT_getInstance(), PetAction_LOOK_getInstance(), PetAction_DANGLE_getInstance(), PetAction_GRUMPY_getInstance(), PetAction_PURR_getInstance(), PetAction_SLEEP_getInstance()]);
+    this.f1n_1 = setOf([PetAction_SIT_getInstance(), PetAction_LOOK_getInstance(), PetAction_DANGLE_getInstance(), PetAction_GRUMPY_getInstance(), PetAction_PURR_getInstance(), PetAction_SLEEP_getInstance()]);
   }
 }
 class Figure {
   constructor(kind, gaze, hand) {
     Companion_getInstance_14();
-    this.e1n_1 = gaze;
-    this.f1n_1 = hand;
-    this.g1n_1 = Companion_getInstance_13().m1b(kind);
-    this.h1n_1 = new PetAnimator(kind, this.e1n_1, this.f1n_1);
-    this.i1n_1 = null;
-    this.j1n_1 = new Float32Array(imul(get_JOINTS().length, 16));
-    this.k1n_1 = new Float32Array(16);
+    this.u1m_1 = gaze;
+    this.v1m_1 = hand;
+    this.w1m_1 = Companion_getInstance_13().e1b(kind);
+    this.x1m_1 = new PetAnimator(kind, this.u1m_1, this.v1m_1);
+    this.y1m_1 = null;
+    this.z1m_1 = new Float32Array(imul(get_JOINTS().length, 16));
+    this.a1n_1 = new Float32Array(16);
   }
-  r11() {
+  q13() {
     var tmp;
-    if (this.h1n_1.t1d_1) {
+    if (this.x1m_1.l1d_1) {
       tmp = true;
     } else {
-      var tmp0_safe_receiver = this.i1n_1;
+      var tmp0_safe_receiver = this.y1m_1;
       var tmp_0;
       if (tmp0_safe_receiver == null) {
         tmp_0 = null;
       } else {
         // Inline function 'kotlin.let' call
-        tmp_0 = !(tmp0_safe_receiver.ys_1 == null) || !Companion_getInstance_14().p1n_1.y1(tmp0_safe_receiver.ss_1);
+        tmp_0 = !(tmp0_safe_receiver.ys_1 == null) || !Companion_getInstance_14().f1n_1.y1(tmp0_safe_receiver.ss_1);
       }
       tmp = tmp_0 === true;
     }
     return tmp;
   }
-  u1g(weight) {
-    return this.h1n_1.u1g(weight);
+  m1g(weight) {
+    return this.x1m_1.m1g(weight);
   }
-  q1n(state, now, turn, tilt) {
-    if (!(state === this.i1n_1)) {
-      this.h1n_1.s1g(state, state.xs_1 > 0n ? state.xs_1 : now);
-      this.i1n_1 = state;
+  g1n(state, now, turn, tilt) {
+    if (!(state === this.y1m_1)) {
+      this.x1m_1.k1g(state, state.xs_1 > 0n ? state.xs_1 : now);
+      this.y1m_1 = state;
     }
-    this.h1n_1.s1d_1 = turn;
-    var matrices = this.h1n_1.w1g(now);
+    this.x1m_1.k1d_1 = turn;
+    var matrices = this.x1m_1.o1g(now);
     var indexedObject = get_JOINTS();
     var inductionVariable = 0;
     var last = indexedObject.length;
@@ -5290,71 +5194,309 @@ class Figure {
     }
     turned(this, turn, tilt, matrices[PetJoint_ROOT_getInstance().g3_1]);
   }
-  o1n(state, now, turn, tilt, $super) {
+  e1n(state, now, turn, tilt, $super) {
     turn = turn === VOID ? 0.0 : turn;
     tilt = tilt === VOID ? 0.0 : tilt;
     var tmp;
     if ($super === VOID) {
-      this.q1n(state, now, turn, tilt);
+      this.g1n(state, now, turn, tilt);
       tmp = Unit_instance;
     } else {
-      tmp = $super.q1n.call(this, state, now, turn, tilt);
+      tmp = $super.g1n.call(this, state, now, turn, tilt);
     }
     return tmp;
   }
 }
+class PageBrain$come$slambda {
+  constructor($to, $from, this$0) {
+    this.q1n_1 = $to;
+    this.r1n_1 = $from;
+    this.s1n_1 = this$0;
+  }
+  *xz($completion) {
+    var far = abs(this.q1n_1 - this.r1n_1 | 0) / this.s1n_1.i1n_1.jt().et_1;
+    yield* this.s1n_1.k1n_1.lv(new PetSpot(this.s1n_1.i1n_1.t1n(), this.q1n_1), far > 8.0 ? PetAction_RUN_getInstance() : PetAction_WALK_getInstance(), VOID, $completion);
+    this.s1n_1.o1n_1 = false;
+    yield* this.s1n_1.k1n_1.yt(PetAction_LOOK_getInstance(), 1600n, VOID, $completion);
+    return Unit_instance;
+  }
+  yz($completion) {
+    return this.xz($completion);
+  }
+}
+class PageBrain$climbOver$ref {
+  constructor(p0) {
+    this.u1n_1 = p0;
+  }
+  *xz($completion) {
+    var tmp0 = this.u1n_1;
+    return yield* /*#__NOINLINE__*/climbOver_0(tmp0, $completion);
+  }
+  yz($completion) {
+    return this.xz($completion);
+  }
+}
+class PageBrain$tapped$slambda {
+  constructor(this$0) {
+    this.v1n_1 = this$0;
+  }
+  *xz($completion) {
+    yield* this.v1n_1.m1n_1.l10(this.v1n_1.j1n_1.nx_1.k10(this.v1n_1.k1n_1.cu(), this.v1n_1.k1n_1.pu(), this.v1n_1.j10().d10_1), $completion);
+    return Unit_instance;
+  }
+  yz($completion) {
+    return this.xz($completion);
+  }
+}
+class PageBrain$stroked$slambda {
+  constructor(this$0, $at) {
+    this.w1n_1 = this$0;
+    this.x1n_1 = $at;
+  }
+  *xz($completion) {
+    yield* this.w1n_1.m1n_1.l10(this.w1n_1.j1n_1.nx_1.p10(this.x1n_1, this.w1n_1.i1n_1.bw(), this.w1n_1.k1n_1.cu(), this.w1n_1.k1n_1.pu(), this.w1n_1.j10().d10_1), $completion);
+    return Unit_instance;
+  }
+  yz($completion) {
+    return this.xz($completion);
+  }
+}
+class PageBrain$dropped$slambda {
+  constructor(this$0) {
+    this.y1n_1 = this$0;
+  }
+  *xz($completion) {
+    if (yield* this.y1n_1.k1n_1.uv(true, $completion))
+      yield* this.y1n_1.k1n_1.yt(PetAction_LOOK_getInstance(), 5000n, VOID, $completion);
+    else {
+      vanish_0(this.y1n_1);
+    }
+    return Unit_instance;
+  }
+  yz($completion) {
+    return this.xz($completion);
+  }
+}
+class PageBrain$drop$ref {
+  constructor(p0) {
+    this.z1n_1 = p0;
+  }
+  *xz($completion) {
+    var tmp0 = this.z1n_1;
+    return yield* /*#__NOINLINE__*/drop_0(tmp0, $completion);
+  }
+  yz($completion) {
+    return this.xz($completion);
+  }
+}
+class PageBrain$greeted$slambda {
+  constructor(this$0, $plan, $by) {
+    this.a1o_1 = this$0;
+    this.b1o_1 = $plan;
+    this.c1o_1 = $by;
+  }
+  *xz($completion) {
+    yield* this.a1o_1.l1n_1.a13(this.b1o_1, this.c1o_1, true, $completion);
+    return Unit_instance;
+  }
+  yz($completion) {
+    return this.xz($completion);
+  }
+}
+class PageBrain$leftBy$slambda {
+  constructor(this$0) {
+    this.d1o_1 = this$0;
+  }
+  *xz($completion) {
+    yield* this.d1o_1.k1n_1.yt(PetAction_LOOK_getInstance(), 1800n, VOID, $completion);
+    return Unit_instance;
+  }
+  yz($completion) {
+    return this.xz($completion);
+  }
+}
+class PageBrain$interrupt$slambda {
+  constructor($first, this$0) {
+    this.e1o_1 = $first;
+    this.f1o_1 = this$0;
+  }
+  *vz($this$launch, $completion) {
+    yield* this.e1o_1($completion);
+    yield* /*#__NOINLINE__*/live_0(this.f1o_1, $completion);
+    return Unit_instance;
+  }
+  ma(p1, $completion) {
+    return this.vz((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
+  }
+}
+class PageBrain {
+  constructor(scope, body, mind) {
+    this.h1n_1 = scope;
+    this.i1n_1 = body;
+    this.j1n_1 = mind;
+    this.k1n_1 = new PetActor(this.i1n_1, this.j1n_1.hx_1);
+    this.l1n_1 = new PetCompany(this.k1n_1, this.i1n_1, this.j1n_1);
+    this.m1n_1 = new PetCuddle(this.k1n_1, this.j1n_1);
+    this.n1n_1 = null;
+    this.o1n_1 = false;
+    this.p1n_1 = this.k1n_1.qs_1;
+  }
+  j10() {
+    return this.m1n_1.yw_1;
+  }
+  g1o() {
+    // Inline function 'kotlin.takeIf' call
+    var this_0 = this.l1n_1;
+    var tmp;
+    if (this_0.q13()) {
+      tmp = this_0;
+    } else {
+      tmp = null;
+    }
+    var tmp0_safe_receiver = tmp;
+    return tmp0_safe_receiver == null ? null : tmp0_safe_receiver.cz_1;
+  }
+  h1o(from, to) {
+    if (!this.k1n_1.st().equals(PetAction_AWAY_getInstance()))
+      return Unit_instance;
+    this.j1n_1.hz(this.i1n_1.jt());
+    this.i1n_1.fw(new PetSpot(this.i1n_1.t1n(), from));
+    this.i1n_1.gw(true);
+    this.k1n_1.ut(PetAction_WALK_getInstance(), to < from ? -1.0 : 1.0);
+    interrupt_0(this, PageBrain$come$slambda_0(to, from, this));
+    this.o1n_1 = true;
+  }
+  i1o() {
+    var tmp0_safe_receiver = this.n1n_1;
+    if (tmp0_safe_receiver == null)
+      null;
+    else {
+      tmp0_safe_receiver.th();
+    }
+    this.j10().b11();
+    vanish_0(this);
+  }
+  j1o() {
+    if (this.k1n_1.st().equals(PetAction_PEEK_getInstance())) {
+      return interrupt_0(this, PageBrain$climbOver$ref_0(this));
+    }
+    if (!canReact_0(this, this.k1n_1.st()))
+      return Unit_instance;
+    if (this.m1n_1.fx()) {
+      this.m1n_1.ex();
+    } else {
+      interrupt_0(this, PageBrain$tapped$slambda_0(this));
+    }
+  }
+  k1o() {
+    if (!canReact_0(this, this.k1n_1.st()))
+      return Unit_instance;
+    var at = this.i1n_1.bt();
+    if (this.m1n_1.fx() && !this.j1n_1.nx_1.cy()) {
+      this.m1n_1.gx(at, this.i1n_1.bw());
+    } else {
+      interrupt_0(this, PageBrain$stroked$slambda_0(this, at));
+    }
+  }
+  l1o() {
+    var tmp0_safe_receiver = this.n1n_1;
+    if (tmp0_safe_receiver == null)
+      null;
+    else {
+      tmp0_safe_receiver.th();
+    }
+    this.o1n_1 = false;
+    this.j10().b11();
+    this.k1n_1.ut(PetAction_HELD_getInstance());
+  }
+  m1o() {
+    if (!this.k1n_1.st().equals(PetAction_HELD_getInstance()))
+      return Unit_instance;
+    interrupt_0(this, PageBrain$dropped$slambda_0(this));
+  }
+  n1o() {
+    if (listOf([PetAction_AWAY_getInstance(), PetAction_HELD_getInstance(), PetAction_LEAP_getInstance(), PetAction_FALL_getInstance()]).y1(this.k1n_1.st()) || this.i1n_1.zv())
+      return Unit_instance;
+    interrupt_0(this, PageBrain$drop$ref_0(this));
+  }
+  o1o(by) {
+    if (this.o1n_1 || !(this.g1o() == null) || !canReact_0(this, this.k1n_1.st()))
+      return null;
+    var tmp0_elvis_lhs = this.i1n_1.bt();
+    var tmp;
+    if (tmp0_elvis_lhs == null) {
+      return null;
+    } else {
+      tmp = tmp0_elvis_lhs;
+    }
+    var spot = tmp;
+    var tmp1_elvis_lhs = this.j1n_1.c17(by, spot, this.i1n_1.jt(), this.i1n_1.vt(), this.k1n_1.cu());
+    var tmp_0;
+    if (tmp1_elvis_lhs == null) {
+      return null;
+    } else {
+      tmp_0 = tmp1_elvis_lhs;
+    }
+    var plan = tmp_0;
+    interrupt_0(this, PageBrain$greeted$slambda_0(this, plan, by));
+    return plan;
+  }
+  p1o(other) {
+    if (this.g1o() === other) {
+      interrupt_0(this, PageBrain$leftBy$slambda_0(this));
+    }
+  }
+}
 class PageLedge {
   constructor(left, right, y, air) {
-    this.r1n_1 = left;
-    this.s1n_1 = right;
-    this.t1n_1 = y;
-    this.u1n_1 = air;
+    this.q1o_1 = left;
+    this.r1o_1 = right;
+    this.s1o_1 = y;
+    this.t1o_1 = air;
   }
 }
 class PageSight {
   constructor() {
-    this.n1m_1 = emptyList();
-    this.o1m_1 = 0;
-    this.p1m_1 = 0;
-    this.q1m_1 = 0;
-    this.r1m_1 = false;
+    this.f1m_1 = emptyList();
+    this.g1m_1 = 0;
+    this.h1m_1 = 0;
+    this.i1m_1 = 0;
   }
-  v1n() {
-    return new Box(0, this.p1m_1, this.o1m_1, this.q1m_1);
+  u1o() {
+    return new Box(0, this.h1m_1, this.g1m_1, this.i1m_1);
   }
-  a1n() {
-    return new Ledge(LedgeKind_FLOOR_getInstance(), 0, this.o1m_1, this.q1m_1);
+  q1m() {
+    return new Ledge(LedgeKind_FLOOR_getInstance(), 0, this.g1m_1, this.i1m_1);
   }
 }
 class PagePack {
   constructor(sight) {
-    this.s1m_1 = sight;
+    this.j1m_1 = sight;
     var tmp = this;
     // Inline function 'kotlin.collections.linkedMapOf' call
-    tmp.t1m_1 = LinkedHashMap.q9();
-    this.u1m_1 = null;
-    this.v1m_1 = new SeenMeetings();
-    this.w1m_1 = PetPlace_HOME_getInstance();
+    tmp.k1m_1 = LinkedHashMap.q9();
+    this.l1m_1 = new SeenMeetings();
+    this.m1m_1 = PetPlace_HOME_getInstance();
     var tmp_0 = this;
-    tmp_0.x1m_1 = PagePack$onGreet$lambda;
+    tmp_0.n1m_1 = PagePack$onGreet$lambda;
     var tmp_1 = this;
-    tmp_1.y1m_1 = PagePack$busyWith$lambda;
+    tmp_1.o1m_1 = PagePack$busyWith$lambda;
   }
-  z1m(walker) {
-    var tmp0 = this.t1m_1;
+  p1m(walker) {
+    var tmp0 = this.k1m_1;
     // Inline function 'kotlin.collections.set' call
-    var key = walker.w1l_1;
+    var key = walker.o1l_1;
     tmp0.k5(key, walker);
   }
-  w1n(id) {
+  v1o(id) {
     // Inline function 'kotlin.collections.filter' call
-    var tmp0 = this.t1m_1.j5();
+    var tmp0 = this.k1m_1.j5();
     // Inline function 'kotlin.collections.filterTo' call
     var destination = ArrayList.x1();
     var _iterator__ex2g4s = tmp0.i1();
     while (_iterator__ex2g4s.j1()) {
       var element = _iterator__ex2g4s.k1();
-      if (!(element.w1l_1 === id)) {
+      if (!(element.o1l_1 === id)) {
         destination.e1(element);
       }
     }
@@ -5365,8 +5507,8 @@ class PagePack {
     var _iterator__ex2g4s_0 = destination.i1();
     while (_iterator__ex2g4s_0.j1()) {
       var element_0 = _iterator__ex2g4s_0.k1();
-      var tmp0_safe_receiver = element_0.x1n();
-      var tmp0_safe_receiver_0 = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.f1a(VOID, VOID, VOID, VOID, VOID, this.y1m_1(element_0.w1l_1));
+      var tmp0_safe_receiver = element_0.w1o();
+      var tmp0_safe_receiver_0 = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.x19(VOID, VOID, VOID, VOID, VOID, this.o1m_1(element_0.o1l_1));
       if (tmp0_safe_receiver_0 == null)
         null;
       else {
@@ -5376,61 +5518,24 @@ class PagePack {
     }
     return destination_0;
   }
-  y1n(id) {
-    var tmp0 = this.t1m_1.j5();
-    var tmp$ret$0;
-    $l$block: {
-      // Inline function 'kotlin.collections.count' call
-      var tmp;
-      if (isInterface(tmp0, Collection)) {
-        tmp = tmp0.r1();
-      } else {
-        tmp = false;
-      }
-      if (tmp) {
-        tmp$ret$0 = 0;
-        break $l$block;
-      }
-      var count = 0;
-      var _iterator__ex2g4s = tmp0.i1();
-      while (_iterator__ex2g4s.j1()) {
-        var element = _iterator__ex2g4s.k1();
-        if (!(element.w1l_1 === id) && element.j1m_1) {
-          count = count + 1 | 0;
-          checkCountOverflow(count);
-        }
-      }
-      tmp$ret$0 = count;
-    }
-    return tmp$ret$0;
-  }
-  cw(gap) {
-    var now = clock();
-    // Inline function 'kotlin.let' call
-    var it = this.u1m_1;
-    var isFree = it == null || subtract(now, it) >= gap;
-    if (isFree)
-      this.u1m_1 = now;
-    return isFree;
-  }
-  z1n(mover) {
-    var _iterator__ex2g4s = this.t1m_1.j5().i1();
+  x1o(mover) {
+    var _iterator__ex2g4s = this.k1m_1.j5().i1();
     while (_iterator__ex2g4s.j1()) {
       var pet = _iterator__ex2g4s.k1();
-      if (!(pet === mover) && pet.j1m_1 && mover.j1m_1) {
-        pet.a1o(mover);
+      if (!(pet === mover) && pet.b1m_1 && mover.b1m_1) {
+        pet.y1o(mover);
       }
     }
   }
-  b1o(from, to) {
-    var tmp0_safe_receiver = this.t1m_1.d3(from);
-    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.x1n();
+  z1o(from, to) {
+    var tmp0_safe_receiver = this.k1m_1.d3(from);
+    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.w1o();
     var tmp;
     if (tmp1_safe_receiver == null) {
       tmp = null;
     } else {
       // Inline function 'kotlin.let' call
-      tmp = this.x1m_1(tmp1_safe_receiver, to);
+      tmp = this.n1m_1(tmp1_safe_receiver, to);
     }
     return tmp;
   }
@@ -5438,31 +5543,31 @@ class PagePack {
 class Anchor extends Enum {}
 class Motion {
   constructor(from, millis, step, end) {
-    this.c1o_1 = from;
-    this.d1o_1 = millis;
-    this.e1o_1 = step;
-    this.f1o_1 = end;
+    this.a1p_1 = from;
+    this.b1p_1 = millis;
+    this.c1p_1 = step;
+    this.d1p_1 = end;
   }
 }
 class PageWalker {
   constructor(id, kind, size, pack, gaze) {
-    this.w1l_1 = id;
-    this.x1l_1 = kind;
-    this.y1l_1 = size;
-    this.z1l_1 = pack;
-    this.a1m_1 = gaze;
-    this.b1m_1 = this.z1l_1.s1m_1;
-    this.c1m_1 = this.y1l_1 / 1.45;
-    this.d1m_1 = null;
-    this.e1m_1 = null;
-    this.f1m_1 = Anchor_FLOOR_getInstance();
-    this.g1m_1 = 0.0;
-    this.h1m_1 = 0.0;
-    this.i1m_1 = 0.0;
-    this.j1m_1 = false;
+    this.o1l_1 = id;
+    this.p1l_1 = kind;
+    this.q1l_1 = size;
+    this.r1l_1 = pack;
+    this.s1l_1 = gaze;
+    this.t1l_1 = this.r1l_1.j1m_1;
+    this.u1l_1 = this.q1l_1 / 1.45;
+    this.v1l_1 = null;
+    this.w1l_1 = null;
+    this.x1l_1 = Anchor_FLOOR_getInstance();
+    this.y1l_1 = 0.0;
+    this.z1l_1 = 0.0;
+    this.a1m_1 = 0.0;
+    this.b1m_1 = false;
   }
-  g1o() {
-    return this.i1m_1 * this.c1m_1;
+  e1p() {
+    return this.a1m_1 * this.u1l_1;
   }
   vt() {
     return clock();
@@ -5471,10 +5576,10 @@ class PageWalker {
     return 'page';
   }
   jt() {
-    return new Surroundings(this.bw(), this.b1m_1.v1n(), this.c1m_1, ledges(this), this.b1m_1.r1m_1, this.z1l_1.w1m_1, this.z1l_1.w1n(this.w1l_1));
+    return new Surroundings(this.bw(), this.t1l_1.u1o(), this.u1l_1, ledges(this), VOID, this.r1l_1.m1m_1, this.r1l_1.v1o(this.o1l_1));
   }
   bt() {
-    var tmp0_safe_receiver = this.e1m_1;
+    var tmp0_safe_receiver = this.w1l_1;
     var tmp;
     if (tmp0_safe_receiver == null) {
       tmp = null;
@@ -5484,17 +5589,14 @@ class PageWalker {
     }
     return tmp;
   }
-  dw() {
-    return this.z1l_1.y1n(this.w1l_1);
-  }
-  cw(gap) {
-    return this.z1l_1.cw(gap);
+  t1n() {
+    return this.t1l_1.q1m();
   }
   *ew($completion) {
     return this.jt();
   }
-  n1n(time) {
-    var tmp0_elvis_lhs = this.d1m_1;
+  d1n(time) {
+    var tmp0_elvis_lhs = this.v1l_1;
     var tmp;
     if (tmp0_elvis_lhs == null) {
       return Unit_instance;
@@ -5502,22 +5604,22 @@ class PageWalker {
       tmp = tmp0_elvis_lhs;
     }
     var now = tmp;
-    var done = (time - toNumber(now.c1o_1)) / toNumber(now.d1o_1);
+    var done = (time - toNumber(now.a1p_1)) / toNumber(now.b1p_1);
     if (done < 1.0)
-      now.e1o_1(coerceAtLeast_1(done, 0.0));
+      now.c1p_1(coerceAtLeast_1(done, 0.0));
     else {
-      this.d1m_1 = null;
-      now.e1o_1(1.0);
+      this.v1l_1 = null;
+      now.c1p_1(1.0);
       // Inline function 'kotlin.coroutines.resume' call
-      var this_0 = now.f1o_1;
+      var this_0 = now.d1p_1;
       // Inline function 'kotlin.Companion.success' call
       var tmp$ret$1 = _Result___init__impl__xyqfz8(Unit_instance);
       this_0.w9(tmp$ret$1);
     }
-    this.z1l_1.z1n(this);
+    this.r1l_1.x1o(this);
   }
   zv() {
-    var tmp0_elvis_lhs = this.e1m_1;
+    var tmp0_elvis_lhs = this.w1l_1;
     var tmp;
     if (tmp0_elvis_lhs == null) {
       return false;
@@ -5525,21 +5627,21 @@ class PageWalker {
       tmp = tmp0_elvis_lhs;
     }
     var old = tmp;
-    if (old.pt_1.pz_1.equals(LedgeKind_FLOOR_getInstance()))
+    if (old.pt_1.oz_1.equals(LedgeKind_FLOOR_getInstance()))
       return true;
     // Inline function 'kotlin.collections.filter' call
-    var tmp0 = this.b1m_1.n1m_1;
+    var tmp0 = this.t1l_1.f1m_1;
     // Inline function 'kotlin.collections.filterTo' call
     var destination = ArrayList.x1();
     var _iterator__ex2g4s = tmp0.i1();
     while (_iterator__ex2g4s.j1()) {
       var element = _iterator__ex2g4s.k1();
       var tmp_0;
-      var containsLower = element.r1n_1;
-      var containsUpper = element.s1n_1;
+      var containsLower = element.q1o_1;
+      var containsUpper = element.r1o_1;
       var containsArg = old.qt_1;
       if (containsLower <= containsArg ? containsArg <= containsUpper : false) {
-        tmp_0 = abs(element.t1n_1 - old.pt_1.sz_1 | 0) <= this.c1m_1 * 0.06;
+        tmp_0 = abs(element.s1o_1 - old.pt_1.rz_1 | 0) <= this.u1l_1 * 0.06;
       } else {
         tmp_0 = false;
       }
@@ -5561,10 +5663,10 @@ class PageWalker {
         break $l$block_0;
       }
       var it = minElem;
-      var minValue = abs(it.t1n_1 - old.pt_1.sz_1 | 0);
+      var minValue = abs(it.s1o_1 - old.pt_1.rz_1 | 0);
       do {
         var e = iterator.k1();
-        var v = abs(e.t1n_1 - old.pt_1.sz_1 | 0);
+        var v = abs(e.s1o_1 - old.pt_1.rz_1 | 0);
         if (compareTo(minValue, v) > 0) {
           minElem = e;
           minValue = v;
@@ -5581,36 +5683,36 @@ class PageWalker {
       tmp_1 = tmp1_elvis_lhs;
     }
     var still = tmp_1;
-    if (still.t1n_1 < this.b1m_1.p1m_1 + this.c1m_1 * 0.45)
+    if (still.s1o_1 < this.t1l_1.h1m_1 + this.u1l_1 * 0.45)
       return false;
-    if (still.t1n_1 > (this.b1m_1.q1m_1 - 2 | 0)) {
-      this.e1m_1 = new PetSpot(this.b1m_1.a1n(), old.qt_1);
+    if (still.s1o_1 > (this.t1l_1.i1m_1 - 2 | 0)) {
+      this.w1l_1 = new PetSpot(this.t1l_1.q1m(), old.qt_1);
       attach_0(this, Anchor_FLOOR_getInstance());
-      this.h1m_1 = 0.0;
+      this.z1l_1 = 0.0;
       return true;
     }
-    this.e1m_1 = new PetSpot(asLedge(this, still), old.qt_1);
-    if (this.d1m_1 == null) {
-      _set_feetY__eedni2(this, still.t1n_1);
+    this.w1l_1 = new PetSpot(asLedge(this, still), old.qt_1);
+    if (this.v1l_1 == null) {
+      _set_feetY__eedni2(this, still.s1o_1);
     }
     return true;
   }
   fw(at) {
     var to = fresh(this, at);
-    this.e1m_1 = to;
-    this.i1m_1 = 0.0;
-    this.f1m_1 = anchorOf(this, to.pt_1);
-    this.g1m_1 = to.qt_1;
-    _set_feetY__eedni2(this, to.pt_1.sz_1);
+    this.w1l_1 = to;
+    this.a1m_1 = 0.0;
+    this.x1l_1 = anchorOf(this, to.pt_1);
+    this.y1l_1 = to.qt_1;
+    _set_feetY__eedni2(this, to.pt_1.rz_1);
   }
   gw(visible) {
     if (!visible) {
-      this.e1m_1 = null;
-      this.i1m_1 = 0.0;
+      this.w1l_1 = null;
+      this.a1m_1 = 0.0;
     }
-    this.j1m_1 = visible;
+    this.b1m_1 = visible;
   }
-  x1n() {
+  w1o() {
     var tmp0_safe_receiver = this.bt();
     var tmp;
     if (tmp0_safe_receiver == null) {
@@ -5618,7 +5720,7 @@ class PageWalker {
     } else {
       // Inline function 'kotlin.takeIf' call
       var tmp_0;
-      if (this.j1m_1 && this.i1m_1 === 0.0) {
+      if (this.b1m_1 && this.a1m_1 === 0.0) {
         tmp_0 = tmp0_safe_receiver;
       } else {
         tmp_0 = null;
@@ -5631,77 +5733,77 @@ class PageWalker {
       tmp_1 = null;
     } else {
       // Inline function 'kotlin.let' call
-      tmp_1 = new Neighbor(this.w1l_1, this.x1l_1, tmp1_safe_receiver.qt_1, tmp1_safe_receiver.pt_1.sz_1, this.c1m_1);
+      tmp_1 = new Neighbor(this.o1l_1, this.p1l_1, tmp1_safe_receiver.qt_1, tmp1_safe_receiver.pt_1.rz_1, this.u1l_1);
     }
     return tmp_1;
   }
-  a1o(other) {
-    var up = _get_feetY__hmqsze(this) - _get_feetY__hmqsze(other) + other.x1l_1.fv_1.ov_1 * other.c1m_1 - this.x1l_1.fv_1.ov_1 * this.c1m_1;
-    lookAt(this, (other.g1m_1 - this.g1m_1) / this.c1m_1, up / this.c1m_1);
+  y1o(other) {
+    var up = _get_feetY__hmqsze(this) - _get_feetY__hmqsze(other) + other.p1l_1.fv_1.ov_1 * other.u1l_1 - this.p1l_1.fv_1.ov_1 * this.u1l_1;
+    lookAt(this, (other.y1l_1 - this.y1l_1) / this.u1l_1, up / this.u1l_1);
   }
-  h1o(pointX, pointY) {
-    return lookAt(this, (pointX - this.g1m_1) / this.c1m_1, (_get_feetY__hmqsze(this) - this.b1m_1.p1m_1 - pointY) / this.c1m_1 - this.x1l_1.fv_1.ov_1);
+  f1p(pointX, pointY) {
+    return lookAt(this, (pointX - this.y1l_1) / this.u1l_1, (_get_feetY__hmqsze(this) - this.t1l_1.h1m_1 - pointY) / this.u1l_1 - this.p1l_1.fv_1.ov_1);
   }
   jw(who) {
-    return this.z1l_1.b1o(this.w1l_1, who.e13_1);
+    return this.r1l_1.z1o(this.o1l_1, who.s12_1);
   }
-  i1o() {
-    this.e1m_1 = null;
-    this.i1m_1 = 0.0;
+  g1p() {
+    this.w1l_1 = null;
+    this.a1m_1 = 0.0;
     attach_0(this, Anchor_TOP_getInstance());
   }
-  j1o(toX, toY) {
-    this.g1m_1 = coerceIn(toX, 0.0, this.b1m_1.o1m_1);
-    this.h1m_1 = coerceIn(toY, this.c1m_1 * 0.5, this.b1m_1.q1m_1 - this.b1m_1.p1m_1 | 0);
+  h1p(toX, toY) {
+    this.y1l_1 = coerceIn(toX, 0.0, this.t1l_1.g1m_1);
+    this.z1l_1 = coerceIn(toY, this.u1l_1 * 0.5, this.t1l_1.i1m_1 - this.t1l_1.h1m_1 | 0);
   }
   wu(to) {
-    var distance = to.qt_1 - this.g1m_1;
-    return distance > this.c1m_1 / 4 ? 1.0 : distance < -this.c1m_1 / 4 ? -1.0 : to.qt_1 > (this.b1m_1.o1m_1 / 2 | 0) ? -0.5 : 0.5;
+    var distance = to.qt_1 - this.y1l_1;
+    return distance > this.u1l_1 / 4 ? 1.0 : distance < -this.u1l_1 / 4 ? -1.0 : to.qt_1 > (this.t1l_1.g1m_1 / 2 | 0) ? -0.5 : 0.5;
   }
   xu(to) {
     // Inline function 'kotlin.math.abs' call
-    var x = to.qt_1 - this.g1m_1;
+    var x = to.qt_1 - this.y1l_1;
     var tmp$ret$0 = Math.abs(x);
-    return new PetWay(tmp$ret$0 / this.c1m_1, (_get_feetY__hmqsze(this) - fresh(this, to).pt_1.sz_1) / this.c1m_1);
+    return new PetWay(tmp$ret$0 / this.u1l_1, (_get_feetY__hmqsze(this) - fresh(this, to).pt_1.rz_1) / this.u1l_1);
   }
   *kv(to, action, way, millis, $completion) {
-    var startX = this.g1m_1;
-    var side = to.qt_1 < startX ? -this.c1m_1 : this.c1m_1;
+    var startX = this.y1l_1;
+    var side = to.qt_1 < startX ? -this.u1l_1 : this.u1l_1;
     if (action.equals(PetAction_LEAP_getInstance())) {
-      this.e1m_1 = null;
+      this.w1l_1 = null;
       attach_0(this, anchorOf(this, to.pt_1));
-      var startY = this.h1m_1;
-      var endY = fresh(this, to).pt_1.sz_1 - base(this, this.f1m_1);
-      var off = endY - (startY - this.c1m_1 * way.ov_1);
-      var jump = new PetJump(way, this.x1l_1.b16());
+      var startY = this.z1l_1;
+      var endY = fresh(this, to).pt_1.rz_1 - base(this, this.x1l_1);
+      var off = endY - (startY - this.u1l_1 * way.ov_1);
+      var jump = new PetJump(way, this.p1l_1.r15());
       yield* /*#__NOINLINE__*/animate(this, millis, PageWalker$go$lambda(jump, millis, this, startX, side, startY, off), $completion);
     } else {
-      var stride = action.equals(PetAction_SIDLE_getInstance()) ? null : new PetStride(this.x1l_1.c16(action, way), way.nv_1);
+      var stride = action.equals(PetAction_SIDLE_getInstance()) ? null : new PetStride(this.p1l_1.s15(action, way), way.nv_1);
       yield* /*#__NOINLINE__*/animate(this, millis, PageWalker$go$lambda_0(this, stride, startX, to, side, millis), $completion);
-      if (this.e1m_1 == null)
+      if (this.w1l_1 == null)
         return Unit_instance;
-      var ledge = ensureNotNull(this.e1m_1).pt_1;
-      this.e1m_1 = new PetSpot(ledge, to.qt_1);
-      this.g1m_1 = to.qt_1;
-      _set_feetY__eedni2(this, fresh(this, ensureNotNull(this.e1m_1)).pt_1.sz_1);
+      var ledge = ensureNotNull(this.w1l_1).pt_1;
+      this.w1l_1 = new PetSpot(ledge, to.qt_1);
+      this.y1l_1 = to.qt_1;
+      _set_feetY__eedni2(this, fresh(this, ensureNotNull(this.w1l_1)).pt_1.rz_1);
       return Unit_instance;
     }
     this.fw(to);
     return Unit_instance;
   }
   *hw(to, millis, $completion) {
-    var start = this.i1m_1;
+    var start = this.a1m_1;
     yield* /*#__NOINLINE__*/animate(this, millis, PageWalker$sink$lambda(this, start, to), $completion);
     return Unit_instance;
   }
   *iw(x, millis, $completion) {
-    this.e1m_1 = null;
-    this.f1m_1 = Anchor_TOP_getInstance();
-    this.g1m_1 = x;
-    var end = (0.82 - 0.1) * this.y1l_1;
-    var start = end - this.c1m_1 * 1.1;
+    this.w1l_1 = null;
+    this.x1l_1 = Anchor_TOP_getInstance();
+    this.y1l_1 = x;
+    var end = (0.82 - 0.1) * this.q1l_1;
+    var start = end - this.u1l_1 * 1.1;
     if (millis === 0n)
-      this.h1m_1 = start;
+      this.z1l_1 = start;
     else {
       yield* /*#__NOINLINE__*/animate(this, millis, PageWalker$hang$lambda(this, start, end), $completion);
     }
@@ -5710,32 +5812,33 @@ class PageWalker {
   vv(placed) {
     var tmp = this.jt();
     // Inline function 'kotlin.math.roundToInt' call
-    var this_0 = this.g1m_1;
+    var this_0 = this.y1l_1;
     var tmp_0 = roundToInt(this_0);
     // Inline function 'kotlin.math.roundToInt' call
     var this_1 = _get_feetY__hmqsze(this);
     var tmp0 = roundToInt(this_1);
     // Inline function 'kotlin.comparisons.minOf' call
-    var b = this.b1m_1.q1m_1;
+    var b = this.t1l_1.i1m_1;
     var tmp$ret$2 = Math.min(tmp0, b);
-    return tmp.g1a(tmp_0, tmp$ret$2, placed);
+    return tmp.y19(tmp_0, tmp$ret$2, placed);
   }
   wv(to) {
     // Inline function 'kotlin.math.abs' call
     var x = endOfFall(this, to) - _get_feetY__hmqsze(this);
     // Inline function 'kotlin.math.sqrt' call
-    var x_0 = 2 * Math.abs(x) / this.c1m_1 * this.x1l_1.l1() / 26.0;
+    var x_0 = 2 * Math.abs(x) / this.u1l_1 * this.p1l_1.l1() / 26.0;
     // Inline function 'kotlin.math.roundToLong' call
     var this_0 = Math.sqrt(x_0) * 1000;
     return roundToLong(this_0);
   }
   *xv(to, millis, $completion) {
-    this.e1m_1 = null;
-    this.i1m_1 = 0.0;
-    var startX = this.g1m_1;
+    this.w1l_1 = null;
+    _set_feetY__eedni2(this, _get_feetY__hmqsze(this) + this.e1p());
+    this.a1m_1 = 0.0;
+    var startX = this.y1l_1;
     attach_0(this, to == null ? Anchor_FLOOR_getInstance() : anchorOf(this, to.pt_1));
-    var startY = this.h1m_1;
-    var endY = endOfFall(this, to) - base(this, this.f1m_1);
+    var startY = this.z1l_1;
+    var endY = endOfFall(this, to) - base(this, this.x1l_1);
     yield* /*#__NOINLINE__*/animate(this, millis, PageWalker$fall$lambda(this, startX, to, startY, endY), $completion);
     if (!(to == null)) {
       this.fw(to);
@@ -5747,234 +5850,234 @@ class StagePet {
   constructor(id, kind, size, pack) {
     this.kind = kind;
     this.size = size;
-    this.k1o_1 = pack;
-    this.l1o_1 = kindOf(this.kind);
-    this.m1o_1 = new PetGaze();
-    this.n1o_1 = new PageWalker(id, this.l1o_1, this.size, this.k1o_1, this.m1o_1);
-    this.o1o_1 = new PetMind(this.l1o_1);
-    this.p1o_1 = new PetActor(this.n1o_1, this.l1o_1);
-    this.q1o_1 = new PetCompany(this.p1o_1, this.n1o_1, this.o1o_1);
-    this.r1o_1 = new Figure(this.l1o_1, this.m1o_1, new PetHand());
+    this.i1p_1 = pack;
+    this.j1p_1 = kindOf(this.kind);
+    this.k1p_1 = new PetGaze();
+    this.l1p_1 = new PageWalker(id, this.j1p_1, this.size, this.i1p_1, this.k1p_1);
+    this.m1p_1 = new PetMind(this.j1p_1);
+    this.n1p_1 = new PetActor(this.l1p_1, this.j1p_1);
+    this.o1p_1 = new PetCompany(this.n1p_1, this.l1p_1, this.m1p_1);
+    this.p1p_1 = new Figure(this.j1p_1, this.k1p_1, new PetHand());
   }
-  b1n() {
+  r1m() {
     return this.kind;
   }
   l1() {
     return this.size;
   }
-  s1o() {
-    return this.k1o_1;
+  q1p() {
+    return this.i1p_1;
   }
-  t1o() {
-    return this.l1o_1;
+  r1p() {
+    return this.j1p_1;
   }
-  u1o() {
-    return this.n1o_1;
+  s1p() {
+    return this.l1p_1;
   }
-  v1o() {
-    return this.o1o_1;
+  t1p() {
+    return this.m1p_1;
   }
-  w1o() {
-    return this.p1o_1;
+  u1p() {
+    return this.n1p_1;
   }
-  x1o() {
-    return this.q1o_1;
+  v1p() {
+    return this.o1p_1;
   }
-  d1n() {
-    return this.r1o_1.j1n_1;
+  t1m() {
+    return this.p1p_1.z1m_1;
   }
-  l1n() {
-    return this.r1o_1.k1n_1;
+  b1n() {
+    return this.p1p_1.a1n_1;
   }
-  m1n() {
-    return this.n1o_1.g1m_1;
+  c1n() {
+    return this.l1p_1.y1l_1;
   }
-  y1o() {
-    return this.n1o_1.h1m_1;
+  w1p() {
+    return this.l1p_1.z1l_1;
   }
-  r11() {
-    return this.r1o_1.r11();
+  q13() {
+    return this.p1p_1.q13();
   }
   move(time) {
-    return this.n1o_1.n1n(time);
+    return this.l1p_1.d1n(time);
   }
   draw(time) {
-    return this.r1o_1.o1n(this.p1o_1.qs_1.a3(), numberToLong(time));
+    return this.p1p_1.e1n(this.n1p_1.qs_1.a3(), numberToLong(time));
   }
-  z1o() {
+  x1p() {
     return this.size / 1.45;
   }
   get bones() {
-    return this.d1n();
+    return this.t1m();
   }
   get root() {
-    return this.l1n();
+    return this.b1n();
   }
   get x() {
-    return this.m1n();
+    return this.c1n();
   }
   get y() {
-    return this.y1o();
+    return this.w1p();
   }
   get isBusy() {
-    return this.r11();
+    return this.q13();
   }
 }
 class PetDuo$together$slambda$slambda {
   constructor($what, this$0) {
-    this.a1p_1 = $what;
-    this.b1p_1 = this$0;
+    this.y1p_1 = $what;
+    this.z1p_1 = this$0;
   }
-  *wz($this$launch, $completion) {
-    yield* this.a1p_1(this.b1p_1.left, $completion);
+  *vz($this$launch, $completion) {
+    yield* this.y1p_1(this.z1p_1.left, $completion);
     return Unit_instance;
   }
   ma(p1, $completion) {
-    return this.wz((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
+    return this.vz((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
   }
 }
 class PetDuo$together$slambda$slambda_0 {
   constructor($what, this$0) {
-    this.h1p_1 = $what;
-    this.i1p_1 = this$0;
+    this.f1q_1 = $what;
+    this.g1q_1 = this$0;
   }
-  *wz($this$launch, $completion) {
-    yield* this.h1p_1(this.i1p_1.right, $completion);
+  *vz($this$launch, $completion) {
+    yield* this.f1q_1(this.g1q_1.right, $completion);
     return Unit_instance;
   }
   ma(p1, $completion) {
-    return this.wz((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
+    return this.vz((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
   }
 }
 class PetDuo$play$slambda {
   constructor(this$0, $name, $meeting, $leader) {
-    this.j1p_1 = this$0;
-    this.k1p_1 = $name;
-    this.l1p_1 = $meeting;
-    this.m1p_1 = $leader;
+    this.h1q_1 = this$0;
+    this.i1q_1 = $name;
+    this.j1q_1 = $meeting;
+    this.k1q_1 = $leader;
   }
-  *wz($this$launch, $completion) {
-    this.j1p_1.onPlay(this.k1p_1);
-    yield* /*#__NOINLINE__*/meet_0(this.j1p_1, this.l1p_1, this.m1p_1, $completion);
-    this.j1p_1.onPlay('');
+  *vz($this$launch, $completion) {
+    this.h1q_1.onPlay(this.i1q_1);
+    yield* /*#__NOINLINE__*/meet_0(this.h1q_1, this.j1q_1, this.k1q_1, $completion);
+    this.h1q_1.onPlay('');
     while (true) {
-      yield* /*#__NOINLINE__*/rest_1(this.j1p_1, $completion);
+      yield* /*#__NOINLINE__*/rest_1(this.h1q_1, $completion);
     }
     return Unit_instance;
   }
   ma(p1, $completion) {
-    return this.wz((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
+    return this.vz((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
   }
 }
 class PetDuo$meet$slambda {
   constructor(this$0, $middle, $first, $gap) {
-    this.n1p_1 = this$0;
-    this.o1p_1 = $middle;
-    this.p1p_1 = $first;
-    this.q1p_1 = $gap;
+    this.l1q_1 = this$0;
+    this.m1q_1 = $middle;
+    this.n1q_1 = $first;
+    this.o1q_1 = $gap;
   }
-  *r1p(it, $completion) {
+  *p1q(it, $completion) {
     // Inline function 'kotlin.math.roundToInt' call
-    var this_0 = this.o1p_1 + (it === this.p1p_1 ? -this.q1p_1 / 2 : this.q1p_1 / 2);
+    var this_0 = this.m1q_1 + (it === this.n1q_1 ? -this.o1q_1 / 2 : this.o1q_1 / 2);
     var tmp$ret$0 = roundToInt(this_0);
-    yield* /*#__NOINLINE__*/goTo(this.n1p_1, it, tmp$ret$0, $completion);
+    yield* /*#__NOINLINE__*/goTo(this.l1q_1, it, tmp$ret$0, $completion);
     return Unit_instance;
   }
   ma(p1, $completion) {
-    return this.r1p(p1 instanceof StagePet ? p1 : THROW_CCE(), $completion);
+    return this.p1q(p1 instanceof StagePet ? p1 : THROW_CCE(), $completion);
   }
 }
 class PetDuo$meet$slambda_0 {
   constructor($leader, $plan, $visitor, $hostNeighbor) {
-    this.s1p_1 = $leader;
-    this.t1p_1 = $plan;
-    this.u1p_1 = $visitor;
-    this.v1p_1 = $hostNeighbor;
+    this.q1q_1 = $leader;
+    this.r1q_1 = $plan;
+    this.s1q_1 = $visitor;
+    this.t1q_1 = $hostNeighbor;
   }
-  *r1p(it, $completion) {
-    if (it === this.s1p_1)
-      yield* it.q1o_1.y10(this.t1p_1, this.u1p_1, true, $completion);
+  *p1q(it, $completion) {
+    if (it === this.q1q_1)
+      yield* it.o1p_1.a13(this.r1q_1, this.s1q_1, true, $completion);
     else
-      yield* it.q1o_1.y10(this.t1p_1, this.v1p_1, false, $completion);
+      yield* it.o1p_1.a13(this.r1q_1, this.t1q_1, false, $completion);
     return Unit_instance;
   }
   ma(p1, $completion) {
-    return this.r1p(p1 instanceof StagePet ? p1 : THROW_CCE(), $completion);
+    return this.p1q(p1 instanceof StagePet ? p1 : THROW_CCE(), $completion);
   }
 }
 class PetDuo$rest$slambda {
   constructor(this$0) {
-    this.w1p_1 = this$0;
+    this.u1q_1 = this$0;
   }
-  *r1p(it, $completion) {
-    var friend = it === this.w1p_1.left ? this.w1p_1.right : this.w1p_1.left;
-    var side = friend.n1o_1.g1m_1 < it.n1o_1.g1m_1 ? -1.0 : 1.0;
+  *p1q(it, $completion) {
+    var friend = it === this.u1q_1.left ? this.u1q_1.right : this.u1q_1.left;
+    var side = friend.l1p_1.y1l_1 < it.l1p_1.y1l_1 ? -1.0 : 1.0;
     // Inline function 'kotlin.collections.random' call
     var this_0 = listOf([PetAction_SIT_getInstance(), PetAction_LOOK_getInstance(), PetAction_SIT_getInstance(), PetAction_GROOM_getInstance()]);
     var doing = random_0(this_0, Default_getInstance());
-    yield* it.p1o_1.xt(doing, Default_getInstance().qe(2600n, 4800n), side * 0.5, $completion);
+    yield* it.n1p_1.xt(doing, Default_getInstance().qe(2600n, 4800n), side * 0.5, $completion);
     return Unit_instance;
   }
   ma(p1, $completion) {
-    return this.r1p(p1 instanceof StagePet ? p1 : THROW_CCE(), $completion);
+    return this.p1q(p1 instanceof StagePet ? p1 : THROW_CCE(), $completion);
   }
 }
 class PetDuo$together$slambda {
   constructor($what, this$0) {
-    this.x1p_1 = $what;
-    this.y1p_1 = this$0;
+    this.v1q_1 = $what;
+    this.w1q_1 = this$0;
   }
-  *z1p($this$coroutineScope, $completion) {
-    launch($this$coroutineScope, VOID, VOID, PetDuo$together$slambda$slambda_1(this.x1p_1, this.y1p_1));
-    return launch($this$coroutineScope, VOID, VOID, PetDuo$together$slambda$slambda_2(this.x1p_1, this.y1p_1));
+  *x1q($this$coroutineScope, $completion) {
+    launch($this$coroutineScope, VOID, VOID, PetDuo$together$slambda$slambda_1(this.v1q_1, this.w1q_1));
+    return launch($this$coroutineScope, VOID, VOID, PetDuo$together$slambda$slambda_2(this.v1q_1, this.w1q_1));
   }
   ma(p1, $completion) {
-    return this.z1p((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
+    return this.x1q((!(p1 == null) ? isInterface(p1, CoroutineScope) : false) ? p1 : THROW_CCE(), $completion);
   }
 }
 class PetDuo {
   constructor(kind, size, otherKind, otherSize, width, height) {
-    this.c1p_1 = width;
-    this.d1p_1 = new PageSight();
-    this.e1p_1 = new PagePack(this.d1p_1);
-    this.f1p_1 = CoroutineScope_0(SupervisorJob().ce(Dispatchers_getInstance().zo()));
-    this.g1p_1 = null;
-    this.left = new StagePet(1n, kind, size, this.e1p_1);
-    this.right = new StagePet(2n, otherKind, otherSize, this.e1p_1);
+    this.a1q_1 = width;
+    this.b1q_1 = new PageSight();
+    this.c1q_1 = new PagePack(this.b1q_1);
+    this.d1q_1 = CoroutineScope_0(SupervisorJob().ce(Dispatchers_getInstance().zo()));
+    this.e1q_1 = null;
+    this.left = new StagePet(1n, kind, size, this.c1q_1);
+    this.right = new StagePet(2n, otherKind, otherSize, this.c1q_1);
     var tmp = this;
     tmp.onPlay = PetDuo$onPlay$lambda;
-    this.resize(this.c1p_1, height);
+    this.resize(this.a1q_1, height);
     var _iterator__ex2g4s = listOf([to(this.left, 0.3), to(this.right, 0.7)]).i1();
     while (_iterator__ex2g4s.j1()) {
       var _destruct__k2r9zo = _iterator__ex2g4s.k1();
       var pet = _destruct__k2r9zo.rd();
       var part = _destruct__k2r9zo.sd();
-      this.e1p_1.z1m(pet.n1o_1);
-      var tmp_0 = this.d1p_1.a1n();
+      this.c1q_1.p1m(pet.l1p_1);
+      var tmp_0 = this.b1q_1.q1m();
       // Inline function 'kotlin.math.roundToInt' call
-      var this_0 = this.c1p_1 * part;
+      var this_0 = this.a1q_1 * part;
       var tmp$ret$0 = roundToInt(this_0);
-      pet.n1o_1.fw(new PetSpot(tmp_0, tmp$ret$0));
-      pet.n1o_1.gw(true);
-      pet.p1o_1.ut(PetAction_SIT_getInstance(), pet === this.left ? 0.5 : -0.5);
+      pet.l1p_1.fw(new PetSpot(tmp_0, tmp$ret$0));
+      pet.l1p_1.gw(true);
+      pet.n1p_1.ut(PetAction_SIT_getInstance(), pet === this.left ? 0.5 : -0.5);
     }
   }
-  a1q() {
+  y1q() {
     return this.left;
   }
-  b1q() {
+  z1q() {
     return this.right;
   }
-  c1q(_set____db54di) {
+  a1r(_set____db54di) {
     this.onPlay = _set____db54di;
   }
-  d1q() {
+  b1r() {
     return this.onPlay;
   }
   resize(newWidth, height) {
-    this.c1p_1 = newWidth;
-    this.d1p_1.o1m_1 = newWidth;
-    this.d1p_1.q1m_1 = height;
+    this.a1q_1 = newWidth;
+    this.b1q_1.g1m_1 = newWidth;
+    this.b1q_1.i1m_1 = height;
   }
   can(name) {
     // Inline function 'kotlin.text.uppercase' call
@@ -5995,43 +6098,43 @@ class PetDuo {
       tmp = tmp0_elvis_lhs;
     }
     var leader = tmp;
-    var tmp1_safe_receiver = this.g1p_1;
+    var tmp1_safe_receiver = this.e1q_1;
     if (tmp1_safe_receiver == null)
       null;
     else {
       tmp1_safe_receiver.th();
     }
     var tmp_0 = this;
-    tmp_0.g1p_1 = launch(this.f1p_1, VOID, VOID, PetDuo$play$slambda_0(this, name, meeting, leader));
+    tmp_0.e1q_1 = launch(this.d1q_1, VOID, VOID, PetDuo$play$slambda_0(this, name, meeting, leader));
   }
   destroy() {
-    return cancel(this.f1p_1);
+    return cancel(this.d1q_1);
   }
 }
 class PetPage {
   constructor() {
-    this.e1q_1 = new PageSight();
-    this.f1q_1 = new PagePack(this.e1q_1);
+    this.c1r_1 = new PageSight();
+    this.d1r_1 = new PagePack(this.c1r_1);
     var tmp = this;
     // Inline function 'kotlin.collections.mutableListOf' call
-    tmp.g1q_1 = ArrayList.x1();
-    var tmp_0 = this.f1q_1;
-    tmp_0.x1m_1 = PetPage$lambda(this);
-    var tmp_1 = this.f1q_1;
-    tmp_1.y1m_1 = PetPage$lambda_0(this);
+    tmp.e1r_1 = ArrayList.x1();
+    var tmp_0 = this.d1r_1;
+    tmp_0.n1m_1 = PetPage$lambda(this);
+    var tmp_1 = this.d1r_1;
+    tmp_1.o1m_1 = PetPage$lambda_0(this);
   }
-  s1o() {
-    return this.f1q_1;
+  q1p() {
+    return this.d1r_1;
   }
   add(id, kind, size, friends) {
     // Inline function 'kotlin.also' call
     var this_0 = new RoamingPet(id, kind, size, friends, this);
     // Inline function 'kotlin.collections.plusAssign' call
-    this.g1q_1.e1(this_0);
+    this.e1r_1.e1(this_0);
     return this_0;
   }
   setLedges(numbers) {
-    var tmp = this.e1q_1;
+    var tmp = this.c1r_1;
     // Inline function 'kotlin.collections.List' call
     // Inline function 'kotlin.collections.MutableList' call
     var size = numbers.length / 4 | 0;
@@ -6046,39 +6149,35 @@ class PetPage {
         list.e1(tmp$ret$4);
       }
        while (inductionVariable < size);
-    tmp.n1m_1 = list;
+    tmp.f1m_1 = list;
   }
   setView(width, top, floor) {
-    this.e1q_1.o1m_1 = width;
-    this.e1q_1.p1m_1 = top;
-    this.e1q_1.q1m_1 = floor;
+    this.c1r_1.g1m_1 = width;
+    this.c1r_1.h1m_1 = top;
+    this.c1r_1.i1m_1 = floor;
   }
   notice() {
-    var _iterator__ex2g4s = this.g1q_1.i1();
+    var _iterator__ex2g4s = this.e1r_1.i1();
     while (_iterator__ex2g4s.j1()) {
       var pet = _iterator__ex2g4s.k1();
-      pet.m1q_1.l11(PetEvent_SCREEN_CHANGED_getInstance());
+      pet.k1r_1.n1o();
     }
   }
-  setBusy(busy) {
-    this.e1q_1.r1m_1 = busy;
-    this.notice();
-  }
   lookTo(x, y) {
-    var _iterator__ex2g4s = this.g1q_1.i1();
+    var _iterator__ex2g4s = this.e1r_1.i1();
     while (_iterator__ex2g4s.j1()) {
       var pet = _iterator__ex2g4s.k1();
       if (pet.isShown) {
-        pet.k1q_1.h1o(x, y);
+        pet.i1r_1.f1p(x, y);
       }
     }
   }
-  o1q(id) {
-    var _iterator__ex2g4s = this.g1q_1.i1();
+  m1r(id) {
+    var _iterator__ex2g4s = this.e1r_1.i1();
     while (_iterator__ex2g4s.j1()) {
       var pet = _iterator__ex2g4s.k1();
-      if (!(pet.i1q_1 === id)) {
-        pet.m1q_1.q11(id);
+      if (!(pet.g1r_1 === id)) {
+        pet.k1r_1.p1o(id);
       }
     }
   }
@@ -6088,14 +6187,14 @@ class RoamingPet {
     this.id = id;
     this.kind = kind;
     this.size = size;
-    this.h1q_1 = page;
-    this.i1q_1 = fromInt(this.id);
-    this.j1q_1 = new PetGaze();
-    this.k1q_1 = new PageWalker(this.i1q_1, kindOf(this.kind), this.size, this.h1q_1.f1q_1, this.j1q_1);
+    this.f1r_1 = page;
+    this.g1r_1 = fromInt(this.id);
+    this.h1r_1 = new PetGaze();
+    this.i1r_1 = new PageWalker(this.g1r_1, kindOf(this.kind), this.size, this.f1r_1.d1r_1, this.h1r_1);
     var tmp = this;
     var tmp_0 = kindOf(this.kind);
     // Inline function 'kotlin.apply' call
-    var this_0 = new PetMind(tmp_0, VOID, this.h1q_1.f1q_1.v1m_1, VOID, RoamingPet$mind$lambda);
+    var this_0 = new PetMind(tmp_0, VOID, this.f1r_1.d1r_1.l1m_1, VOID, RoamingPet$mind$lambda);
     // Inline function 'kotlin.collections.associate' call
     var capacity = coerceAtLeast_0(mapCapacity(friends.length), 16);
     // Inline function 'kotlin.collections.associateTo' call
@@ -6111,59 +6210,59 @@ class RoamingPet {
     }
     this_0.qx_1.sp(new PetMemory(0.75, destination));
     this_0.tx_1 = PetEnergy_PLAYFUL_getInstance();
-    tmp.l1q_1 = this_0;
-    this.m1q_1 = new PetBrain(get_scope(), this.k1q_1, this.l1q_1, 3600000n);
-    this.n1q_1 = new Figure(kindOf(this.kind), this.j1q_1, this.m1q_1.k10());
+    tmp.j1r_1 = this_0;
+    this.k1r_1 = new PageBrain(get_scope(), this.i1r_1, this.j1r_1);
+    this.l1r_1 = new Figure(kindOf(this.kind), this.h1r_1, this.k1r_1.j10());
   }
-  p1q() {
+  n1r() {
     return this.id;
   }
-  b1n() {
+  r1m() {
     return this.kind;
   }
   l1() {
     return this.size;
   }
-  q1q() {
-    return this.i1q_1;
+  o1r() {
+    return this.g1r_1;
   }
-  u1o() {
-    return this.k1q_1;
+  s1p() {
+    return this.i1r_1;
   }
-  r1q() {
-    return this.m1q_1;
+  p1r() {
+    return this.k1r_1;
   }
-  d1n() {
-    return this.n1q_1.j1n_1;
+  t1m() {
+    return this.l1r_1.z1m_1;
   }
-  l1n() {
-    return this.n1q_1.k1n_1;
-  }
-  m1n() {
-    return this.k1q_1.g1m_1;
-  }
-  y1o() {
-    return this.k1q_1.h1m_1;
-  }
-  s1q() {
-    // Inline function 'kotlin.text.lowercase' call
-    // Inline function 'kotlin.js.asDynamic' call
-    return this.k1q_1.f1m_1.f3_1.toLowerCase();
-  }
-  g1o() {
-    return this.k1q_1.g1o();
-  }
-  t1q() {
-    return this.k1q_1.j1m_1 && !this.m1q_1.vw_1.a3().ss_1.equals(PetAction_AWAY_getInstance());
-  }
-  r11() {
-    return this.n1q_1.r11();
+  b1n() {
+    return this.l1r_1.a1n_1;
   }
   c1n() {
+    return this.i1r_1.y1l_1;
+  }
+  w1p() {
+    return this.i1r_1.z1l_1;
+  }
+  q1r() {
+    // Inline function 'kotlin.text.lowercase' call
+    // Inline function 'kotlin.js.asDynamic' call
+    return this.i1r_1.x1l_1.f3_1.toLowerCase();
+  }
+  e1p() {
+    return this.i1r_1.e1p();
+  }
+  r1r() {
+    return this.i1r_1.b1m_1;
+  }
+  q13() {
+    return this.l1r_1.q13();
+  }
+  s1m() {
     // Inline function 'kotlin.run' call
-    var $this$run = this.m1q_1.vw_1.a3();
+    var $this$run = this.k1r_1.p1n_1.a3();
     var tmp0_safe_receiver = $this$run.zs_1;
-    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.s12_1;
+    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.g12_1;
     var tmp2_elvis_lhs = tmp1_safe_receiver == null ? null : tmp1_safe_receiver.f3_1;
     var tmp;
     if (tmp2_elvis_lhs == null) {
@@ -6177,107 +6276,107 @@ class RoamingPet {
     // Inline function 'kotlin.js.asDynamic' call
     return (tmp4_elvis_lhs == null ? $this$run.ss_1.f3_1 : tmp4_elvis_lhs).toLowerCase();
   }
-  start() {
-    return this.m1q_1.h11();
+  come(from, to) {
+    return this.k1r_1.h1o(roundToInt(from), roundToInt(to));
   }
-  call() {
-    return this.m1q_1.l11(PetEvent_CALLED_getInstance());
+  leave() {
+    return this.k1r_1.i1o();
   }
   move(time) {
-    return this.k1q_1.n1n(time);
+    return this.i1r_1.d1n(time);
   }
   draw(time) {
-    return this.n1q_1.o1n(this.m1q_1.vw_1.a3(), numberToLong(time));
+    return this.l1r_1.e1n(this.k1r_1.p1n_1.a3(), numberToLong(time));
   }
   setWeight(weight) {
-    return this.n1q_1.u1g(weight);
+    return this.l1r_1.m1g(weight);
   }
   touch(x, y) {
-    return this.m1q_1.k10().w15(fromPicture(x, y));
+    return this.k1r_1.j10().m15(fromPicture(x, y));
   }
   stroke(x, y) {
-    return this.m1q_1.k10().x15(fromPicture(x, y));
+    return this.k1r_1.j10().n15(fromPicture(x, y));
   }
   letGo() {
-    return this.m1q_1.l11(PetEvent_LET_GO_getInstance());
+    return this.k1r_1.j10().b11();
   }
   tap() {
-    this.m1q_1.l11(PetEvent_TAP_getInstance());
-    this.h1q_1.o1q(this.i1q_1);
+    this.k1r_1.j1o();
+    this.f1r_1.m1r(this.g1r_1);
   }
   rest() {
-    this.m1q_1.k10().y15();
-    this.m1q_1.l11(PetEvent_LONG_PRESS_getInstance());
-    this.h1q_1.o1q(this.i1q_1);
+    this.k1r_1.j10().o15();
+    this.k1r_1.k1o();
+    this.f1r_1.m1r(this.g1r_1);
   }
   pickUp() {
-    this.m1q_1.l11(PetEvent_PICKED_UP_getInstance());
-    this.h1q_1.o1q(this.i1q_1);
-    this.k1q_1.i1o();
+    this.k1r_1.l1o();
+    this.f1r_1.m1r(this.g1r_1);
+    this.i1r_1.g1p();
   }
   carry(x, y) {
-    return this.k1q_1.j1o(x, y);
+    return this.i1r_1.h1p(x, y);
   }
   drop() {
-    return this.m1q_1.l11(PetEvent_DROPPED_getInstance());
+    return this.k1r_1.m1o();
   }
   get bones() {
-    return this.d1n();
+    return this.t1m();
   }
   get root() {
-    return this.l1n();
+    return this.b1n();
   }
   get x() {
-    return this.m1n();
+    return this.c1n();
   }
   get y() {
-    return this.y1o();
+    return this.w1p();
   }
   get anchor() {
-    return this.s1q();
+    return this.q1r();
   }
   get hidden() {
-    return this.g1o();
+    return this.e1p();
   }
   get isShown() {
-    return this.t1q();
+    return this.r1r();
   }
   get isBusy() {
-    return this.r11();
+    return this.q13();
   }
   get doing() {
-    return this.c1n();
+    return this.s1m();
   }
 }
 class HomePet {
   constructor(kind, trust) {
     this.kind = kind;
-    this.u1q_1 = new PetGaze();
+    this.s1r_1 = new PetGaze();
     var tmp = this;
     var tmp_0 = kindOf(this.kind);
     // Inline function 'kotlin.apply' call
     var this_0 = new PetMind(tmp_0, VOID, VOID, VOID, HomePet$mind$lambda);
     this_0.qx_1.sp(new PetMemory(trust));
     this_0.tx_1 = PetEnergy_PLAYFUL_getInstance();
-    tmp.v1q_1 = this_0;
-    this.w1q_1 = new PetBrain(get_scope(), null, this.v1q_1);
-    this.x1q_1 = new Figure(kindOf(this.kind), this.u1q_1, this.w1q_1.k10());
+    tmp.t1r_1 = this_0;
+    this.u1r_1 = new PetBrain(get_scope(), null, this.t1r_1);
+    this.v1r_1 = new Figure(kindOf(this.kind), this.s1r_1, this.u1r_1.j10());
   }
-  b1n() {
+  r1m() {
     return this.kind;
   }
-  d1n() {
-    return this.x1q_1.j1n_1;
+  t1m() {
+    return this.v1r_1.z1m_1;
   }
-  l1n() {
-    return this.x1q_1.k1n_1;
+  b1n() {
+    return this.v1r_1.a1n_1;
   }
-  r11() {
-    return this.x1q_1.r11();
+  q13() {
+    return this.v1r_1.q13();
   }
-  c1n() {
+  s1m() {
     // Inline function 'kotlin.run' call
-    var $this$run = this.w1q_1.vw_1.a3();
+    var $this$run = this.u1r_1.vw_1.a3();
     var tmp0_safe_receiver = $this$run.ys_1;
     var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.f3_1;
     // Inline function 'kotlin.text.lowercase' call
@@ -6285,87 +6384,87 @@ class HomePet {
     return (tmp1_elvis_lhs == null ? $this$run.ss_1.f3_1 : tmp1_elvis_lhs).toLowerCase();
   }
   start() {
-    return this.w1q_1.h11();
+    return this.u1r_1.z10();
   }
   pause() {
-    return this.w1q_1.i11();
+    return this.u1r_1.a11();
   }
   draw(time, turn, tilt) {
-    return this.x1q_1.q1n(this.w1q_1.vw_1.a3(), numberToLong(time), turn, tilt);
+    return this.v1r_1.g1n(this.u1r_1.vw_1.a3(), numberToLong(time), turn, tilt);
   }
   setWeight(weight) {
-    return this.x1q_1.u1g(weight);
+    return this.v1r_1.m1g(weight);
   }
   become(lively, brave, social, curious) {
-    return this.w1q_1.m11((new PetNature(lively, brave, social, curious)).j18());
+    return this.u1r_1.e11((new PetNature(lively, brave, social, curious)).a18());
   }
   touch(x, y) {
-    return this.w1q_1.k10().w15(fromPicture(x, y));
+    return this.u1r_1.j10().m15(fromPicture(x, y));
   }
   stroke(x, y) {
-    return this.w1q_1.k10().x15(fromPicture(x, y));
+    return this.u1r_1.j10().n15(fromPicture(x, y));
   }
   tap() {
-    return this.w1q_1.l11(PetEvent_TAP_getInstance());
+    return this.u1r_1.d11(PetEvent_TAP_getInstance());
   }
   rest() {
-    this.w1q_1.k10().y15();
-    this.w1q_1.l11(PetEvent_LONG_PRESS_getInstance());
+    this.u1r_1.j10().o15();
+    this.u1r_1.d11(PetEvent_LONG_PRESS_getInstance());
   }
   letGo() {
-    return this.w1q_1.l11(PetEvent_LET_GO_getInstance());
+    return this.u1r_1.d11(PetEvent_LET_GO_getInstance());
   }
   lookTo(across, up) {
-    return this.u1q_1.c1k(across, up, clock());
+    return this.s1r_1.u1j(across, up, clock());
   }
   get bones() {
-    return this.d1n();
+    return this.t1m();
   }
   get root() {
-    return this.l1n();
+    return this.b1n();
   }
   get isBusy() {
-    return this.r11();
+    return this.q13();
   }
   get doing() {
-    return this.c1n();
+    return this.s1m();
   }
 }
 class Companion_15 {
   constructor() {
     Companion_instance_16 = this;
-    this.j15_1 = new TimeZone();
+    this.z14_1 = new TimeZone();
   }
-  k15() {
-    return this.j15_1;
+  a15() {
+    return this.z14_1;
   }
 }
 class TimeZone {
   constructor() {
     Companion_getInstance_15();
   }
-  l15(time) {
+  b15(time) {
     return imul(-(new Date(toNumber(time))).getTimezoneOffset() | 0, 60000);
   }
 }
 class Math_0 {
   constructor() {
-    this.f18_1 = 3.141592653589793;
+    this.w17_1 = 3.141592653589793;
   }
-  g18(radians) {
+  x17(radians) {
     return radians * 180 / 3.141592653589793;
   }
 }
 class System {
-  i15() {
+  y14() {
     return numberToLong(Date.now());
   }
 }
 class Math_1 {
   constructor() {
-    this.z1j_1 = 3.141592653589793;
+    this.r1j_1 = 3.141592653589793;
   }
-  g18(radians) {
+  x17(radians) {
     return radians * 180 / 3.141592653589793;
   }
 }
@@ -6596,21 +6695,9 @@ function PetEvent_TAP_getInstance() {
   PetEvent_initEntries();
   return PetEvent_TAP_instance;
 }
-function PetEvent_PICKED_UP_getInstance() {
-  PetEvent_initEntries();
-  return PetEvent_PICKED_UP_instance;
-}
-function PetEvent_DROPPED_getInstance() {
-  PetEvent_initEntries();
-  return PetEvent_DROPPED_instance;
-}
 function PetEvent_CALLED_getInstance() {
   PetEvent_initEntries();
   return PetEvent_CALLED_instance;
-}
-function PetEvent_SCREEN_CHANGED_getInstance() {
-  PetEvent_initEntries();
-  return PetEvent_SCREEN_CHANGED_instance;
 }
 function PetEnergy_NORMAL_getInstance() {
   PetEnergy_initEntries();
@@ -6695,22 +6782,6 @@ function onScreenChanged($this, body, action) {
       interrupt($this, PetBrain$onScreenChanged$slambda_0($this, body));
     }
 }
-function isJealous($this) {
-  if (!$this.mw_1.sx_1 || _get_isTogether__31ygzr($this) || $this.nw_1.st().equals(PetAction_AWAY_getInstance()) || !canReact($this, $this.nw_1.st()))
-    return false;
-  var tmp;
-  if (!$this.nw_1.cu() && $this.vw_1.a3().ys_1 == null) {
-    var tmp0_safe_receiver = $this.lw_1;
-    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.jt();
-    tmp = (tmp1_safe_receiver == null ? null : tmp1_safe_receiver.gt_1) === false;
-  } else {
-    tmp = false;
-  }
-  return tmp;
-}
-function _get_isTogether__31ygzr($this) {
-  return !($this.ey() == null);
-}
 function canReact($this, action) {
   return !$this.uw_1 && !listOf([PetAction_HELD_getInstance(), PetAction_LEAP_getInstance(), PetAction_FALL_getInstance(), PetAction_HANG_getInstance(), PetAction_CLIMB_getInstance(), PetAction_PEEK_getInstance()]).y1(action);
 }
@@ -6762,14 +6833,14 @@ function *liveAtHome($this, $completion) {
     var _unary__edvuaz = steps;
     steps = _unary__edvuaz + 1 | 0;
     if ((_unary__edvuaz % 8 | 0) === 0) {
-      $this.mw_1.fy();
+      $this.mw_1.ey();
     }
-    var step = $this.mw_1.mx_1.ny(null, null);
+    var step = $this.mw_1.mx_1.my(null, null);
     if (step instanceof Rest)
-      yield* $this.nw_1.yt(step.py_1, step.qy_1, VOID, $completion);
+      yield* $this.nw_1.yt(step.oy_1, step.py_1, VOID, $completion);
     else {
       if (step instanceof Beg)
-        yield* /*#__NOINLINE__*/beg($this, step.oy_1, $completion);
+        yield* /*#__NOINLINE__*/beg($this, step.ny_1, $completion);
       else {
         // Inline function 'kotlin.error' call
         var message = 'There is nowhere to go at home: ' + toString(step);
@@ -6791,7 +6862,7 @@ function *waitForVisit($this, body, $completion) {
       var now = body.jt().it_1.l1();
       if (now === body.dw()) {
         if (now > others) {
-          var tmp0_safe_receiver = $this.qw_1.ty(body.jt());
+          var tmp0_safe_receiver = $this.qw_1.sy(body.jt());
           if (tmp0_safe_receiver == null)
             null;
           else {
@@ -6807,7 +6878,7 @@ function *waitForVisit($this, body, $completion) {
       if (body.bw() == app)
         continue $l$loop;
       app = body.bw();
-      if ($this.qw_1.uy(app)) {
+      if ($this.qw_1.ty(app)) {
         var tmp_0 = $this;
         // Inline function 'kotlin.comparisons.minOf' call
         var a_1 = $this.tw_1;
@@ -6815,7 +6886,7 @@ function *waitForVisit($this, body, $completion) {
       }
     }
     var again = $this.nw_1.rs_1 > 0n;
-    var longer = again ? 0n : $this.qw_1.vy(body.jt());
+    var longer = again ? 0n : $this.qw_1.uy(body.jt());
     var tmp_1 = $this;
     var tmp_2;
     if (longer > 0n) {
@@ -6824,7 +6895,7 @@ function *waitForVisit($this, body, $completion) {
       tmp_2 = 2000n;
     } else if ((yield* body.ew($completion)).gt_1) {
       tmp_2 = again ? 4000n : 15000n;
-    } else if (body.cw($this.qw_1.wy(again))) {
+    } else if (body.cw($this.qw_1.vy(again))) {
       return Unit_instance;
     } else {
       tmp_2 = 2000n;
@@ -6842,12 +6913,12 @@ function *act($this, body, $completion) {
     tmp = tmp0_elvis_lhs;
   }
   var spot = tmp;
-  var step = $this.mw_1.mx_1.ny(spot, body.jt());
+  var step = $this.mw_1.mx_1.my(spot, body.jt());
   if (step instanceof Rest)
-    yield* $this.nw_1.yt(step.py_1, step.qy_1, VOID, $completion);
+    yield* $this.nw_1.yt(step.oy_1, step.py_1, VOID, $completion);
   else {
     if (step instanceof Beg)
-      yield* /*#__NOINLINE__*/beg($this, step.oy_1, $completion);
+      yield* /*#__NOINLINE__*/beg($this, step.ny_1, $completion);
     else {
       if (equals(step, Duck_instance)) {
         $this.nw_1.ut(PetAction_PEEK_getInstance());
@@ -6860,20 +6931,20 @@ function *act($this, body, $completion) {
           if (tmp1_safe_receiver == null)
             null;
           else
-            yield* tmp1_safe_receiver.gz(step, $completion);
+            yield* tmp1_safe_receiver.fz(step, $completion);
         } else {
           if (step instanceof Call) {
             var tmp2_safe_receiver = $this.ow_1;
             if (tmp2_safe_receiver == null)
               null;
             else
-              yield* tmp2_safe_receiver.fz(step.zy_1, $completion);
+              yield* tmp2_safe_receiver.ez(step.yy_1, $completion);
           } else {
             if (step instanceof Go) {
-              if (step.xy_1.equals(PetAction_LEAP_getInstance()))
-                yield* leap($this, body, step.yy_1, $completion);
+              if (step.wy_1.equals(PetAction_LEAP_getInstance()))
+                yield* leap($this, body, step.xy_1, $completion);
               else
-                yield* $this.nw_1.lv(step.yy_1, step.xy_1, VOID, $completion);
+                yield* $this.nw_1.lv(step.xy_1, step.wy_1, VOID, $completion);
             } else {
               noWhenBranchMatchedException();
             }
@@ -6889,18 +6960,18 @@ function *arrive($this, body, called, $completion) {
   if ($this.nw_1.rs_1 > 0n)
     $this.nw_1.rs_1 = coerceAtLeast($this.nw_1.rs_1, 20000n);
   else {
-    $this.nw_1.rs_1 = $this.qw_1.hz();
-    $this.mw_1.iz(body.jt());
+    $this.nw_1.rs_1 = $this.qw_1.gz();
+    $this.mw_1.hz(body.jt());
   }
-  var way = $this.mw_1.mx_1.jz(body.jt());
+  var way = $this.mw_1.mx_1.iz(body.jt());
   if (way instanceof ClimbUp) {
-    body.fw(way.nz_1);
+    body.fw(way.mz_1);
     yield* body.hw(1.2, 0n, $completion);
     $this.nw_1.ut(PetAction_PEEK_getInstance());
     body.gw(true);
     yield* body.hw(0.55, 900n, $completion);
     yield* $this.nw_1.wt(2600n, $completion);
-    if (!called && $this.mw_1.px_1.a3().equals(PetMood_SHY_getInstance()) && $this.mw_1.oz(0.4)) {
+    if (!called && $this.mw_1.px_1.a3().equals(PetMood_SHY_getInstance()) && $this.mw_1.nz(0.4)) {
       $this.nw_1.rs_1 = 0n;
       $this.uw_1 = true;
       yield* disappear($this, body, false, VOID, $completion);
@@ -6909,17 +6980,17 @@ function *arrive($this, body, called, $completion) {
   } else {
     if (way instanceof DropIn) {
       $this.nw_1.ut(PetAction_HANG_getInstance());
-      yield* body.iw(way.mz_1.qt_1, 0n, $completion);
+      yield* body.iw(way.lz_1.qt_1, 0n, $completion);
       body.gw(true);
-      yield* body.iw(way.mz_1.qt_1, 1100n, $completion);
+      yield* body.iw(way.lz_1.qt_1, 1100n, $completion);
       yield* $this.nw_1.wt(1700n, $completion);
       yield* drop($this, body, $completion);
     } else {
       if (way instanceof WalkIn) {
-        body.fw(outside($this, body, way.kz_1.pt_1, way.lz_1));
-        $this.nw_1.ut(PetAction_WALK_getInstance(), way.lz_1 ? -1.0 : 1.0);
+        body.fw(outside($this, body, way.jz_1.pt_1, way.kz_1));
+        $this.nw_1.ut(PetAction_WALK_getInstance(), way.kz_1 ? -1.0 : 1.0);
         body.gw(true);
-        yield* $this.nw_1.lv(way.kz_1, VOID, VOID, $completion);
+        yield* $this.nw_1.lv(way.jz_1, VOID, VOID, $completion);
       } else {
         noWhenBranchMatchedException();
       }
@@ -6942,12 +7013,12 @@ function *leave($this, body, $completion) {
   if (!busy) {
     var tmp1_safe_receiver = body.bt();
     var tmp2_safe_receiver = tmp1_safe_receiver == null ? null : tmp1_safe_receiver.pt_1;
-    tmp = equals(tmp2_safe_receiver == null ? null : tmp2_safe_receiver.pz_1, LedgeKind_ICON_getInstance());
+    tmp = equals(tmp2_safe_receiver == null ? null : tmp2_safe_receiver.oz_1, LedgeKind_ICON_getInstance());
   } else {
     tmp = false;
   }
   if (tmp) {
-    var tmp0_safe_receiver = $this.mw_1.mx_1.tz(ensureNotNull(body.bt()), body.jt());
+    var tmp0_safe_receiver = $this.mw_1.mx_1.sz(ensureNotNull(body.bt()), body.jt());
     if (tmp0_safe_receiver == null)
       null;
     else {
@@ -6961,8 +7032,8 @@ function *leave($this, body, $completion) {
   var screen = body.jt().dt_1;
   if (!(spot == null) && !busy) {
     var right = spot.qt_1 > screen.ot();
-    if (reaches(spot.pt_1, screen, right) && $this.mw_1.oz(0.5)) {
-      yield* $this.nw_1.lv(outside($this, body, spot.pt_1, right), $this.mw_1.oz(0.3) ? PetAction_RUN_getInstance() : PetAction_WALK_getInstance(), VOID, $completion);
+    if (reaches(spot.pt_1, screen, right) && $this.mw_1.nz(0.5)) {
+      yield* $this.nw_1.lv(outside($this, body, spot.pt_1, right), $this.mw_1.nz(0.3) ? PetAction_RUN_getInstance() : PetAction_WALK_getInstance(), VOID, $completion);
       vanish($this, body);
       return Unit_instance;
     }
@@ -6992,7 +7063,7 @@ function *settle($this, body, $completion) {
 function *disappear($this, body, quick, forNow, $completion) {
   forNow = forNow === VOID ? false : forNow;
   var spot = body.bt();
-  if (spot == null || spot.pt_1.pz_1.equals(LedgeKind_ICON_getInstance())) {
+  if (spot == null || spot.pt_1.oz_1.equals(LedgeKind_ICON_getInstance())) {
     if (!quick)
       yield* $this.nw_1.yt(PetAction_CROUCH_getInstance(), 450n, VOID, $completion);
     var millis = body.wv(null);
@@ -7016,7 +7087,7 @@ function *disappear($this, body, quick, forNow, $completion) {
 function vanish($this, body) {
   $this.uw_1 = false;
   $this.nw_1.rs_1 = 0n;
-  $this.tw_1 = $this.qw_1.uz();
+  $this.tw_1 = $this.qw_1.tz();
   body.gw(false);
   $this.nw_1.ut(PetAction_AWAY_getInstance());
 }
@@ -7033,204 +7104,186 @@ function outside($this, body, ledge, right) {
 }
 function PetBrain$start$slambda_0(this$0) {
   var i = new PetBrain$start$slambda(this$0);
-  var l = ($this$launch, $completion) => i.wz($this$launch, $completion);
+  var l = ($this$launch, $completion) => i.vz($this$launch, $completion);
   l.$arity = 1;
   return l;
 }
 function PetBrain$onEvent$slambda_1(this$0) {
   var i = new PetBrain$onEvent$slambda(this$0);
-  var l = ($completion) => i.yz($completion);
+  var l = ($completion) => i.xz($completion);
   l.$arity = 0;
   return l;
 }
 function PetBrain$onEvent$slambda_2(this$0) {
   var i = new PetBrain$onEvent$slambda_0(this$0);
-  var l = ($completion) => i.yz($completion);
+  var l = ($completion) => i.xz($completion);
   l.$arity = 0;
   return l;
 }
 function PetBrain$tapped$slambda_0(this$0) {
   var i = new PetBrain$tapped$slambda(this$0);
-  var l = ($completion) => i.yz($completion);
+  var l = ($completion) => i.xz($completion);
   l.$arity = 0;
   return l;
 }
 function PetBrain$stroked$slambda_0(this$0, $at, $app) {
   var i = new PetBrain$stroked$slambda(this$0, $at, $app);
-  var l = ($completion) => i.yz($completion);
+  var l = ($completion) => i.xz($completion);
   l.$arity = 0;
   return l;
 }
 function PetBrain$onScreenChanged$slambda_0(this$0, $body) {
   var i = new PetBrain$onScreenChanged$slambda(this$0, $body);
-  var l = ($completion) => i.yz($completion);
+  var l = ($completion) => i.xz($completion);
   l.$arity = 0;
   return l;
 }
 function PetBrain$become$slambda_0(this$0, $shows) {
   var i = new PetBrain$become$slambda(this$0, $shows);
-  var l = ($completion) => i.yz($completion);
-  l.$arity = 0;
-  return l;
-}
-function PetBrain$greeted$slambda_0(this$0, $plan, $by) {
-  var i = new PetBrain$greeted$slambda(this$0, $plan, $by);
-  var l = ($completion) => i.yz($completion);
-  l.$arity = 0;
-  return l;
-}
-function PetBrain$leftBy$slambda_1(this$0) {
-  var i = new PetBrain$leftBy$slambda(this$0);
-  var l = ($completion) => i.yz($completion);
-  l.$arity = 0;
-  return l;
-}
-function PetBrain$leftBy$slambda_2(this$0) {
-  var i = new PetBrain$leftBy$slambda_0(this$0);
-  var l = ($completion) => i.yz($completion);
+  var l = ($completion) => i.xz($completion);
   l.$arity = 0;
   return l;
 }
 function PetBrain$interrupt$slambda_0($first, this$0) {
   var i = new PetBrain$interrupt$slambda($first, this$0);
-  var l = ($this$launch, $completion) => i.wz($this$launch, $completion);
+  var l = ($this$launch, $completion) => i.vz($this$launch, $completion);
   l.$arity = 1;
   return l;
 }
 function PetBrain$comeBackSoon$slambda_0(this$0) {
   var i = new PetBrain$comeBackSoon$slambda(this$0);
-  var l = ($this$launch, $completion) => i.wz($this$launch, $completion);
+  var l = ($this$launch, $completion) => i.vz($this$launch, $completion);
   l.$arity = 1;
   return l;
 }
 function PetBrain$flee$slambda_0(this$0, $body) {
   var i = new PetBrain$flee$slambda(this$0, $body);
-  var l = ($completion) => i.yz($completion);
+  var l = ($completion) => i.xz($completion);
   l.$arity = 0;
   return l;
 }
 function *getReady($this, $completion) {
-  var tmp0_elvis_lhs = $this.e12_1.bz_1.bt();
+  var tmp0_elvis_lhs = $this.s11_1.az_1.bt();
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return Unit_instance;
   } else {
     tmp = tmp0_elvis_lhs;
   }
-  var way = new PetWay(($this.x11_1.f12_1 - tmp.qt_1 | 0) * $this.b12_1 / _get_unit__deux53($this.e12_1));
-  yield* $this.e12_1.az_1.mv(new PetSpot($this.w11_1, $this.x11_1.f12_1), $this.b12_1, way, $this.t11_1.l12_1, $this.d12_1, $completion);
-  yield* until_0($this, $this.a12_1, $completion);
+  var way = new PetWay(($this.l11_1.t11_1 - tmp.qt_1 | 0) * $this.p11_1 / _get_unit__deux53($this.s11_1));
+  yield* $this.s11_1.zy_1.mv(new PetSpot($this.k11_1, $this.l11_1.t11_1), $this.p11_1, way, $this.h11_1.z11_1, $this.r11_1, $completion);
+  yield* until_0($this, $this.o11_1, $completion);
   return Unit_instance;
 }
 function *show($this, end, begin, $completion) {
-  begin = begin === VOID ? subtract($this.e12_1.bz_1.vt(), $this.s11_1.q12_1) : begin;
-  var from = coerceAtLeast(subtract(begin, $this.a12_1), 0n);
+  begin = begin === VOID ? subtract($this.s11_1.az_1.vt(), $this.g11_1.e12_1) : begin;
+  var from = coerceAtLeast(subtract(begin, $this.o11_1), 0n);
   var tmp = PetAction_MEET_getInstance();
-  var tmp_0 = subtract(add($this.a12_1, $this.t11_1.m12_1), begin);
+  var tmp_0 = subtract(add($this.o11_1, $this.h11_1.a12_1), begin);
   // Inline function 'kotlin.Long.div' call
   var tmp$ret$0 = toNumber(from) / 1000.0;
-  $this.e12_1.az_1.ut(tmp, $this.b12_1, tmp_0, VOID, VOID, $this.d12_1.b13(VOID, VOID, VOID, VOID, VOID, VOID, tmp$ret$0), add($this.s11_1.q12_1, begin));
+  $this.s11_1.zy_1.ut(tmp, $this.p11_1, tmp_0, VOID, VOID, $this.r11_1.p12(VOID, VOID, VOID, VOID, VOID, VOID, tmp$ret$0), add($this.g11_1.e12_1, begin));
   yield* until_0($this, end, $completion);
   return Unit_instance;
 }
 function *until_0($this, end, $completion) {
-  return yield* $this.e12_1.az_1.wt(coerceAtLeast(subtract(add($this.s11_1.q12_1, end), $this.e12_1.bz_1.vt()), 0n), $completion);
+  return yield* $this.s11_1.zy_1.wt(coerceAtLeast(subtract(add($this.g11_1.e12_1, end), $this.s11_1.az_1.vt()), 0n), $completion);
 }
 function *attend($this, $completion) {
-  var facing = $this.y11_1.g12_1 < $this.x11_1.g12_1 ? -1.0 : 1.0;
-  yield* $this.e12_1.az_1.uu(facing, VOID, $completion);
-  var left = subtract(add($this.s11_1.q12_1, $this.t11_1.c13()), $this.e12_1.bz_1.vt());
+  var facing = $this.m11_1.u11_1 < $this.l11_1.u11_1 ? -1.0 : 1.0;
+  yield* $this.s11_1.zy_1.uu(facing, VOID, $completion);
+  var left = subtract(add($this.g11_1.e12_1, $this.h11_1.q12()), $this.s11_1.az_1.vt());
   if (left > 0n)
-    yield* $this.e12_1.az_1.mv(null, facing, new PetWay(), left, $this.d12_1, $completion);
+    yield* $this.s11_1.zy_1.mv(null, facing, new PetWay(), left, $this.r11_1, $completion);
   return Unit_instance;
 }
 function *sleepOn($this, $completion) {
-  if ($this.t11_1.h12_1.equals(PetMeeting_WAKE_getInstance())) {
-    yield* $this.e12_1.az_1.ru(1900n, $completion);
-    $this.e12_1.cz_1.d13();
-    yield* /*#__NOINLINE__*/show($this, $this.t11_1.c13(), VOID, $completion);
+  if ($this.h11_1.v11_1.equals(PetMeeting_WAKE_getInstance())) {
+    yield* $this.s11_1.zy_1.ru(1900n, $completion);
+    $this.s11_1.bz_1.r12();
+    yield* /*#__NOINLINE__*/show($this, $this.h11_1.q12(), VOID, $completion);
   } else
-    yield* $this.e12_1.az_1.ru($this.t11_1.h12_1.equals(PetMeeting_JOIN_getInstance()) ? add($this.t11_1.l12_1, $this.t11_1.m12_1) : 9000n, $completion);
+    yield* $this.s11_1.zy_1.ru($this.h11_1.v11_1.equals(PetMeeting_JOIN_getInstance()) ? add($this.h11_1.z11_1, $this.h11_1.a12_1) : 9000n, $completion);
   return Unit_instance;
 }
 function *jumpAt($this, $completion) {
-  yield* /*#__NOINLINE__*/show($this, add($this.a12_1, 1150n), VOID, $completion);
-  if (yield* $this.e12_1.az_1.tv(new PetSpot($this.w11_1, $this.x11_1.g12_1), VOID, $completion))
-    yield* /*#__NOINLINE__*/show($this, $this.t11_1.c13(), VOID, $completion);
+  yield* /*#__NOINLINE__*/show($this, add($this.o11_1, 1150n), VOID, $completion);
+  if (yield* $this.s11_1.zy_1.tv(new PetSpot($this.k11_1, $this.l11_1.u11_1), VOID, $completion))
+    yield* /*#__NOINLINE__*/show($this, $this.h11_1.q12(), VOID, $completion);
   return Unit_instance;
 }
 function *jumpOver($this, $completion) {
-  yield* /*#__NOINLINE__*/show($this, add($this.a12_1, 700n), VOID, $completion);
-  yield* $this.e12_1.az_1.qv(new PetSpot($this.w11_1, $this.x11_1.g12_1), Companion_instance_5.k13($this.e12_1.cz_1.hx_1, $this.u11_1.f13_1), $completion);
+  yield* /*#__NOINLINE__*/show($this, add($this.o11_1, 700n), VOID, $completion);
+  yield* $this.s11_1.zy_1.qv(new PetSpot($this.k11_1, $this.l11_1.u11_1), Companion_instance_5.y12($this.s11_1.bz_1.hx_1, $this.i11_1.t12_1), $completion);
   return Unit_instance;
 }
 function *rubAlong($this, $completion) {
-  return yield* $this.e12_1.az_1.vu(new PetSpot($this.w11_1, $this.x11_1.g12_1), PetAction_WALK_getInstance(), $this.d12_1, $completion);
+  return yield* $this.s11_1.zy_1.vu(new PetSpot($this.k11_1, $this.l11_1.u11_1), PetAction_WALK_getInstance(), $this.r11_1, $completion);
 }
 function *chase($this, $completion) {
-  yield* /*#__NOINLINE__*/show($this, add($this.a12_1, 1100n), VOID, $completion);
-  var away = $this.t11_1.i12_1 === $this.v11_1 ? $this.x11_1.g12_1 > $this.x11_1.f12_1 : $this.y11_1.g12_1 > $this.y11_1.f12_1;
-  var mine = $this.e12_1.cz_1.hx_1.jv(PetAction_RUN_getInstance(), new PetWay(abs($this.x11_1.g12_1 - $this.x11_1.f12_1 | 0) / _get_unit__deux53($this.e12_1)));
-  var theirs = $this.u11_1.f13_1.jv(PetAction_RUN_getInstance(), new PetWay(abs($this.y11_1.g12_1 - $this.y11_1.f12_1 | 0) / $this.u11_1.i13_1));
-  if (!$this.z11_1)
-    yield* $this.e12_1.az_1.xt(PetAction_CROUCH_getInstance(), add(420n, coerceAtLeast(subtract(theirs, mine), 0n)), away ? 1.0 : -1.0, $completion);
-  yield* $this.e12_1.az_1.lv(new PetSpot($this.w11_1, $this.x11_1.g12_1), PetAction_RUN_getInstance(), VOID, $completion);
+  yield* /*#__NOINLINE__*/show($this, add($this.o11_1, 1100n), VOID, $completion);
+  var away = $this.h11_1.w11_1 === $this.j11_1 ? $this.l11_1.u11_1 > $this.l11_1.t11_1 : $this.m11_1.u11_1 > $this.m11_1.t11_1;
+  var mine = $this.s11_1.bz_1.hx_1.jv(PetAction_RUN_getInstance(), new PetWay(abs($this.l11_1.u11_1 - $this.l11_1.t11_1 | 0) / _get_unit__deux53($this.s11_1)));
+  var theirs = $this.i11_1.t12_1.jv(PetAction_RUN_getInstance(), new PetWay(abs($this.m11_1.u11_1 - $this.m11_1.t11_1 | 0) / $this.i11_1.w12_1));
+  if (!$this.n11_1)
+    yield* $this.s11_1.zy_1.xt(PetAction_CROUCH_getInstance(), add(420n, coerceAtLeast(subtract(theirs, mine), 0n)), away ? 1.0 : -1.0, $completion);
+  yield* $this.s11_1.zy_1.lv(new PetSpot($this.k11_1, $this.l11_1.u11_1), PetAction_RUN_getInstance(), VOID, $completion);
   return Unit_instance;
 }
 function *backOff($this, $completion) {
   // Inline function 'kotlin.Long.plus' call
-  var this_0 = $this.a12_1;
+  var this_0 = $this.o11_1;
   var tmp$ret$0 = add(this_0, fromInt(450));
   yield* /*#__NOINLINE__*/show($this, tmp$ret$0, VOID, $completion);
-  yield* moveAway($this.e12_1, -$this.b12_1, PetAction_WALK_getInstance(), 1.4, $completion);
-  yield* $this.e12_1.az_1.xt(PetAction_SIT_getInstance(), 2000n, -$this.b12_1, $completion);
+  yield* moveAway($this.s11_1, -$this.p11_1, PetAction_WALK_getInstance(), 1.4, $completion);
+  yield* $this.s11_1.zy_1.xt(PetAction_SIT_getInstance(), 2000n, -$this.p11_1, $completion);
   return Unit_instance;
 }
 function *dodge($this, $completion) {
   // Inline function 'kotlin.Long.plus' call
-  var this_0 = $this.a12_1;
+  var this_0 = $this.o11_1;
   var tmp$ret$0 = add(this_0, fromInt(1250));
   yield* /*#__NOINLINE__*/show($this, tmp$ret$0, VOID, $completion);
-  var spot = new PetSpot($this.w11_1, numberToInt($this.x11_1.f12_1 - $this.b12_1 * 0.45 * _get_unit__deux53($this.e12_1)));
-  var containsLower = $this.w11_1.qz_1;
-  var containsUpper = $this.w11_1.rz_1;
+  var spot = new PetSpot($this.k11_1, numberToInt($this.l11_1.t11_1 - $this.p11_1 * 0.45 * _get_unit__deux53($this.s11_1)));
+  var containsLower = $this.k11_1.pz_1;
+  var containsUpper = $this.k11_1.qz_1;
   var containsArg = spot.qt_1;
   if (containsLower <= containsArg ? containsArg <= containsUpper : false)
-    yield* $this.e12_1.az_1.mv(spot, $this.b12_1, new PetWay(-0.45), 520n, $this.d12_1, $completion);
-  yield* $this.e12_1.az_1.xt(PetAction_SIT_getInstance(), 2200n, -0.6 * $this.b12_1, $completion);
+    yield* $this.s11_1.zy_1.mv(spot, $this.p11_1, new PetWay(-0.45), 520n, $this.r11_1, $completion);
+  yield* $this.s11_1.zy_1.xt(PetAction_SIT_getInstance(), 2200n, -0.6 * $this.p11_1, $completion);
   return Unit_instance;
 }
 function touch($this) {
-  var down = $this.t11_1.h12_1.equals(PetMeeting_LICK_getInstance()) ? 0.1 : 0.0;
-  var one = ($this.e12_1.cz_1.hx_1.fv_1.ov_1 - ($this.z11_1 ? 0.0 : down)) * _get_unit__deux53($this.e12_1);
-  var two = ($this.u11_1.f13_1.fv_1.ov_1 - ($this.z11_1 ? down : 0.0)) * $this.u11_1.i13_1;
+  var down = $this.h11_1.v11_1.equals(PetMeeting_LICK_getInstance()) ? 0.1 : 0.0;
+  var one = ($this.s11_1.bz_1.hx_1.fv_1.ov_1 - ($this.n11_1 ? 0.0 : down)) * _get_unit__deux53($this.s11_1);
+  var two = ($this.i11_1.t12_1.fv_1.ov_1 - ($this.n11_1 ? down : 0.0)) * $this.i11_1.w12_1;
   // Inline function 'kotlin.comparisons.minOf' call
   var low = Math.min(one, two);
   var tmp;
   if (down > 0.0) {
-    tmp = $this.z11_1 ? two : one;
+    tmp = $this.n11_1 ? two : one;
   } else {
     // Inline function 'kotlin.comparisons.maxOf' call
     var tmp0 = (Math.max(one, two) - low) * 0.3;
-    var tmp0_0 = _get_unit__deux53($this.e12_1);
+    var tmp0_0 = _get_unit__deux53($this.s11_1);
     // Inline function 'kotlin.comparisons.minOf' call
-    var b = $this.u11_1.i13_1;
+    var b = $this.i11_1.w12_1;
     // Inline function 'kotlin.comparisons.minOf' call
     var b_0 = 0.15 * Math.min(tmp0_0, b);
     tmp = low + Math.min(tmp0, b_0);
   }
   var meet = tmp;
-  var noses = $this.e12_1.cz_1.hx_1.fv_1.nv_1 * _get_unit__deux53($this.e12_1) + $this.u11_1.f13_1.fv_1.nv_1 * $this.u11_1.i13_1;
-  return new PetWay($this.e12_1.cz_1.hx_1.fv_1.nv_1 * coerceIn($this.c12_1 / noses, 0.8, 1.2), meet / _get_unit__deux53($this.e12_1));
+  var noses = $this.s11_1.bz_1.hx_1.fv_1.nv_1 * _get_unit__deux53($this.s11_1) + $this.i11_1.t12_1.fv_1.nv_1 * $this.i11_1.w12_1;
+  return new PetWay($this.s11_1.bz_1.hx_1.fv_1.nv_1 * coerceIn($this.q11_1 / noses, 0.8, 1.2), meet / _get_unit__deux53($this.s11_1));
 }
 function friendsNose($this) {
-  return new PetWay($this.c12_1 / _get_unit__deux53($this.e12_1) - $this.u11_1.f13_1.fv_1.nv_1 * $this.u11_1.i13_1 / _get_unit__deux53($this.e12_1), (($this.w11_1.sz_1 - $this.u11_1.h13_1 | 0) + $this.u11_1.f13_1.fv_1.ov_1 * $this.u11_1.i13_1) / _get_unit__deux53($this.e12_1));
+  return new PetWay($this.q11_1 / _get_unit__deux53($this.s11_1) - $this.i11_1.t12_1.fv_1.nv_1 * $this.i11_1.w12_1 / _get_unit__deux53($this.s11_1), (($this.k11_1.rz_1 - $this.i11_1.v12_1 | 0) + $this.i11_1.t12_1.fv_1.ov_1 * $this.i11_1.w12_1) / _get_unit__deux53($this.s11_1));
 }
 function _get_unit__deux53($this) {
-  return $this.bz_1.jt().et_1;
+  return $this.az_1.jt().et_1;
 }
 function *greet($this, other, $completion) {
-  var tmp0_elvis_lhs = $this.bz_1.bt();
+  var tmp0_elvis_lhs = $this.az_1.bt();
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return Unit_instance;
@@ -7238,31 +7291,31 @@ function *greet($this, other, $completion) {
     tmp = tmp0_elvis_lhs;
   }
   var here = tmp;
-  $this.cz_1.l13(other);
-  var plan = $this.bz_1.jw(other);
+  $this.bz_1.z12(other);
+  var plan = $this.az_1.jw(other);
   if (!(plan == null))
-    return yield* $this.y10(plan, other, false, $completion);
-  if ($this.bz_1.jt().n13(here.pt_1, here.qt_1))
-    yield* $this.az_1.lv($this.cz_1.mx_1.m13(here.pt_1, $this.bz_1.jt()), PetAction_WALK_getInstance(), VOID, $completion);
+    return yield* $this.a13(plan, other, false, $completion);
+  if ($this.az_1.jt().c13(here.pt_1, here.qt_1))
+    yield* $this.zy_1.lv($this.bz_1.mx_1.b13(here.pt_1, $this.az_1.jt()), PetAction_WALK_getInstance(), VOID, $completion);
   var tmp_0 = PetAction_LOOK_getInstance();
   var tmp_1;
-  var tmp1_elvis_lhs = $this.bz_1.bt();
+  var tmp1_elvis_lhs = $this.az_1.bt();
   var tmp_2;
   if (tmp1_elvis_lhs == null) {
     return Unit_instance;
   } else {
     tmp_2 = tmp1_elvis_lhs;
   }
-  if (other.g13_1 < tmp_2.qt_1) {
+  if (other.u12_1 < tmp_2.qt_1) {
     tmp_1 = -0.8;
   } else {
     tmp_1 = 0.8;
   }
-  yield* $this.az_1.xt(tmp_0, 1600n, tmp_1, $completion);
+  yield* $this.zy_1.xt(tmp_0, 1600n, tmp_1, $completion);
   return Unit_instance;
 }
 function *moveAway($this, side, action, most, $completion) {
-  var tmp0_elvis_lhs = $this.bz_1.bt();
+  var tmp0_elvis_lhs = $this.az_1.bt();
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return Unit_instance;
@@ -7270,7 +7323,7 @@ function *moveAway($this, side, action, most, $completion) {
     tmp = tmp0_elvis_lhs;
   }
   var spot = tmp;
-  var end = side > 0 ? spot.pt_1.rz_1 - _get_unit__deux53($this) * 0.5 : spot.pt_1.qz_1 + _get_unit__deux53($this) * 0.5;
+  var end = side > 0 ? spot.pt_1.qz_1 - _get_unit__deux53($this) * 0.5 : spot.pt_1.pz_1 + _get_unit__deux53($this) * 0.5;
   // Inline function 'kotlin.math.abs' call
   var x = end - spot.qt_1;
   var tmp0 = Math.abs(x);
@@ -7279,9 +7332,9 @@ function *moveAway($this, side, action, most, $completion) {
   var far = Math.min(tmp0, b);
   var isFree = (end - spot.qt_1) * side > _get_unit__deux53($this) * 0.5;
   if (isFree)
-    yield* $this.az_1.lv(new PetSpot(spot.pt_1, numberToInt(spot.qt_1 + side * far)), action, VOID, $completion);
+    yield* $this.zy_1.lv(new PetSpot(spot.pt_1, numberToInt(spot.qt_1 + side * far)), action, VOID, $completion);
   else
-    yield* $this.az_1.xt(PetAction_CROUCH_getInstance(), 900n, side, $completion);
+    yield* $this.zy_1.xt(PetAction_CROUCH_getInstance(), 900n, side, $completion);
   return Unit_instance;
 }
 var Companion_instance_0;
@@ -7301,27 +7354,27 @@ function *show_0($this, answer, $completion) {
     left = subtract(left, step);
     shown = add(shown, step);
     feel($this, step);
-    var isThere = $this.bx_1 || ($this.yw_1.d10_1 && !now.equals(PetReaction_DROWSY_getInstance()));
+    var isThere = $this.bx_1 || ($this.yw_1.c10_1 && !now.equals(PetReaction_DROWSY_getInstance()));
     if (!isThere)
       continue $l$loop_0;
     if (hurries($this, now, shown))
       return yield* next($this, now, left, $completion);
     if (left > get_decides(now))
       continue $l$loop_0;
-    if (!$this.zw_1.o14(now, shown, $this.yw_1.e10_1))
+    if (!$this.zw_1.e14(now, shown, $this.yw_1.d10_1))
       return yield* next($this, now, left, $completion);
     $this.bx_1 = false;
-    var more = $this.zw_1.p14();
+    var more = $this.zw_1.f14();
     $this.ww_1.nu(more);
     left = add(left, more);
   }
   return null;
 }
 function hurries($this, now, shown) {
-  return shown < 600n ? false : now.equals(PetReaction_DROWSY_getInstance()) ? true : $this.zw_1.cy() ? !Companion_getInstance_5().r14_1.y1(now) : shown >= 900n && $this.zw_1.q14(now, $this.yw_1.e10_1);
+  return shown < 600n ? false : now.equals(PetReaction_DROWSY_getInstance()) ? true : $this.zw_1.cy() ? !Companion_getInstance_5().h14_1.y1(now) : shown >= 900n && $this.zw_1.g14(now, $this.yw_1.d10_1);
 }
 function *next($this, now, left, $completion) {
-  var next = $this.zw_1.x14(now, $this.yw_1.e10_1, $this.yw_1.d10_1);
+  var next = $this.zw_1.n14(now, $this.yw_1.d10_1, $this.yw_1.c10_1);
   if (get_isOnItsBack(now) && !get_isOnItsBack(next.au_1))
     yield* $this.ww_1.wt(rollsOver($this, left), $completion);
   return next;
@@ -7339,10 +7392,10 @@ function rollsOver($this, left) {
 }
 function feel($this, millis) {
   $this.cx_1 = add($this.cx_1, millis);
-  $this.yw_1.h10_1 = $this.zw_1.y14();
+  $this.yw_1.g10_1 = $this.zw_1.o14();
   if ($this.zw_1.cy())
-    $this.yw_1.g10_1 = 0.0;
-  if (!$this.yw_1.d10_1) {
+    $this.yw_1.f10_1 = 0.0;
+  if (!$this.yw_1.c10_1) {
     // Inline function 'kotlin.Long.div' call
     var this_0 = negate(millis);
     var tmp$ret$0 = toNumber(this_0) / 14000.0;
@@ -7357,10 +7410,10 @@ function feel($this, millis) {
   if ($this.dx_1 < 3000n)
     return Unit_instance;
   $this.dx_1 = 0n;
-  $this.xw_1.z14(1);
+  $this.xw_1.p14(1);
 }
 function enjoy($this, more) {
-  $this.yw_1.g10_1 = coerceIn($this.yw_1.g10_1 + more, 0.0, 1.0);
+  $this.yw_1.f10_1 = coerceIn($this.yw_1.f10_1 + more, 0.0, 1.0);
 }
 var PetDoing_ASLEEP_instance;
 var PetDoing_RESTING_instance;
@@ -7382,7 +7435,7 @@ function Companion_getInstance_0() {
 }
 function parts($this, day, nature) {
   // Inline function 'kotlin.Long.times' call
-  var this_0 = $this.o15_1;
+  var this_0 = $this.e15_1;
   // Inline function 'kotlin.Long.plus' call
   var this_1 = multiply(this_0, fromInt(7919));
   var tmp$ret$1 = add(this_1, fromInt(day));
@@ -7391,13 +7444,13 @@ function parts($this, day, nature) {
   var parts = ArrayList.x1();
   var minute = 0;
   while (minute < 1440) {
-    var hour = (minute / 60.0 + $this.q15_1 + 24) % 24;
+    var hour = (minute / 60.0 + $this.g15_1 + 24) % 24;
     var doing = choose($this, hour, nature, random_0);
     // Inline function 'kotlin.comparisons.minOf' call
     var b = minute + random(minutes($this, doing, hour), random_0) | 0;
     minute = Math.min(1440, b);
     var tmp0_safe_receiver = lastOrNull(parts);
-    if (equals(tmp0_safe_receiver == null ? null : tmp0_safe_receiver.d15_1, doing)) {
+    if (equals(tmp0_safe_receiver == null ? null : tmp0_safe_receiver.t14_1, doing)) {
       parts.u4(get_lastIndex(parts));
     }
     // Inline function 'kotlin.collections.plusAssign' call
@@ -7408,15 +7461,15 @@ function parts($this, day, nature) {
 }
 function choose($this, hour, nature, random) {
   var nap = random.ue();
-  var rest = 1.4 - nature.e14_1;
-  var explore = 1.4 * nature.h14_1;
-  var play = 1.2 * nature.e14_1;
+  var rest = 1.4 - nature.u13_1;
+  var explore = 1.4 * nature.x13_1;
+  var play = 1.2 * nature.u13_1;
   var wish = random.ue() * (rest + explore + play);
-  return nap < coerceAtMost(sleepy($this, hour) * (1.5 - nature.e14_1), 0.97) ? PetDoing_ASLEEP_getInstance() : wish < rest ? PetDoing_RESTING_getInstance() : wish < rest + explore ? PetDoing_EXPLORING_getInstance() : PetDoing_PLAYING_getInstance();
+  return nap < coerceAtMost(sleepy($this, hour) * (1.5 - nature.u13_1), 0.97) ? PetDoing_ASLEEP_getInstance() : wish < rest ? PetDoing_RESTING_getInstance() : wish < rest + explore ? PetDoing_EXPLORING_getInstance() : PetDoing_PLAYING_getInstance();
 }
 function sleepy($this, hour) {
   var tmp;
-  switch ($this.p15_1.g3_1) {
+  switch ($this.f15_1.g3_1) {
     case 1:
       tmp = isNight($this, hour) ? 0.95 : (13.0 <= hour ? hour <= 15.5 : false) ? 0.45 : 0.12;
       break;
@@ -7776,20 +7829,20 @@ function Touched_initEntries() {
   Touched_CHEST_instance = new Touched('CHEST', 3);
 }
 function partAt($this, at) {
-  if (at == null || $this.i10_1 === -9223372036854775808n)
+  if (at == null || $this.h10_1 === -9223372036854775808n)
     return Touched_HEAD_getInstance();
-  var tmp0 = at.nv_1 - Companion_instance_2.t15($this.i10_1);
+  var tmp0 = at.nv_1 - Companion_instance_2.j15($this.h10_1);
   // Inline function 'kotlin.math.hypot' call
-  var y = at.ov_1 - Companion_instance_2.u15($this.i10_1);
+  var y = at.ov_1 - Companion_instance_2.k15($this.h10_1);
   var toHead = hypot(tmp0, y);
-  var tmp0_0 = at.nv_1 - Companion_instance_2.t15($this.j10_1);
+  var tmp0_0 = at.nv_1 - Companion_instance_2.j15($this.i10_1);
   // Inline function 'kotlin.math.hypot' call
-  var y_0 = at.ov_1 - Companion_instance_2.u15($this.j10_1);
+  var y_0 = at.ov_1 - Companion_instance_2.k15($this.i10_1);
   var toRear = hypot(tmp0_0, y_0);
   // Inline function 'kotlin.math.abs' call
-  var x = Companion_instance_2.t15($this.i10_1) - Companion_instance_2.t15($this.j10_1);
+  var x = Companion_instance_2.j15($this.h10_1) - Companion_instance_2.j15($this.i10_1);
   var fromTheSide = Math.abs(x) > 0.2;
-  return toHead < 0.2 && toHead < toRear ? Touched_HEAD_getInstance() : fromTheSide && toRear < 0.17 ? Touched_REAR_getInstance() : at.ov_1 > Companion_instance_2.u15($this.i10_1) ? Touched_HEAD_getInstance() : fromTheSide && at.ov_1 > Companion_instance_2.u15($this.j10_1) - 0.12 ? Touched_BACK_getInstance() : Touched_CHEST_getInstance();
+  return toHead < 0.2 && toHead < toRear ? Touched_HEAD_getInstance() : fromTheSide && toRear < 0.17 ? Touched_REAR_getInstance() : at.ov_1 > Companion_instance_2.k15($this.h10_1) ? Touched_HEAD_getInstance() : fromTheSide && at.ov_1 > Companion_instance_2.k15($this.i10_1) - 0.12 ? Touched_BACK_getInstance() : Touched_CHEST_getInstance();
 }
 var Companion_instance_2;
 function Companion_getInstance_1() {
@@ -8385,7 +8438,7 @@ function _init_properties_PetMeeting_kt__oh2ebo() {
 }
 function partOfDay($this) {
   // Inline function 'kotlin.let' call
-  var it = $this.kx_1($this.rx_1).d15_1;
+  var it = $this.kx_1($this.rx_1).t14_1;
   return $this.sx_1 && it.equals(PetDoing_ASLEEP_getInstance()) ? PetDoing_RESTING_getInstance() : it;
 }
 function reactionTo($this, lively, brave, social, curious) {
@@ -8405,7 +8458,7 @@ function pickMood($this, now) {
     return PetMood_SLEEPY_getInstance();
   if ($this.sx_1)
     return PetMood_CLINGY_getInstance();
-  var trust = $this.qx_1.a3().v16_1;
+  var trust = $this.qx_1.a3().l16_1;
   var tmp;
   switch ($this.tx_1.g3_1) {
     case 0:
@@ -8422,15 +8475,15 @@ function pickMood($this, now) {
       break;
   }
   var plays = tmp;
-  var tmp_0 = to(PetMood_CURIOUS_getInstance(), 6 * now.h14_1 * ($this.ux_1.equals(PetDoing_EXPLORING_getInstance()) ? 2.0 : 0.8));
+  var tmp_0 = to(PetMood_CURIOUS_getInstance(), 6 * now.x13_1 * ($this.ux_1.equals(PetDoing_EXPLORING_getInstance()) ? 2.0 : 0.8));
   var tmp_1 = PetMood_PLAYFUL_getInstance();
-  var tmp_2 = 2 * now.e14_1 * (1.0 + 2 * trust) * plays;
+  var tmp_2 = 2 * now.u13_1 * (1.0 + 2 * trust) * plays;
   var tmp0 = $this.ux_1.g3_1;
-  return $this.c17(listOf([tmp_0, to(tmp_1, tmp_2 * (tmp0 === 3 ? 5.0 : tmp0 === 1 ? 0.4 : 1.0)), to(PetMood_SLEEPY_getInstance(), 2 * (1 - now.e14_1) * ($this.ux_1.equals(PetDoing_RESTING_getInstance()) ? 1.5 : 0.3)), to(PetMood_SHY_getInstance(), 2 * (1 - now.f14_1) * 2.5 * (1 - trust)), to(PetMood_GRUMPY_getInstance(), 2 * (1 - now.g14_1) * 0.4 * (1 - trust))]));
+  return $this.s16(listOf([tmp_0, to(tmp_1, tmp_2 * (tmp0 === 3 ? 5.0 : tmp0 === 1 ? 0.4 : 1.0)), to(PetMood_SLEEPY_getInstance(), 2 * (1 - now.u13_1) * ($this.ux_1.equals(PetDoing_RESTING_getInstance()) ? 1.5 : 0.3)), to(PetMood_SHY_getInstance(), 2 * (1 - now.v13_1) * 2.5 * (1 - trust)), to(PetMood_GRUMPY_getInstance(), 2 * (1 - now.w13_1) * 0.4 * (1 - trust))]));
 }
 function like($this, key) {
-  var tmp = $this.qx_1.a3().w16_1;
-  var tmp0_elvis_lhs = $this.qx_1.a3().w16_1.d3(key);
+  var tmp = $this.qx_1.a3().m16_1;
+  var tmp0_elvis_lhs = $this.qx_1.a3().m16_1.d3(key);
   var likes = plus(tmp, to(key, coerceAtMost_0((tmp0_elvis_lhs == null ? 0 : tmp0_elvis_lhs) + 1 | 0, 20)));
   var tmp_0 = $this.qx_1.a3();
   // Inline function 'kotlin.collections.sortedByDescending' call
@@ -8452,13 +8505,13 @@ function like($this, key) {
     var pair = new Pair(element.z2(), element.a3());
     destination.k5(pair.md_1, pair.nd_1);
   }
-  $this.qx_1.sp(tmp_0.a17(VOID, destination));
+  $this.qx_1.sp(tmp_0.q16(VOID, destination));
 }
 function keyOf($this, other) {
-  return 'pet_' + other.e13_1.toString();
+  return 'pet_' + other.s12_1.toString();
 }
 function PetMind$_init_$lambda_is75qe() {
-  return Companion_instance_1.h15().m15_1;
+  return Companion_instance_1.x14().c15_1;
 }
 function PetMind$_init_$lambda_is75qe_0(it) {
   return new PetPart();
@@ -8545,14 +8598,14 @@ function PetPlace_initEntries() {
   PetPlace_OTHER_instance = new PetPlace('OTHER', 6, new PetNature(0.0, 0.0, 0.0, 0.0));
 }
 function feltAt(_this__u8e3s4, around, at, kind, tired) {
-  var felt = _this__u8e3s4.i18(tired ? new PetNature(-0.3, -0.05, 0.0, -0.1) : new PetNature(0.0, 0.0, 0.0, 0.0));
+  var felt = _this__u8e3s4.z17(tired ? new PetNature(-0.3, -0.05, 0.0, -0.1) : new PetNature(0.0, 0.0, 0.0, 0.0));
   if (around == null)
-    return felt.j18();
-  felt = felt.i18(around.ht_1.o18_1);
+    return felt.a18();
+  felt = felt.z17(around.ht_1.f18_1);
   if (around.ft_1.l1() > 12)
-    felt = felt.i18(new PetNature(0.1, 0.0, 0.0, 0.15));
-  if (!(at == null) && (around.dt_1.nt_1 - at.pt_1.sz_1 | 0) / around.et_1 > 5.0)
-    felt = felt.i18(new PetNature(0.0, -0.15, 0.0, 0.05));
+    felt = felt.z17(new PetNature(0.1, 0.0, 0.0, 0.15));
+  if (!(at == null) && (around.dt_1.nt_1 - at.pt_1.rz_1 | 0) / around.et_1 > 5.0)
+    felt = felt.z17(new PetNature(0.0, -0.15, 0.0, 0.05));
   var tmp0 = around.it_1;
   var tmp$ret$0;
   $l$block_0: {
@@ -8570,7 +8623,7 @@ function feltAt(_this__u8e3s4, around, at, kind, tired) {
     var _iterator__ex2g4s = tmp0.i1();
     while (_iterator__ex2g4s.j1()) {
       var element = _iterator__ex2g4s.k1();
-      if (element.f13_1.l1() > kind.l1() * 1.2) {
+      if (element.t12_1.l1() > kind.l1() * 1.2) {
         tmp$ret$0 = true;
         break $l$block_0;
       }
@@ -8578,11 +8631,11 @@ function feltAt(_this__u8e3s4, around, at, kind, tired) {
     tmp$ret$0 = false;
   }
   if (tmp$ret$0)
-    felt = felt.i18(new PetNature(0.0, -0.15, 0.0, 0.0));
+    felt = felt.z17(new PetNature(0.0, -0.15, 0.0, 0.0));
   // Inline function 'kotlin.collections.isNotEmpty' call
   if (!around.it_1.r1())
-    felt = felt.i18(new PetNature(0.1, 0.05, 0.05, 0.0));
-  return felt.j18();
+    felt = felt.z17(new PetNature(0.1, 0.05, 0.05, 0.0));
+  return felt.a18();
 }
 function PetPlace_HOME_getInstance() {
   PetPlace_initEntries();
@@ -8593,71 +8646,71 @@ function PetPlace_OTHER_getInstance() {
   return PetPlace_OTHER_instance;
 }
 function places($this, meeting) {
-  if ($this.b19_1)
-    return meeting.y13_1 ? to($this.y18_1.v18_1, $this.z18_1.v18_1) : null;
-  var side = $this.z18_1.v18_1 < $this.y18_1.v18_1 ? -1 : 1;
+  if ($this.s18_1)
+    return meeting.n13_1 ? to($this.p18_1.m18_1, $this.q18_1.m18_1) : null;
+  var side = $this.q18_1.m18_1 < $this.p18_1.m18_1 ? -1 : 1;
   // Inline function 'kotlin.math.roundToInt' call
-  var this_0 = meeting.s16($this.y18_1.t18_1, $this.y18_1.u18_1, $this.z18_1.t18_1, $this.z18_1.u18_1);
+  var this_0 = meeting.i16($this.p18_1.k18_1, $this.p18_1.l18_1, $this.q18_1.k18_1, $this.q18_1.l18_1);
   var gap = roundToInt(this_0);
-  var tmp0 = $this.y18_1.u18_1;
+  var tmp0 = $this.p18_1.l18_1;
   // Inline function 'kotlin.comparisons.minOf' call
-  var b = $this.z18_1.u18_1;
+  var b = $this.q18_1.l18_1;
   var most = 1.3 * Math.min(tmp0, b);
-  var tmp = abs(abs($this.z18_1.v18_1 - $this.y18_1.v18_1 | 0) - gap | 0);
-  var tmp0_0 = $this.y18_1.u18_1;
+  var tmp = abs(abs($this.q18_1.m18_1 - $this.p18_1.m18_1 | 0) - gap | 0);
+  var tmp0_0 = $this.p18_1.l18_1;
   // Inline function 'kotlin.comparisons.minOf' call
-  var b_0 = $this.z18_1.u18_1;
+  var b_0 = $this.q18_1.l18_1;
   var fits_0 = tmp < 0.05 * Math.min(tmp0_0, b_0);
   if (fits_0)
-    return to($this.y18_1.v18_1, $this.z18_1.v18_1);
-  var v = $this.y18_1.v18_1 + imul(side, gap) | 0;
-  if (fits($this, $this.z18_1, v) && abs(v - $this.z18_1.v18_1 | 0) < most)
-    return to($this.y18_1.v18_1, v);
-  var h = $this.z18_1.v18_1 - imul(side, gap) | 0;
-  return fits($this, $this.y18_1, h) && abs(h - $this.y18_1.v18_1 | 0) < most ? to(h, $this.z18_1.v18_1) : null;
+    return to($this.p18_1.m18_1, $this.q18_1.m18_1);
+  var v = $this.p18_1.m18_1 + imul(side, gap) | 0;
+  if (fits($this, $this.q18_1, v) && abs(v - $this.q18_1.m18_1 | 0) < most)
+    return to($this.p18_1.m18_1, v);
+  var h = $this.q18_1.m18_1 - imul(side, gap) | 0;
+  return fits($this, $this.p18_1, h) && abs(h - $this.p18_1.m18_1 | 0) < most ? to(h, $this.q18_1.m18_1) : null;
 }
 function fits($this, pet, x) {
-  var margin = numberToInt(0.3 * pet.u18_1);
-  var containsLower = $this.w18_1.pt_1.qz_1 + margin | 0;
-  return x <= ($this.w18_1.pt_1.rz_1 - margin | 0) ? containsLower <= x : false;
+  var margin = numberToInt(0.3 * pet.l18_1);
+  var containsLower = $this.n18_1.pt_1.pz_1 + margin | 0;
+  return x <= ($this.n18_1.pt_1.qz_1 - margin | 0) ? containsLower <= x : false;
 }
 function move($this, act) {
-  var leader = act.i12_1 ? $this.y18_1 : $this.z18_1;
-  var from = act.i12_1 ? act.n12_1.f12_1 : act.o12_1.f12_1;
-  var other = act.i12_1 ? act.o12_1.f12_1 : act.n12_1.f12_1;
+  var leader = act.w11_1 ? $this.p18_1 : $this.q18_1;
+  var from = act.w11_1 ? act.b12_1.t11_1 : act.c12_1.t11_1;
+  var other = act.w11_1 ? act.c12_1.t11_1 : act.b12_1.t11_1;
   var side = other < from ? -1 : 1;
   // Inline function 'kotlin.math.roundToInt' call
-  var this_0 = PetMeeting_NOSES_getInstance().s16($this.y18_1.t18_1, $this.y18_1.u18_1, $this.z18_1.t18_1, $this.z18_1.u18_1);
+  var this_0 = PetMeeting_NOSES_getInstance().i16($this.p18_1.k18_1, $this.p18_1.l18_1, $this.q18_1.k18_1, $this.q18_1.l18_1);
   var noses = roundToInt(this_0);
   var tmp;
-  switch (act.h12_1.g3_1) {
+  switch (act.v11_1.g3_1) {
     case 8:
       tmp = chase_0($this, act, noses);
       break;
     case 9:
       var to = other - imul(side, noses) | 0;
-      var air = leader.t18_1.jv(PetAction_LEAP_getInstance(), new PetWay(abs(to - from | 0) / leader.u18_1));
+      var air = leader.k18_1.jv(PetAction_LEAP_getInstance(), new PetWay(abs(to - from | 0) / leader.l18_1));
       var moment = add(1750n, air);
       var tmp_0 = move$leaderTo(act, from, to);
       // Inline function 'kotlin.Long.plus' call
 
       var this_1 = add(moment, 380n);
       var tmp$ret$1 = add(this_1, fromInt(900));
-      tmp = tmp_0.s18(VOID, VOID, VOID, VOID, VOID, tmp$ret$1, VOID, VOID, moment);
+      tmp = tmp_0.j18(VOID, VOID, VOID, VOID, VOID, tmp$ret$1, VOID, VOID, moment);
       break;
     case 10:
-      var way = (abs(act.o12_1.f12_1 - act.n12_1.f12_1 | 0) - noses | 0) / 2 | 0;
-      var towards = act.o12_1.f12_1 < act.n12_1.f12_1 ? -way | 0 : way;
+      var way = (abs(act.c12_1.t11_1 - act.b12_1.t11_1 | 0) - noses | 0) / 2 | 0;
+      var towards = act.c12_1.t11_1 < act.b12_1.t11_1 ? -way | 0 : way;
       // Inline function 'kotlin.collections.maxOf' call
 
-      var iterator = listOf([$this.y18_1, $this.z18_1]).i1();
+      var iterator = listOf([$this.p18_1, $this.q18_1]).i1();
       if (!iterator.j1())
         throw NoSuchElementException.a1();
       var it = iterator.k1();
-      var maxValue = it.t18_1.jv(PetAction_LEAP_getInstance(), new PetWay(way / it.u18_1));
+      var maxValue = it.k18_1.jv(PetAction_LEAP_getInstance(), new PetWay(way / it.l18_1));
       while (iterator.j1()) {
         var it_0 = iterator.k1();
-        var v = it_0.t18_1.jv(PetAction_LEAP_getInstance(), new PetWay(way / it_0.u18_1));
+        var v = it_0.k18_1.jv(PetAction_LEAP_getInstance(), new PetWay(way / it_0.l18_1));
         if (compareTo(maxValue, v) < 0) {
           maxValue = v;
         }
@@ -8665,32 +8718,32 @@ function move($this, act) {
 
       var air_0 = maxValue;
       var moment_0 = add(1750n, air_0);
-      var tmp1_host = new PetMark(act.n12_1.f12_1, act.n12_1.f12_1 + towards | 0);
-      var tmp2_visitor = new PetMark(act.o12_1.f12_1, act.o12_1.f12_1 - towards | 0);
+      var tmp1_host = new PetMark(act.b12_1.t11_1, act.b12_1.t11_1 + towards | 0);
+      var tmp2_visitor = new PetMark(act.c12_1.t11_1, act.c12_1.t11_1 - towards | 0);
       // Inline function 'kotlin.Long.plus' call
 
       var this_2 = add(moment_0, 380n);
       var tmp3_millis = add(this_2, fromInt(1100));
-      tmp = act.s18(VOID, VOID, VOID, VOID, VOID, tmp3_millis, tmp1_host, tmp2_visitor, moment_0);
+      tmp = act.j18(VOID, VOID, VOID, VOID, VOID, tmp3_millis, tmp1_host, tmp2_visitor, moment_0);
       break;
     case 13:
     case 37:
       var to_0 = other + imul(side, abs(other - from | 0)) | 0;
       if (!fits($this, leader, to_0))
         return null;
-      var way_0 = new PetWay(abs(to_0 - from | 0) / leader.u18_1);
+      var way_0 = new PetWay(abs(to_0 - from | 0) / leader.l18_1);
       var tmp_1;
-      if (act.h12_1.equals(PetMeeting_RUB_getInstance())) {
-        var walk = leader.t18_1.jv(PetAction_WALK_getInstance(), way_0);
+      if (act.v11_1.equals(PetMeeting_RUB_getInstance())) {
+        var walk = leader.k18_1.jv(PetAction_WALK_getInstance(), way_0);
         var tmp_2 = move$leaderTo(act, from, to_0);
         // Inline function 'kotlin.Long.plus' call
         var this_3 = add(walk, 800n);
         var tmp$ret$6 = add(this_3, fromInt(300));
-        tmp_1 = tmp_2.s18(VOID, VOID, VOID, VOID, VOID, tmp$ret$6, VOID, VOID, walk);
+        tmp_1 = tmp_2.j18(VOID, VOID, VOID, VOID, VOID, tmp$ret$6, VOID, VOID, walk);
       } else {
-        if (way_0.nv_1 > leader.t18_1.hv_1)
+        if (way_0.nv_1 > leader.k18_1.hv_1)
           return null;
-        var air_1 = leader.t18_1.jv(PetAction_LEAP_getInstance(), way_0.rv(VOID, VOID, heightOver($this, act)));
+        var air_1 = leader.k18_1.jv(PetAction_LEAP_getInstance(), way_0.rv(VOID, VOID, heightOver($this, act)));
         // Inline function 'kotlin.Long.div' call
         var tmp$ret$7 = divide(air_1, fromInt(2));
         var moment_1 = add(1300n, tmp$ret$7);
@@ -8698,7 +8751,7 @@ function move($this, act) {
         // Inline function 'kotlin.Long.plus' call
         var this_4 = add(add(add(1300n, air_1), 380n), 800n);
         var tmp$ret$8 = add(this_4, fromInt(300));
-        tmp_1 = tmp_3.s18(VOID, VOID, VOID, VOID, VOID, tmp$ret$8, VOID, VOID, moment_1);
+        tmp_1 = tmp_3.j18(VOID, VOID, VOID, VOID, VOID, tmp$ret$8, VOID, VOID, moment_1);
       }
 
       tmp = tmp_1;
@@ -8710,51 +8763,51 @@ function move($this, act) {
   return tmp;
 }
 function chase_0($this, act, noses) {
-  var tmp0 = act.n12_1.f12_1;
+  var tmp0 = act.b12_1.t11_1;
   // Inline function 'kotlin.comparisons.minOf' call
-  var b = act.o12_1.f12_1;
-  var left = Math.min(tmp0, b) - $this.w18_1.pt_1.qz_1 | 0;
-  var tmp0_0 = act.n12_1.f12_1;
+  var b = act.c12_1.t11_1;
+  var left = Math.min(tmp0, b) - $this.n18_1.pt_1.pz_1 | 0;
+  var tmp0_0 = act.b12_1.t11_1;
   // Inline function 'kotlin.comparisons.maxOf' call
-  var b_0 = act.o12_1.f12_1;
+  var b_0 = act.c12_1.t11_1;
   var tmp$ret$1 = Math.max(tmp0_0, b_0);
-  var right = $this.w18_1.pt_1.rz_1 - tmp$ret$1 | 0;
-  var hostRuns = right > left === act.n12_1.f12_1 > act.o12_1.f12_1;
-  var runner = hostRuns ? $this.y18_1 : $this.z18_1;
-  var follower = hostRuns ? $this.z18_1 : $this.y18_1;
+  var right = $this.n18_1.pt_1.qz_1 - tmp$ret$1 | 0;
+  var hostRuns = right > left === act.b12_1.t11_1 > act.c12_1.t11_1;
+  var runner = hostRuns ? $this.p18_1 : $this.q18_1;
+  var follower = hostRuns ? $this.q18_1 : $this.p18_1;
   // Inline function 'kotlin.comparisons.maxOf' call
-  var tmp0_1 = Math.max(left, right) - 0.55 * runner.u18_1;
+  var tmp0_1 = Math.max(left, right) - 0.55 * runner.l18_1;
   // Inline function 'kotlin.comparisons.minOf' call
-  var b_1 = 6.0 * runner.u18_1;
+  var b_1 = 6.0 * runner.l18_1;
   var tmp$ret$3 = Math.min(tmp0_1, b_1);
   var way = numberToInt(tmp$ret$3);
-  if (way < 2 * runner.u18_1)
+  if (way < 2 * runner.l18_1)
     return null;
   var side = right > left ? 1 : -1;
   // Inline function 'kotlin.let' call
-  var it = new PetMark(hostRuns ? act.n12_1.f12_1 : act.o12_1.f12_1);
-  var runs = it.q18(VOID, it.f12_1 + imul(side, way) | 0);
-  var follows = new PetMark(hostRuns ? act.o12_1.f12_1 : act.n12_1.f12_1, runs.g12_1 - imul(side, noses) | 0);
-  var tmp0_2 = runner.t18_1.jv(PetAction_RUN_getInstance(), new PetWay(way / runner.u18_1));
+  var it = new PetMark(hostRuns ? act.b12_1.t11_1 : act.c12_1.t11_1);
+  var runs = it.h18(VOID, it.t11_1 + imul(side, way) | 0);
+  var follows = new PetMark(hostRuns ? act.c12_1.t11_1 : act.b12_1.t11_1, runs.u11_1 - imul(side, noses) | 0);
+  var tmp0_2 = runner.k18_1.jv(PetAction_RUN_getInstance(), new PetWay(way / runner.l18_1));
   // Inline function 'kotlin.comparisons.maxOf' call
-  var b_2 = follower.t18_1.jv(PetAction_RUN_getInstance(), new PetWay(abs(follows.g12_1 - follows.f12_1 | 0) / follower.u18_1));
+  var b_2 = follower.k18_1.jv(PetAction_RUN_getInstance(), new PetWay(abs(follows.u11_1 - follows.t11_1 | 0) / follower.l18_1));
   var slowest = tmp0_2 >= b_2 ? tmp0_2 : b_2;
   var tmp0_host = hostRuns ? runs : follows;
   var tmp1_visitor = hostRuns ? follows : runs;
   // Inline function 'kotlin.Long.plus' call
   var this_0 = add(1520n, slowest);
   var tmp2_millis = add(this_0, fromInt(1300));
-  return act.s18(VOID, hostRuns, VOID, VOID, VOID, tmp2_millis, tmp0_host, tmp1_visitor, 1100n);
+  return act.j18(VOID, hostRuns, VOID, VOID, VOID, tmp2_millis, tmp0_host, tmp1_visitor, 1100n);
 }
 var Companion_instance_5;
 function Companion_getInstance_4() {
   return Companion_instance_5;
 }
 function heightOver($this, act) {
-  return act.i12_1 ? Companion_instance_5.k13($this.y18_1.t18_1, $this.z18_1.t18_1) : Companion_instance_5.k13($this.z18_1.t18_1, $this.y18_1.t18_1);
+  return act.w11_1 ? Companion_instance_5.y12($this.p18_1.k18_1, $this.q18_1.k18_1) : Companion_instance_5.y12($this.q18_1.k18_1, $this.p18_1.k18_1);
 }
 function move$leaderTo(_this__u8e3s4, from, to) {
-  return _this__u8e3s4.i12_1 ? _this__u8e3s4.s18(VOID, VOID, VOID, VOID, VOID, VOID, new PetMark(from, to)) : _this__u8e3s4.s18(VOID, VOID, VOID, VOID, VOID, VOID, VOID, new PetMark(from, to));
+  return _this__u8e3s4.w11_1 ? _this__u8e3s4.j18(VOID, VOID, VOID, VOID, VOID, VOID, new PetMark(from, to)) : _this__u8e3s4.j18(VOID, VOID, VOID, VOID, VOID, VOID, VOID, new PetMark(from, to));
 }
 var PetStance_STANDS_instance;
 var PetStance_SITS_instance;
@@ -9209,31 +9262,31 @@ function visitSleeper($this, planner, other) {
 function quarrel($this, planner, other, now) {
   var tmp = PetManner_CROSS_getInstance();
   var meeting = add_0($this, planner, other, tmp, true, PetStories$quarrel$lambda(now));
-  if ((equals(meeting, PetMeeting_SULK_getInstance()) || equals(meeting, PetMeeting_STARE_getInstance())) && $this.j14_1.oz(now.g14_1)) {
+  if ((equals(meeting, PetMeeting_SULK_getInstance()) || equals(meeting, PetMeeting_STARE_getInstance())) && $this.z13_1.nz(now.w13_1)) {
     var tmp_0 = PetManner_HELLO_getInstance();
     add_0($this, planner, other, tmp_0, VOID, PetStories$quarrel$lambda_0);
   }
 }
 function getOnWell($this, planner, other, now) {
-  var met = $this.j14_1.d14(other);
-  var tired = $this.j14_1.px_1.a3().equals(PetMood_SLEEPY_getInstance()) || $this.j14_1.mx_1.q19();
-  var tmp = 0.4 * now.e14_1;
-  var tmp0 = $this.j14_1.px_1.a3().g3_1;
+  var met = $this.z13_1.t13(other);
+  var tired = $this.z13_1.px_1.a3().equals(PetMood_SLEEPY_getInstance()) || $this.z13_1.mx_1.h19();
+  var tmp = 0.4 * now.u13_1;
+  var tmp0 = $this.z13_1.px_1.a3().g3_1;
   var energy = tmp + 0.6 * (tmp0 === 1 ? 0.95 : tmp0 === 0 ? 0.55 : tmp0 === 3 ? 0.3 : 0.1);
   var tmp_0 = PetManner_HELLO_getInstance();
   add_0($this, planner, other, tmp_0, VOID, PetStories$getOnWell$lambda(met, energy));
-  var most = (1 + ($this.j14_1.oz(now.g14_1) ? 1 : 0) | 0) + (!tired && $this.j14_1.oz(now.e14_1) ? 1 : 0) | 0;
+  var most = (1 + ($this.z13_1.nz(now.w13_1) ? 1 : 0) | 0) + (!tired && $this.z13_1.nz(now.u13_1) ? 1 : 0) | 0;
   var inductionVariable = 1;
   if (inductionVariable <= most)
     do {
       var i = inductionVariable;
       inductionVariable = inductionVariable + 1 | 0;
-      if (planner.d19() > 11000n)
+      if (planner.u18() > 11000n)
         return Unit_instance;
       var manners = tired ? setOf([PetManner_TALK_getInstance(), PetManner_LOVE_getInstance()]) : setOf([PetManner_PLAY_getInstance(), PetManner_TALK_getInstance(), PetManner_LOVE_getInstance()]);
-      var ends = tired && i === most && met >= PetMeeting_CUDDLE_getInstance().v13_1 && !planner.b19_1;
-      var cuddles = ends && $this.j14_1.oz(0.6);
-      if (cuddles && planner.f19(PetMeeting_CUDDLE_getInstance(), true, 0, fromInt(random(PetMeeting_CUDDLE_getInstance().s13_1, $this.k14_1))))
+      var ends = tired && i === most && met >= PetMeeting_CUDDLE_getInstance().k13_1 && !planner.s18_1;
+      var cuddles = ends && $this.z13_1.nz(0.6);
+      if (cuddles && planner.w18(PetMeeting_CUDDLE_getInstance(), true, 0, fromInt(random(PetMeeting_CUDDLE_getInstance().h13_1, $this.a14_1))))
         return Unit_instance;
       add_1($this, planner, other, manners, VOID, PetStories$getOnWell$lambda_0(now, energy));
     }
@@ -9245,8 +9298,8 @@ function add_0($this, planner, other, manner, hostLeads, weight) {
 }
 function add_1($this, planner, other, manners, hostLeads, weight) {
   hostLeads = hostLeads === VOID ? null : hostLeads;
-  var met = $this.j14_1.d14(other);
-  var first = hostLeads == null ? $this.k14_1.re() : hostLeads;
+  var met = $this.z13_1.t13(other);
+  var first = hostLeads == null ? $this.a14_1.re() : hostLeads;
   // Inline function 'kotlin.collections.filter' call
   var tmp0 = get_entries_0();
   // Inline function 'kotlin.collections.filterTo' call
@@ -9254,7 +9307,7 @@ function add_1($this, planner, other, manners, hostLeads, weight) {
   var _iterator__ex2g4s = tmp0.i1();
   while (_iterator__ex2g4s.j1()) {
     var element = _iterator__ex2g4s.k1();
-    if (manners.y1(element.r13_1) && met >= element.v13_1 && (element.y13_1 || !planner.b19_1) && weight(element) > 0.0) {
+    if (manners.y1(element.g13_1) && met >= element.k13_1 && (element.n13_1 || !planner.s18_1) && weight(element) > 0.0) {
       destination.e1(element);
     }
   }
@@ -9265,11 +9318,11 @@ function add_1($this, planner, other, manners, hostLeads, weight) {
   var _iterator__ex2g4s_0 = known.i1();
   while (_iterator__ex2g4s_0.j1()) {
     var element_0 = _iterator__ex2g4s_0.k1();
-    if (!(add$leads(first, $this, other, hostLeads, element_0) == null) && !planner.c19(element_0)) {
+    if (!(add$leads(first, $this, other, hostLeads, element_0) == null) && !planner.t18(element_0)) {
       destination_0.e1(element_0);
     }
   }
-  var left = $this.l14_1.o19(destination_0);
+  var left = $this.b14_1.f19(destination_0);
   $l$loop: while (true) {
     // Inline function 'kotlin.collections.isNotEmpty' call
     if (!!left.r1()) {
@@ -9282,12 +9335,12 @@ function add_1($this, planner, other, manners, hostLeads, weight) {
     var _iterator__ex2g4s_1 = this_0.i1();
     while (_iterator__ex2g4s_1.j1()) {
       var item = _iterator__ex2g4s_1.k1();
-      var tmp$ret$9 = to(item, weight(item) * $this.l14_1.p19(item));
+      var tmp$ret$9 = to(item, weight(item) * $this.b14_1.g19(item));
       destination_1.e1(tmp$ret$9);
     }
-    var next = $this.j14_1.c17(destination_1);
-    var millis = fromInt(random(next.s13_1, $this.k14_1));
-    if (planner.f19(next, ensureNotNull(add$leads(first, $this, other, hostLeads, next)), $this.k14_1.b2(1000), millis))
+    var next = $this.z13_1.s16(destination_1);
+    var millis = fromInt(random(next.h13_1, $this.a14_1));
+    if (planner.w18(next, ensureNotNull(add$leads(first, $this, other, hostLeads, next)), $this.a14_1.b2(1000), millis))
       return next;
     left = minus_0(left, next);
   }
@@ -9303,9 +9356,9 @@ function PetStories$quarrel$lambda($now) {
   return (it) => {
     switch (it.g3_1) {
       case 40:
-        return 0.6 + $now.f14_1;
+        return 0.6 + $now.v13_1;
       case 41:
-        return 0.4 + $now.e14_1;
+        return 0.4 + $now.u13_1;
       case 43:
         return 1.2;
       case 44:
@@ -9319,7 +9372,7 @@ function PetStories$quarrel$lambda_0(it) {
   return 1.0;
 }
 function getOnWell$fits(energy, it) {
-  var far = it.u13_1 - energy;
+  var far = it.j13_1 - energy;
   return 1.0 / (1.0 + 7.0 * far * far);
 }
 function PetStories$getOnWell$lambda($met, $energy) {
@@ -9328,18 +9381,18 @@ function PetStories$getOnWell$lambda($met, $energy) {
 function PetStories$getOnWell$lambda_0($now, $energy) {
   return (it) => {
     var tmp = getOnWell$fits($energy, it);
-    var tmp0 = it.r13_1.g3_1;
-    return tmp * (tmp0 === 3 ? it.equals(PetMeeting_CUDDLE_getInstance()) ? 0.0 : 0.5 + 1.2 * $now.g14_1 : tmp0 === 2 ? 0.4 + 0.7 * $now.h14_1 : 0.6 + 0.8 * $now.e14_1);
+    var tmp0 = it.g13_1.g3_1;
+    return tmp * (tmp0 === 3 ? it.equals(PetMeeting_CUDDLE_getInstance()) ? 0.0 : 0.5 + 1.2 * $now.w13_1 : tmp0 === 2 ? 0.4 + 0.7 * $now.x13_1 : 0.6 + 0.8 * $now.u13_1);
   };
 }
 function add$leads(first, this$0, $other, $hostLeads, it) {
-  return it.r16(first ? this$0.j14_1.hx_1 : $other.f13_1, first ? $other.f13_1 : this$0.j14_1.hx_1) ? first : $hostLeads == null && it.r16(first ? $other.f13_1 : this$0.j14_1.hx_1, first ? this$0.j14_1.hx_1 : $other.f13_1) ? !first : null;
+  return it.h16(first ? this$0.z13_1.hx_1 : $other.t12_1, first ? $other.t12_1 : this$0.z13_1.hx_1) ? first : $hostLeads == null && it.h16(first ? $other.t12_1 : this$0.z13_1.hx_1, first ? this$0.z13_1.hx_1 : $other.t12_1) ? !first : null;
 }
 function _get_trust__asok1z($this) {
-  return $this.wx_1.sx_1 ? 1.0 : $this.wx_1.qx_1.a3().v16_1;
+  return $this.wx_1.sx_1 ? 1.0 : $this.wx_1.qx_1.a3().l16_1;
 }
 function _get_patience__ito9a2($this) {
-  return $this.wx_1.sx_1 ? 2147483647 : numberToInt(8 + 6 * _get_trust__asok1z($this) + 6 * $this.wx_1.rx_1.g14_1);
+  return $this.wx_1.sx_1 ? 2147483647 : numberToInt(8 + 6 * _get_trust__asok1z($this) + 6 * $this.wx_1.rx_1.w13_1);
 }
 function begin($this, stance, part, strokes) {
   var tmp0_safe_receiver = $this.zx_1.bd();
@@ -9349,7 +9402,7 @@ function begin($this, stance, part, strokes) {
   } else {
     // Inline function 'kotlin.takeIf' call
     var tmp_0;
-    if ($this.by_1 < 6 && !Companion_getInstance_5().r14_1.y1(tmp0_safe_receiver)) {
+    if ($this.by_1 < 6 && !Companion_getInstance_5().h14_1.y1(tmp0_safe_receiver)) {
       tmp_0 = tmp0_safe_receiver;
     } else {
       tmp_0 = null;
@@ -9359,9 +9412,9 @@ function begin($this, stance, part, strokes) {
   var before = tmp;
   if (!(before == null)) {
     var again = get_lasts(before) && answers(before, part) >= 1.0 && !(strokes && before.iu_1 > 0.42);
-    return again && $this.wx_1.oz(0.5) ? before : next_0($this, before, part, strokes);
+    return again && $this.wx_1.nz(0.5) ? before : next_0($this, before, part, strokes);
   }
-  var plays = !strokes && $this.wx_1.oz(coerceAtMost(playfulness($this) * 2 * $this.wx_1.rx_1.e14_1, 0.85));
+  var plays = !strokes && $this.wx_1.nz(coerceAtMost(playfulness($this) * 2 * $this.wx_1.rx_1.u13_1, 0.85));
   var starts = plus_0(plays ? get_PLAYFUL_STARTS() : get_COSY_STARTS(), PetReaction_STARTLE_getInstance());
   // Inline function 'kotlin.collections.filter' call
   // Inline function 'kotlin.collections.filterTo' call
@@ -9493,7 +9546,7 @@ function isCalm($this, $receiver, part) {
   return $receiver.iu_1 < 0.42 && !$receiver.equals(PetReaction_STARTLE_getInstance()) || ($receiver.equals(PetReaction_RAISE_getInstance()) && part.equals(Touched_REAR_getInstance()));
 }
 function cross($this) {
-  var tmp = Companion_getInstance_5().r14_1;
+  var tmp = Companion_getInstance_5().h14_1;
   return choose_0($this, tmp, VOID, PetTouch$cross$lambda($this));
 }
 function playfulness($this) {
@@ -9529,11 +9582,11 @@ function weight($this, reaction) {
       feels = 0.1;
       break;
   }
-  var far = reaction.iu_1 - (0.6 * feels + 0.4 * now.e14_1);
+  var far = reaction.iu_1 - (0.6 * feels + 0.4 * now.u13_1);
   var fits = 1.0 / (1.0 + 12.0 * far * far);
-  var tmp = fits * ($this.wx_1.sx_1 && Companion_getInstance_5().w14_1.y1(reaction) ? 3.0 : 1.0);
+  var tmp = fits * ($this.wx_1.sx_1 && Companion_getInstance_5().m14_1.y1(reaction) ? 3.0 : 1.0);
   var tmp0 = reaction.g3_1;
-  return tmp * (tmp0 === 33 ? 2.5 * (1 - now.f14_1) * (1 - _get_trust__asok1z($this)) * (1 - _get_trust__asok1z($this)) : tmp0 === 15 ? 2.0 * now.h14_1 * (1.2 - _get_trust__asok1z($this)) : tmp0 === 21 || tmp0 === 14 || (tmp0 === 22 || tmp0 === 26) ? 0.6 + now.g14_1 * 0.5 + _get_trust__asok1z($this) * 0.6 : tmp0 === 16 || tmp0 === 12 ? 0.6 + now.h14_1 * 0.8 : tmp0 === 17 ? 0.35 : 1.0);
+  return tmp * (tmp0 === 33 ? 2.5 * (1 - now.v13_1) * (1 - _get_trust__asok1z($this)) * (1 - _get_trust__asok1z($this)) : tmp0 === 15 ? 2.0 * now.x13_1 * (1.2 - _get_trust__asok1z($this)) : tmp0 === 21 || tmp0 === 14 || (tmp0 === 22 || tmp0 === 26) ? 0.6 + now.w13_1 * 0.5 + _get_trust__asok1z($this) * 0.6 : tmp0 === 16 || tmp0 === 12 ? 0.6 + now.x13_1 * 0.8 : tmp0 === 17 ? 0.35 : 1.0);
 }
 function choose_0($this, among, part, weight) {
   part = part === VOID ? Touched_HEAD_getInstance() : part;
@@ -9580,7 +9633,7 @@ function choose_0($this, among, part, weight) {
     var tmp$ret$11 = to(item, weight(item));
     destination_1.e1(tmp$ret$11);
   }
-  return $this.wx_1.c17(destination_1);
+  return $this.wx_1.s16(destination_1);
 }
 function answer($this, reaction, longer) {
   longer = longer === VOID ? 1.0 : longer;
@@ -9619,10 +9672,10 @@ function PetTouch$next$lambda($now, this$0, $part) {
   };
 }
 function PetTouch$cross$lambda(this$0) {
-  return (it) => it.equals(PetReaction_HUFF_getInstance()) ? 2 * this$0.wx_1.rx_1.f14_1 : 1.0;
+  return (it) => it.equals(PetReaction_HUFF_getInstance()) ? 2 * this$0.wx_1.rx_1.v13_1 : 1.0;
 }
 function seconds($this, range) {
-  return multiply(numberToLong(random(range, $this.sy_1)), 1000n);
+  return multiply(numberToLong(random(range, $this.ry_1)), 1000n);
 }
 function get_HABITS() {
   _init_properties_PetWishes_kt__1nlleq();
@@ -9654,21 +9707,21 @@ function effort($this, action) {
   }
 }
 function addMoves($this, $receiver, at, around, feels, now) {
-  var calmDown = $this.ky_1.equals(PetAction_LEAP_getInstance()) ? 0.35 : 1.0;
-  var tmp = 2 * now.e14_1;
+  var calmDown = $this.jy_1.equals(PetAction_LEAP_getInstance()) ? 0.35 : 1.0;
+  var tmp = 2 * now.u13_1;
   var tmp0 = feels.g3_1;
   var lively = tmp * (tmp0 === 1 ? 2.2 : tmp0 === 0 ? 1.4 : tmp0 === 2 ? 0.3 : 0.7);
-  if (!at.pt_1.pz_1.equals(LedgeKind_FLOOR_getInstance())) {
-    $receiver.e1(to(PetWishes$addMoves$lambda($this), $this.jy_1.z19_1 * ($this.ky_1.equals(PetAction_DANGLE_getInstance()) ? 0.15 : 1.0)));
+  if (!at.pt_1.oz_1.equals(LedgeKind_FLOOR_getInstance())) {
+    $receiver.e1(to(PetWishes$addMoves$lambda($this), $this.iy_1.r19_1 * ($this.jy_1.equals(PetAction_DANGLE_getInstance()) ? 0.15 : 1.0)));
   }
-  if (!at.pt_1.pz_1.equals(LedgeKind_ICON_getInstance()) && !feels.equals(PetMood_SLEEPY_getInstance()) && !$this.gy_1.sx_1) {
-    $receiver.e1(to(PetWishes$addMoves$lambda_0, $this.jy_1.a1a_1 * (feels.equals(PetMood_SHY_getInstance()) ? 5.0 : 1.0) * 2 * (1 - now.f14_1)));
+  if (!at.pt_1.oz_1.equals(LedgeKind_ICON_getInstance()) && !feels.equals(PetMood_SLEEPY_getInstance()) && !$this.fy_1.sx_1) {
+    $receiver.e1(to(PetWishes$addMoves$lambda_0, $this.iy_1.s19_1 * (feels.equals(PetMood_SHY_getInstance()) ? 5.0 : 1.0) * 2 * (1 - now.v13_1)));
   }
   if (at.pt_1.rt() > around.et_1 * 1.6) {
     $receiver.e1(to(PetWishes$addMoves$lambda_1($this, at, around), 1.6 * lively));
     $receiver.e1(to(PetWishes$addMoves$lambda_2($this, at, around), feels.equals(PetMood_PLAYFUL_getInstance()) ? 2.0 : 0.2));
   }
-  if ($this.gy_1.sx_1) {
+  if ($this.fy_1.sx_1) {
     addWayToUser($this, $receiver, at, around);
   }
   addMeetings($this, $receiver, at, around, feels, now);
@@ -9689,7 +9742,7 @@ function addMoves($this, $receiver, at, around, feels, now) {
   var _iterator__ex2g4s_0 = destination.i1();
   while (_iterator__ex2g4s_0.j1()) {
     var item = _iterator__ex2g4s_0.k1();
-    var tmp$ret$5 = $this.m13(item, around);
+    var tmp$ret$5 = $this.b13(item, around);
     destination_0.e1(tmp$ret$5);
   }
   // Inline function 'kotlin.collections.map' call
@@ -9700,7 +9753,7 @@ function addMoves($this, $receiver, at, around, feels, now) {
     var item_0 = _iterator__ex2g4s_1.k1();
     var tmp0_1 = item_0.qt_1 - at.qt_1 | 0;
     // Inline function 'kotlin.math.hypot' call
-    var y = item_0.pt_1.sz_1 - at.pt_1.sz_1 | 0;
+    var y = item_0.pt_1.rz_1 - at.pt_1.rz_1 | 0;
     var tmp$ret$9 = hypot(tmp0_1, y);
     var tmp$ret$8 = to(item_0, tmp$ret$9 / around.et_1);
     destination_1.e1(tmp$ret$8);
@@ -9711,7 +9764,7 @@ function addMoves($this, $receiver, at, around, feels, now) {
   var _iterator__ex2g4s_2 = destination_1.i1();
   while (_iterator__ex2g4s_2.j1()) {
     var element_0 = _iterator__ex2g4s_2.k1();
-    if (element_0.nd_1 < $this.iy_1.hv_1) {
+    if (element_0.nd_1 < $this.hy_1.hv_1) {
       destination_2.e1(element_0);
     }
   }
@@ -9737,7 +9790,7 @@ function addMoves($this, $receiver, at, around, feels, now) {
       var _iterator__ex2g4s_3 = reachable.i1();
       while (_iterator__ex2g4s_3.j1()) {
         var element_1 = _iterator__ex2g4s_3.k1();
-        if (!element_1.md_1.pt_1.pz_1.equals(LedgeKind_ICON_getInstance())) {
+        if (!element_1.md_1.pt_1.oz_1.equals(LedgeKind_ICON_getInstance())) {
           tmp$ret$14 = false;
           break $l$block_0;
         }
@@ -9745,7 +9798,7 @@ function addMoves($this, $receiver, at, around, feels, now) {
       tmp$ret$14 = true;
     }
     if (tmp$ret$14) {
-      tmp_2 = $this.iy_1.iv_1;
+      tmp_2 = $this.hy_1.iv_1;
     } else {
       tmp_2 = 1.0;
     }
@@ -9756,36 +9809,36 @@ function addWayToUser($this, $receiver, at, around) {
   var margin = numberToInt(around.et_1 * 0.5);
   if (at.pt_1.rt() <= imul(2, margin))
     return Unit_instance;
-  var x = coerceIn_0(around.dt_1.ot(), at.pt_1.qz_1 + margin | 0, at.pt_1.rz_1 - margin | 0);
-  if (abs(x - at.qt_1 | 0) < around.et_1 || around.b1a(at.pt_1, x) <= 0)
+  var x = coerceIn_0(around.dt_1.ot(), at.pt_1.pz_1 + margin | 0, at.pt_1.qz_1 - margin | 0);
+  if (abs(x - at.qt_1 | 0) < around.et_1 || around.t19(at.pt_1, x) <= 0)
     return Unit_instance;
   $receiver.e1(to(PetWishes$addWayToUser$lambda(x, at, around), 6.0));
 }
 function addMeetings($this, $receiver, at, around, feels, now) {
-  var here = around.c1a(at.pt_1);
-  var again = $this.ky_1.equals(PetAction_MEET_getInstance()) ? 0.15 : 1.0;
-  var open = feels.equals(PetMood_GRUMPY_getInstance()) || feels.equals(PetMood_SLEEPY_getInstance()) || $this.gy_1.sx_1 ? 0.2 : 1.0;
+  var here = around.u19(at.pt_1);
+  var again = $this.jy_1.equals(PetAction_MEET_getInstance()) ? 0.15 : 1.0;
+  var open = feels.equals(PetMood_GRUMPY_getInstance()) || feels.equals(PetMood_SLEEPY_getInstance()) || $this.fy_1.sx_1 ? 0.2 : 1.0;
   var _iterator__ex2g4s = around.it_1.i1();
   $l$loop_0: while (_iterator__ex2g4s.j1()) {
     var other = _iterator__ex2g4s.k1();
-    if (here.y1(other) || !(other.j13_1 == null) || $this.gy_1.j17(other, now))
+    if (here.y1(other) || !(other.x12_1 == null) || $this.fy_1.z16(other, now))
       continue $l$loop_0;
     if (!isInCall($this, other, at, around))
       continue $l$loop_0;
-    $receiver.e1(to(PetWishes$addMeetings$lambda(other), 3.0 * now.g14_1 * open * again));
+    $receiver.e1(to(PetWishes$addMeetings$lambda(other), 3.0 * now.w13_1 * open * again));
   }
   var _iterator__ex2g4s_0 = here.i1();
   $l$loop_3: while (_iterator__ex2g4s_0.j1()) {
     var other_0 = _iterator__ex2g4s_0.k1();
-    if ($this.gy_1.j17(other_0, now)) {
+    if ($this.fy_1.z16(other_0, now)) {
       if (at.pt_1.rt() > around.et_1 * 1.6) {
         $receiver.e1(to(PetWishes$addMeetings$lambda_0($this, other_0, at, around), 3.0));
       }
       continue $l$loop_3;
     }
-    if (!(other_0.j13_1 == null))
+    if (!(other_0.x12_1 == null))
       continue $l$loop_3;
-    var tmp0_elvis_lhs = $this.i14(other_0, at, around);
+    var tmp0_elvis_lhs = $this.y13(other_0, at, around);
     var tmp;
     if (tmp0_elvis_lhs == null) {
       continue $l$loop_3;
@@ -9793,14 +9846,14 @@ function addMeetings($this, $receiver, at, around, feels, now) {
       tmp = tmp0_elvis_lhs;
     }
     var to_0 = tmp;
-    $receiver.e1(to(PetWishes$addMeetings$lambda_1(to_0, other_0), 6.0 * now.g14_1 * open * again));
+    $receiver.e1(to(PetWishes$addMeetings$lambda_1(to_0, other_0), 6.0 * now.w13_1 * open * again));
   }
 }
 function isInCall($this, other, at, around) {
-  var across = abs(other.g13_1 - at.qt_1 | 0) / around.et_1;
+  var across = abs(other.u12_1 - at.qt_1 | 0) / around.et_1;
   var tmp;
   if (0.8 <= across ? across <= 5.0 : false) {
-    var tmp_0 = abs(other.h13_1 - at.pt_1.sz_1 | 0) / around.et_1;
+    var tmp_0 = abs(other.v12_1 - at.pt_1.rz_1 | 0) / around.et_1;
     // Inline function 'kotlin.comparisons.minOf' call
     var b = 1.2 * across;
     tmp = tmp_0 < Math.min(1.8, b);
@@ -9819,7 +9872,7 @@ function farFrom($this, other, at, around) {
     do {
       var index = inductionVariable;
       inductionVariable = inductionVariable + 1 | 0;
-      var tmp$ret$4 = $this.m13(at.pt_1, around);
+      var tmp$ret$4 = $this.b13(at.pt_1, around);
       list.e1(tmp$ret$4);
     }
      while (inductionVariable < 6);
@@ -9835,10 +9888,10 @@ function farFrom($this, other, at, around) {
       break $l$block;
     }
     var it = maxElem;
-    var maxValue = abs(it.qt_1 - other.g13_1 | 0);
+    var maxValue = abs(it.qt_1 - other.u12_1 | 0);
     do {
       var e = iterator.k1();
-      var v = abs(e.qt_1 - other.g13_1 | 0);
+      var v = abs(e.qt_1 - other.u12_1 | 0);
       if (compareTo(maxValue, v) < 0) {
         maxElem = e;
         maxValue = v;
@@ -9850,7 +9903,7 @@ function farFrom($this, other, at, around) {
   return tmp$ret$5;
 }
 function hasRoom($this, ledge, around) {
-  return around.c1a(ledge).r1() || ledge.rt() > around.et_1 * 1.6;
+  return around.u19(ledge).r1() || ledge.rt() > around.et_1 * 1.6;
 }
 function walkFrom($this, at, around) {
   // Inline function 'kotlin.collections.List' call
@@ -9862,7 +9915,7 @@ function walkFrom($this, at, around) {
     do {
       var index = inductionVariable;
       inductionVariable = inductionVariable + 1 | 0;
-      var tmp$ret$4 = $this.m13(at.pt_1, around);
+      var tmp$ret$4 = $this.b13(at.pt_1, around);
       list.e1(tmp$ret$4);
     }
      while (inductionVariable < 6);
@@ -9878,10 +9931,10 @@ function walkFrom($this, at, around) {
       break $l$block;
     }
     var it = maxElem;
-    var maxValue = abs(it.qt_1 - at.qt_1 | 0) * $this.hy_1.ue();
+    var maxValue = abs(it.qt_1 - at.qt_1 | 0) * $this.gy_1.ue();
     do {
       var e = iterator.k1();
-      var v = abs(e.qt_1 - at.qt_1 | 0) * $this.hy_1.ue();
+      var v = abs(e.qt_1 - at.qt_1 | 0) * $this.gy_1.ue();
       if (compareTo(maxValue, v) < 0) {
         maxElem = e;
         maxValue = v;
@@ -9893,20 +9946,20 @@ function walkFrom($this, at, around) {
   return tmp$ret$5;
 }
 function PetWishes$next$rest$lambda($action, this$0, $seconds) {
-  return () => new Rest($action, numberToLong(this$0.hy_1.te($seconds.m2(), $seconds.k2()) * 1000));
+  return () => new Rest($action, numberToLong(this$0.gy_1.te($seconds.m2(), $seconds.k2()) * 1000));
 }
 function next$rest(this$0, $this_buildList, action, weight, seconds) {
-  var again = action.equals(this$0.ky_1) ? 0.15 : 1.0;
+  var again = action.equals(this$0.jy_1) ? 0.15 : 1.0;
   $this_buildList.e1(to(PetWishes$next$rest$lambda(action, this$0, seconds), weight * again));
 }
 function PetWishes$next$lambda() {
   return new Rest(PetAction_SLEEP_getInstance(), 40000n);
 }
 function PetWishes$next$lambda_0(this$0) {
-  return () => new Beg(this$0.gy_1.nx_1.b11());
+  return () => new Beg(this$0.fy_1.nx_1.j19());
 }
 function PetWishes$addMoves$lambda(this$0) {
-  return () => new Rest(PetAction_DANGLE_getInstance(), this$0.hy_1.qe(4000n, 8000n));
+  return () => new Rest(PetAction_DANGLE_getInstance(), this$0.gy_1.qe(4000n, 8000n));
 }
 function PetWishes$addMoves$lambda_0() {
   return Duck_instance;
@@ -9929,12 +9982,12 @@ function PetWishes$addMoves$lambda_3(this$0, $reachable, $around, $at, $now) {
       var item = _iterator__ex2g4s.k1();
       var spot = item.rd();
       var distance = item.sd();
-      var tmp0_elvis_lhs = this$0.gy_1.qx_1.a3().w16_1.d3(this$0.gy_1.l17($around.ct_1, spot.pt_1.pz_1));
+      var tmp0_elvis_lhs = this$0.fy_1.qx_1.a3().m16_1.d3(this$0.fy_1.b17($around.ct_1, spot.pt_1.oz_1));
       var liked = tmp0_elvis_lhs == null ? 0 : tmp0_elvis_lhs;
-      var narrow = spot.pt_1.pz_1.equals(LedgeKind_ICON_getInstance()) ? this$0.iy_1.iv_1 : 1.0;
-      var higher = spot.pt_1.sz_1 < $at.pt_1.sz_1 ? 0.4 + 1.2 * $now.f14_1 : 1.0;
-      var tmp_0 = 3 * $now.g14_1;
-      var tmp0 = $around.c1a(spot.pt_1);
+      var narrow = spot.pt_1.oz_1.equals(LedgeKind_ICON_getInstance()) ? this$0.hy_1.iv_1 : 1.0;
+      var higher = spot.pt_1.rz_1 < $at.pt_1.rz_1 ? 0.4 + 1.2 * $now.v13_1 : 1.0;
+      var tmp_0 = 3 * $now.w13_1;
+      var tmp0 = $around.u19(spot.pt_1);
       var tmp$ret$3;
       $l$block: {
         // Inline function 'kotlin.collections.count' call
@@ -9952,7 +10005,7 @@ function PetWishes$addMoves$lambda_3(this$0, $reachable, $around, $at, $now) {
         var _iterator__ex2g4s_0 = tmp0.i1();
         while (_iterator__ex2g4s_0.j1()) {
           var element = _iterator__ex2g4s_0.k1();
-          if (!this$0.gy_1.j17(element, $now)) {
+          if (!this$0.fy_1.z16(element, $now)) {
             count = count + 1 | 0;
             checkCountOverflow(count);
           }
@@ -9963,7 +10016,7 @@ function PetWishes$addMoves$lambda_3(this$0, $reachable, $around, $at, $now) {
       var tmp$ret$2 = to(spot, (1 + liked * 0.1) * narrow * higher * friends / (0.5 + distance));
       destination.e1(tmp$ret$2);
     }
-    return new Go(tmp, this$0.gy_1.c17(destination));
+    return new Go(tmp, this$0.fy_1.s16(destination));
   };
 }
 function PetWishes$addWayToUser$lambda($x, $at, $around) {
@@ -9980,7 +10033,7 @@ function PetWishes$addMeetings$lambda_1($to, $other) {
 }
 function reaches(_this__u8e3s4, screen, right) {
   _init_properties_PetWishes_kt__1nlleq();
-  return right ? _this__u8e3s4.rz_1 >= (screen.mt_1 - 2 | 0) : _this__u8e3s4.qz_1 <= (screen.kt_1 + 2 | 0);
+  return right ? _this__u8e3s4.qz_1 >= (screen.mt_1 - 2 | 0) : _this__u8e3s4.pz_1 <= (screen.kt_1 + 2 | 0);
 }
 var properties_initialized_PetWishes_kt_hvcmh0;
 function _init_properties_PetWishes_kt__1nlleq() {
@@ -10026,29 +10079,29 @@ function crouch(_this__u8e3s4, time, jump) {
   var wiggle = wave(time, 0.24) * ease((time - 0.12) / 0.15) * ease((0.52 - time) / 0.1);
   var low = ease(time / 0.3);
   var ready = ease((time - 0.46) / 0.14);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.12 * low + 0.025 * ready);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.03 * low - 0.015 * ready);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 5.0 * low);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), 6.0 * low);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 3.0 * wiggle);
-  _this__u8e3s4.i1a(Bend_SWAY_getInstance(), 9.0 * wiggle);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 12.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -jump.e18(0.0) * 0.35);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -10.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.05);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.05);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), -14.0);
-  _this__u8e3s4.i1a(Bend_TAIL_CURL_getInstance(), 4.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 12.0 * wiggle);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.12 * low + 0.025 * ready);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.03 * low - 0.015 * ready);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 5.0 * low);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), 6.0 * low);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 3.0 * wiggle);
+  _this__u8e3s4.a1a(Bend_SWAY_getInstance(), 9.0 * wiggle);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 12.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -jump.v17(0.0) * 0.35);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -10.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.05);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.05);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), -14.0);
+  _this__u8e3s4.a1a(Bend_TAIL_CURL_getInstance(), 4.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 12.0 * wiggle);
 }
 function leap_0(_this__u8e3s4, time, jump) {
-  var nose = coerceIn(jump.e18(time) * 0.75, -28.0, 62.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -nose * 0.45);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 12.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_TAIL_CURL_getInstance(), 4.0);
+  var nose = coerceIn(jump.v17(time) * 0.75, -28.0, 62.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -nose * 0.45);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 12.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_TAIL_CURL_getInstance(), 4.0);
   if (time < 0.17) {
     pushOff(_this__u8e3s4, time / 0.17, nose);
   } else {
@@ -10058,561 +10111,561 @@ function leap_0(_this__u8e3s4, time, jump) {
 function pushOff(_this__u8e3s4, done, nose) {
   var front = done * done;
   var push = front * done;
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), mix_0(0.145, -0.06, push));
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), mix_0(-0.045, 0.13, push));
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), mix_0(5.0, -nose, ease(done)));
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), mix_0(6.0, -8.0, push));
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 12.0 * (1.0 - done));
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.24 * front);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.2 * front);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.16 * front);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.12 * front);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FOLD_getInstance(), 70.0 * front);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FOLD_getInstance(), 70.0 * front);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.05);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.05);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_FOLD_getInstance(), 40.0 * front);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_FOLD_getInstance(), 40.0 * front);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), mix_0(-14.0, -34.0, push));
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), mix_0(0.145, -0.06, push));
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), mix_0(-0.045, 0.13, push));
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), mix_0(5.0, -nose, ease(done)));
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), mix_0(6.0, -8.0, push));
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 12.0 * (1.0 - done));
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.24 * front);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.2 * front);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.16 * front);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.12 * front);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FOLD_getInstance(), 70.0 * front);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FOLD_getInstance(), 70.0 * front);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.05);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.05);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_FOLD_getInstance(), 40.0 * front);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_FOLD_getInstance(), 40.0 * front);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), mix_0(-14.0, -34.0, push));
 }
 function fly(_this__u8e3s4, flown, jump, nose) {
-  var left = jump.h16_1 - flown;
-  var tucked = ease(flown / (jump.h16_1 * 0.45));
-  var reaching = ease(1.6 - left / (jump.h16_1 * 0.3));
+  var left = jump.x15_1 - flown;
+  var tucked = ease(flown / (jump.x15_1 * 0.45));
+  var reaching = ease(1.6 - left / (jump.x15_1 * 0.3));
   var down = ease(1.0 - left / 0.12);
-  _this__u8e3s4.i1a(Bend_LOOSE_getInstance(), ease(flown / 0.08) * (1.0 - down));
+  _this__u8e3s4.a1a(Bend_LOOSE_getInstance(), ease(flown / 0.08) * (1.0 - down));
   var tmp = Bend_SHADOW_getInstance();
   // Inline function 'kotlin.comparisons.maxOf' call
   var a = 1.0 - ease(flown / 0.1);
   var tmp$ret$0 = Math.max(a, down);
-  _this__u8e3s4.i1a(tmp, tmp$ret$0);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), -0.06 * (1.0 - tucked));
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.13 * (1.0 - tucked));
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -nose - 6.0 * tucked * (1.0 - reaching));
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), mix_0(-8.0, 16.0, tucked) * (1.0 - 0.7 * reaching));
-  _this__u8e3s4.i1a(Bend_FRONT_HANG_getInstance(), mix_0(mix_0(-0.1, -0.14, tucked), -0.27, reaching));
-  _this__u8e3s4.i1a(Bend_FRONT_REACH_getInstance(), mix_0(mix_0(0.2, 0.07, tucked), 0.12, reaching));
-  _this__u8e3s4.i1a(Bend_HIND_HANG_getInstance(), mix_0(mix_0(-0.34, -0.17, tucked), -0.18, reaching));
-  _this__u8e3s4.i1a(Bend_HIND_REACH_getInstance(), mix_0(mix_0(-0.22, 0.02, tucked), 0.05, reaching));
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.24 * (1.0 - tucked));
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.2 * (1.0 - tucked));
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), mix_0(0.16, 0.05, tucked));
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), mix_0(0.12, 0.01, tucked));
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.05);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.08);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_UP_getInstance(), 0.13 * tucked);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_UP_getInstance(), 0.11 * tucked);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), mix_0(-34.0, 24.0, ease(flown / jump.h16_1)));
+  _this__u8e3s4.a1a(tmp, tmp$ret$0);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), -0.06 * (1.0 - tucked));
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.13 * (1.0 - tucked));
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -nose - 6.0 * tucked * (1.0 - reaching));
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), mix_0(-8.0, 16.0, tucked) * (1.0 - 0.7 * reaching));
+  _this__u8e3s4.a1a(Bend_FRONT_HANG_getInstance(), mix_0(mix_0(-0.1, -0.14, tucked), -0.27, reaching));
+  _this__u8e3s4.a1a(Bend_FRONT_REACH_getInstance(), mix_0(mix_0(0.2, 0.07, tucked), 0.12, reaching));
+  _this__u8e3s4.a1a(Bend_HIND_HANG_getInstance(), mix_0(mix_0(-0.34, -0.17, tucked), -0.18, reaching));
+  _this__u8e3s4.a1a(Bend_HIND_REACH_getInstance(), mix_0(mix_0(-0.22, 0.02, tucked), 0.05, reaching));
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.24 * (1.0 - tucked));
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.2 * (1.0 - tucked));
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), mix_0(0.16, 0.05, tucked));
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), mix_0(0.12, 0.01, tucked));
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.05);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.08);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_UP_getInstance(), 0.13 * tucked);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_UP_getInstance(), 0.11 * tucked);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), mix_0(-34.0, 24.0, ease(flown / jump.x15_1)));
 }
 function fall(_this__u8e3s4, time, length) {
   var paddle = wave(time, 0.3);
   var ready = ease(1.0 - (length - time) / 0.2);
-  _this__u8e3s4.i1a(Bend_SHADOW_getInstance(), 0.0);
-  _this__u8e3s4.i1a(Bend_LOOSE_getInstance(), 1.0);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), mix_0(-14.0 + 6.0 * paddle, 4.0, ready));
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), 10.0 * (1.0 - ready));
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 16.0);
-  _this__u8e3s4.i1a(Bend_ARMS_OUT_getInstance(), mix_0(34.0, 6.0, ready));
-  _this__u8e3s4.i1a(Bend_LEGS_OUT_getInstance(), mix_0(24.0, 4.0, ready));
-  _this__u8e3s4.i1a(Bend_FRONT_HANG_getInstance(), mix_0(-0.17, -0.27, ready));
-  _this__u8e3s4.i1a(Bend_FRONT_REACH_getInstance(), mix_0(0.18 + 0.06 * paddle, 0.04, ready));
-  _this__u8e3s4.i1a(Bend_HIND_HANG_getInstance(), mix_0(-0.2, -0.28, ready));
-  _this__u8e3s4.i1a(Bend_HIND_REACH_getInstance(), mix_0(-0.12 + 0.06 * paddle, -0.02, ready));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 20.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.25);
-  _this__u8e3s4.i1a(Bend_BROW_getInstance(), -10.0);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.0);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.6 * (1.0 - ready));
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), 24.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 18.0 * paddle);
+  _this__u8e3s4.a1a(Bend_SHADOW_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_LOOSE_getInstance(), 1.0);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), mix_0(-14.0 + 6.0 * paddle, 4.0, ready));
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), 10.0 * (1.0 - ready));
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 16.0);
+  _this__u8e3s4.a1a(Bend_ARMS_OUT_getInstance(), mix_0(34.0, 6.0, ready));
+  _this__u8e3s4.a1a(Bend_LEGS_OUT_getInstance(), mix_0(24.0, 4.0, ready));
+  _this__u8e3s4.a1a(Bend_FRONT_HANG_getInstance(), mix_0(-0.17, -0.27, ready));
+  _this__u8e3s4.a1a(Bend_FRONT_REACH_getInstance(), mix_0(0.18 + 0.06 * paddle, 0.04, ready));
+  _this__u8e3s4.a1a(Bend_HIND_HANG_getInstance(), mix_0(-0.2, -0.28, ready));
+  _this__u8e3s4.a1a(Bend_HIND_REACH_getInstance(), mix_0(-0.12 + 0.06 * paddle, -0.02, ready));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 20.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.25);
+  _this__u8e3s4.a1a(Bend_BROW_getInstance(), -10.0);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.0);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.6 * (1.0 - ready));
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), 24.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 18.0 * paddle);
 }
 function land(_this__u8e3s4, time, move) {
-  var done = time / move.t1a_1;
-  var hard = move.o1a_1.j16_1;
-  var first = move.k1a_1.ws_1.nv_1 > 0.0 ? 1.0 : 0.35;
+  var done = time / move.l1a_1;
+  var hard = move.g1a_1.z15_1;
+  var first = move.c1a_1.ws_1.nv_1 > 0.0 ? 1.0 : 0.35;
   var hind = (1.0 - ease(done / 0.32)) * first;
   var give = ease(done / 0.28) * (1.0 - ease((done - 0.28) / 0.72));
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), (0.05 + 0.1 * hard) * give);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.04 * give);
-  _this__u8e3s4.i1a(Bend_SQUASH_getInstance(), 0.03 * hard * give);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 24.0 * hind - 6.0 * hard * give);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), -4.0 * hind + 16.0 * hard * give);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 14.0 * hard * give);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 9.0 * hard * give);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 8.0 * give);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.05);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.01);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.05);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.08);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_UP_getInstance(), 0.13 * hind);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_UP_getInstance(), 0.11 * hind);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), 22.0 * hind - 6.0 * give);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), (0.05 + 0.1 * hard) * give);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.04 * give);
+  _this__u8e3s4.a1a(Bend_SQUASH_getInstance(), 0.03 * hard * give);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 24.0 * hind - 6.0 * hard * give);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), -4.0 * hind + 16.0 * hard * give);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 14.0 * hard * give);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 9.0 * hard * give);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 8.0 * give);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.05);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.01);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.05);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.08);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_UP_getInstance(), 0.13 * hind);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_UP_getInstance(), 0.11 * hind);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), 22.0 * hind - 6.0 * give);
 }
 function hang(_this__u8e3s4, time) {
   var swing = wave(time, 1.4);
-  _this__u8e3s4.i1a(Bend_SHADOW_getInstance(), 0.0);
-  _this__u8e3s4.i1a(Bend_LOOSE_getInstance(), 1.0);
-  _this__u8e3s4.i1a(Bend_LIFT_getInstance(), -0.2);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -80.0 + 3.0 * swing);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), -4.0);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 78.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 14.0 + 8.0 * wave(time, 2.1));
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 20.0 * wave(time, 2.8));
-  _this__u8e3s4.i1a(Bend_ARMS_OUT_getInstance(), 32.0);
-  _this__u8e3s4.i1a(Bend_FRONT_HANG_getInstance(), 0.28);
-  _this__u8e3s4.i1a(Bend_FRONT_REACH_getInstance(), 0.05);
-  _this__u8e3s4.i1a(Bend_HIND_HANG_getInstance(), -0.24);
-  _this__u8e3s4.i1a(Bend_HIND_REACH_getInstance(), 0.07 * swing);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.2);
-  _this__u8e3s4.i1a(Bend_BROW_getInstance(), -12.0);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.0);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -6.0);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), -30.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 16.0 * swing);
+  _this__u8e3s4.a1a(Bend_SHADOW_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_LOOSE_getInstance(), 1.0);
+  _this__u8e3s4.a1a(Bend_LIFT_getInstance(), -0.2);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -80.0 + 3.0 * swing);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), -4.0);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 78.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 14.0 + 8.0 * wave(time, 2.1));
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 20.0 * wave(time, 2.8));
+  _this__u8e3s4.a1a(Bend_ARMS_OUT_getInstance(), 32.0);
+  _this__u8e3s4.a1a(Bend_FRONT_HANG_getInstance(), 0.28);
+  _this__u8e3s4.a1a(Bend_FRONT_REACH_getInstance(), 0.05);
+  _this__u8e3s4.a1a(Bend_HIND_HANG_getInstance(), -0.24);
+  _this__u8e3s4.a1a(Bend_HIND_REACH_getInstance(), 0.07 * swing);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.2);
+  _this__u8e3s4.a1a(Bend_BROW_getInstance(), -12.0);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.0);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -6.0);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), -30.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 16.0 * swing);
 }
 function peek(_this__u8e3s4, time) {
-  _this__u8e3s4.i1a(Bend_SHADOW_getInstance(), 0.0);
-  _this__u8e3s4.i1a(Bend_LOOSE_getInstance(), 1.0);
-  _this__u8e3s4.i1a(Bend_LIFT_getInstance(), -0.08);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.25);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -66.0);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), -6.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 2.0);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 30.0 * wave(time, 2.6));
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 8.0 * wave(time, 3.7));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -10.0 + 8.0 * wave(time, 1.1));
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.15);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_GAZE_getInstance(), 14.0 * wave(time + 0.3, 2.6));
-  _this__u8e3s4.i1a(Bend_FRONT_HANG_getInstance(), -0.02);
-  _this__u8e3s4.i1a(Bend_FRONT_REACH_getInstance(), 0.23);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 12.0 * wave(time, 0.9));
+  _this__u8e3s4.a1a(Bend_SHADOW_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_LOOSE_getInstance(), 1.0);
+  _this__u8e3s4.a1a(Bend_LIFT_getInstance(), -0.08);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.25);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -66.0);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), -6.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 2.0);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 30.0 * wave(time, 2.6));
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 8.0 * wave(time, 3.7));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -10.0 + 8.0 * wave(time, 1.1));
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.15);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_GAZE_getInstance(), 14.0 * wave(time + 0.3, 2.6));
+  _this__u8e3s4.a1a(Bend_FRONT_HANG_getInstance(), -0.02);
+  _this__u8e3s4.a1a(Bend_FRONT_REACH_getInstance(), 0.23);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 12.0 * wave(time, 0.9));
 }
 function climb(_this__u8e3s4, time, length) {
   var up = ease(time / coerceAtLeast_1(length, 0.1));
   var kick = wave(time, 0.26) * (1.0 - up);
-  _this__u8e3s4.i1a(Bend_LIFT_getInstance(), -0.08 * (1.0 - up));
-  _this__u8e3s4.i1a(Bend_SHADOW_getInstance(), up);
-  _this__u8e3s4.i1a(Bend_LOOSE_getInstance(), 1.0 - up);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -66.0 * (1.0 - up));
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.25 * (1.0 - up));
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.08 * up);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -10.0 * (1.0 - up));
-  _this__u8e3s4.i1a(Bend_FRONT_HANG_getInstance(), -0.02 - 0.22 * up);
-  _this__u8e3s4.i1a(Bend_FRONT_REACH_getInstance(), 0.23 - 0.15 * up);
-  _this__u8e3s4.i1a(Bend_HIND_HANG_getInstance(), -0.18 + 0.05 * kick);
-  _this__u8e3s4.i1a(Bend_HIND_REACH_getInstance(), 0.08 * kick);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 10.0 * (1.0 - up));
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 20.0 * kick);
+  _this__u8e3s4.a1a(Bend_LIFT_getInstance(), -0.08 * (1.0 - up));
+  _this__u8e3s4.a1a(Bend_SHADOW_getInstance(), up);
+  _this__u8e3s4.a1a(Bend_LOOSE_getInstance(), 1.0 - up);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -66.0 * (1.0 - up));
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.25 * (1.0 - up));
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.08 * up);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -10.0 * (1.0 - up));
+  _this__u8e3s4.a1a(Bend_FRONT_HANG_getInstance(), -0.02 - 0.22 * up);
+  _this__u8e3s4.a1a(Bend_FRONT_REACH_getInstance(), 0.23 - 0.15 * up);
+  _this__u8e3s4.a1a(Bend_HIND_HANG_getInstance(), -0.18 + 0.05 * kick);
+  _this__u8e3s4.a1a(Bend_HIND_REACH_getInstance(), 0.08 * kick);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 10.0 * (1.0 - up));
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 20.0 * kick);
 }
 function held(_this__u8e3s4, time) {
   var swing = wave(time, 1.5);
-  _this__u8e3s4.i1a(Bend_LIFT_getInstance(), -0.07);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.06);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.12);
-  _this__u8e3s4.i1a(Bend_SHADOW_getInstance(), 0.0);
-  _this__u8e3s4.i1a(Bend_LOOSE_getInstance(), 1.0);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -62.0 + 3.0 * swing);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), -8.0);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 20.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 4.0);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 5.0 * swing);
-  _this__u8e3s4.i1a(Bend_FRONT_HANG_getInstance(), -0.22);
-  _this__u8e3s4.i1a(Bend_FRONT_REACH_getInstance(), 0.15 + 0.02 * swing);
-  _this__u8e3s4.i1a(Bend_HIND_HANG_getInstance(), -0.2);
-  _this__u8e3s4.i1a(Bend_HIND_REACH_getInstance(), 0.16 - 0.03 * swing);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.15);
-  _this__u8e3s4.i1a(Bend_BROW_getInstance(), -12.0);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 0.9);
-  _this__u8e3s4.i1a(Bend_GAZE_getInstance(), 10.0 * wave(time, 2.3));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 10.0);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), -20.0);
-  _this__u8e3s4.i1a(Bend_TAIL_CURL_getInstance(), 10.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 10.0 * swing);
+  _this__u8e3s4.a1a(Bend_LIFT_getInstance(), -0.07);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.06);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.12);
+  _this__u8e3s4.a1a(Bend_SHADOW_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_LOOSE_getInstance(), 1.0);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -62.0 + 3.0 * swing);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), -8.0);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 20.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 4.0);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 5.0 * swing);
+  _this__u8e3s4.a1a(Bend_FRONT_HANG_getInstance(), -0.22);
+  _this__u8e3s4.a1a(Bend_FRONT_REACH_getInstance(), 0.15 + 0.02 * swing);
+  _this__u8e3s4.a1a(Bend_HIND_HANG_getInstance(), -0.2);
+  _this__u8e3s4.a1a(Bend_HIND_REACH_getInstance(), 0.16 - 0.03 * swing);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.15);
+  _this__u8e3s4.a1a(Bend_BROW_getInstance(), -12.0);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 0.9);
+  _this__u8e3s4.a1a(Bend_GAZE_getInstance(), 10.0 * wave(time, 2.3));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 10.0);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), -20.0);
+  _this__u8e3s4.a1a(Bend_TAIL_CURL_getInstance(), 10.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 10.0 * swing);
 }
 function leanOnFriend(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.6, 0.45);
+  var on = move.q1a(time, 0.6, 0.45);
   var breath = wave(time, 3.1);
   settle_0(_this__u8e3s4, move, time, 1.6);
-  var small = coerceIn(move.s1a_1.x12_1, 0.7, 1.4);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), (9.0 * small + 0.8 * breath) * on);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), 7.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 6.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), (19.0 + 2.0 * breath) * on);
+  var small = coerceIn(move.k1a_1.l12_1, 0.7, 1.4);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), (9.0 * small + 0.8 * breath) * on);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), 7.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 6.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), (19.0 + 2.0 * breath) * on);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + (move.s1a_1.x12_1 < 1.0 ? 9.0 : -3.0) * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + (move.k1a_1.l12_1 < 1.0 ? 9.0 : -3.0) * on);
   var _index_0__fvwizt_0 = Bend_NECK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + 4.0 * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 9.0 * on);
-  enjoyIt(_this__u8e3s4, on, 0.35 * pushes(move, time, 2.3 * move.w1a_1));
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + 4.0 * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 9.0 * on);
+  enjoyIt(_this__u8e3s4, on, 0.35 * pushes(move, time, 2.3 * move.o1a_1));
 }
 function lookAtUser(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.4, 0.4);
-  var turn = 0.5 * move.t1a_1;
-  var side = (1.0 - 2.0 * ease((time - turn) / 0.25)) * (move.v1a_1 > 0.0 ? 1.0 : -1.0);
+  var on = move.q1a(time, 0.4, 0.4);
+  var turn = 0.5 * move.l1a_1;
+  var side = (1.0 - 2.0 * ease((time - turn) / 0.25)) * (move.n1a_1 > 0.0 ? 1.0 : -1.0);
   settle_0(_this__u8e3s4, move, time, 0.7);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), -0.8 * move.s1a_1.t16().p16_1 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 23.0 * side * on);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 3.0 * side * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), -0.8 * move.k1a_1.j16().f16_1 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 23.0 * side * on);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 3.0 * side * on);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 5.0 * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -12.0 * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.17);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.12);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.4 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 5.0 * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -12.0 * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.17);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.12);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.4 * on);
 }
 function sitBackToBack(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.6, 0.45);
-  var peek = move.s1a_1.t12_1 ? during(time, 1.1, 2.3, 0.35) : during(time, 1.7, 3.0, 0.35);
+  var on = move.q1a(time, 0.6, 0.45);
+  var peek = move.k1a_1.h12_1 ? during(time, 1.1, 2.3, 0.35) : during(time, 1.7, 3.0, 0.35);
   var both = during(time, 1.95, 2.4, 0.2);
   settle_0(_this__u8e3s4, move, time, 1.4);
   var _index_0__fvwizt = Bend_BODY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 5.0 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 5.0 * on);
   var _index_0__fvwizt_0 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) - 8.0 * on * (1.0 - peek));
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 8.0 * wave(time, 3.0) * on * (1.0 - peek) + 62.0 * peek);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), 20.0 * peek);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 6.0 * on * (1.0 - peek) - 6.0 * peek);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 6.0 * on - 14.0 * peek);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) - 8.0 * on * (1.0 - peek));
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 8.0 * wave(time, 3.0) * on * (1.0 - peek) + 62.0 * peek);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), 20.0 * peek);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 6.0 * on * (1.0 - peek) - 6.0 * peek);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 6.0 * on - 14.0 * peek);
   enjoyIt(_this__u8e3s4, on, 0.1 + 0.9 * peek - 0.8 * both);
 }
 function restChin(_this__u8e3s4, move, time) {
-  if (!move.s1a_1.t12_1)
+  if (!move.k1a_1.h12_1)
     return melt(_this__u8e3s4, move, time);
-  var on = move.y1a(time, 0.8, 0.6);
+  var on = move.q1a(time, 0.8, 0.6);
   var breath = wave(time, 3.0);
   attend_0(_this__u8e3s4, move, time, 0.5);
-  var back = 0.62 * move.s1a_1.w12_1.ov_1;
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 + 0.4 * get_lowest(move) * on);
-  reach(_this__u8e3s4, move, on, new PetWay(move.j1a_1.fv_1.nv_1, back + 0.4 * get_lowest(move)));
+  var back = 0.62 * move.k1a_1.k12_1.ov_1;
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 + 0.4 * get_lowest(move) * on);
+  reach(_this__u8e3s4, move, on, new PetWay(move.b1a_1.fv_1.nv_1, back + 0.4 * get_lowest(move)));
   var _index_0__fvwizt = Bend_SHIFT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 0.03 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 0.03 * on);
   var _index_0__fvwizt_0 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + (3.0 * on + 1.2 * breath));
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 10.0 * move.v1a_1 * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 13.0 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + (3.0 * on + 1.2 * breath));
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 10.0 * move.n1a_1 * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 13.0 * on);
   enjoyIt(_this__u8e3s4, on, 0.3 * pushes(move, time, 2.6));
 }
 function melt(_this__u8e3s4, move, time) {
   sinkDown(_this__u8e3s4, move, time);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 0.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), (move.q1a_1 ? 9.0 : 14.0) * ease(time / 0.7) + 1.5 * wave(time, 3.0));
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), (move.i1a_1 ? 9.0 : 14.0) * ease(time / 0.7) + 1.5 * wave(time, 3.0));
 }
 function kneadFriend(_this__u8e3s4, move, time) {
-  if (!move.s1a_1.t12_1)
+  if (!move.k1a_1.h12_1)
     return melt(_this__u8e3s4, move, time);
-  var on = move.y1a(time, 0.6, 0.5);
-  var beat = wave(time, 0.98 * move.w1a_1) * on;
-  var back = coerceIn(0.5 * move.s1a_1.w12_1.ov_1, 0.14, 0.4);
+  var on = move.q1a(time, 0.6, 0.5);
+  var beat = wave(time, 0.98 * move.o1a_1) * on;
+  var back = coerceIn(0.5 * move.k1a_1.k12_1.ov_1, 0.14, 0.4);
   attend_0(_this__u8e3s4, move, time, 0.8);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.05 * on);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -16.0 * on);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 14.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 11.0 * on + 2.5 * wave(time, 0.49 * move.w1a_1) * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 6.0 * beat);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 2.0 * beat);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), (back + 0.05 * coerceAtLeast_1(beat, 0.0)) * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), (back + 0.05 * coerceAtLeast_1(-beat, 0.0)) * on);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), (0.19 + 0.03 * beat) * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), (0.19 - 0.03 * beat) * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 9.0 * on);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.05 * on);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -16.0 * on);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 14.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 11.0 * on + 2.5 * wave(time, 0.49 * move.o1a_1) * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 6.0 * beat);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 2.0 * beat);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), (back + 0.05 * coerceAtLeast_1(beat, 0.0)) * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), (back + 0.05 * coerceAtLeast_1(-beat, 0.0)) * on);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), (0.19 + 0.03 * beat) * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), (0.19 - 0.03 * beat) * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 9.0 * on);
   enjoyIt(_this__u8e3s4, on, 0.3 * pushes(move, time, 2.2));
 }
 function sniffSleeper(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.6, 0.5);
+  var on = move.q1a(time, 0.6, 0.5);
   attend_0(_this__u8e3s4, move, time, 0.4);
   bendDown(_this__u8e3s4, move, on);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 2.5 * wave(time, 0.26) * during(time, 0.7, move.t1a_1 - 0.6));
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 8.0 * move.v1a_1 * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -13.0 * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.14);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 2.5 * wave(time, 0.26) * during(time, 0.7, move.l1a_1 - 0.6));
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 8.0 * move.n1a_1 * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -13.0 * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.14);
 }
 function kissGoodnight(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.6, 0.55);
+  var on = move.q1a(time, 0.6, 0.55);
   var beat = (time - 0.7) / 0.62 % 1.0;
-  var busy = during(time, 0.7, move.t1a_1 - 0.6, 0.15);
+  var busy = during(time, 0.7, move.l1a_1 - 0.6, 0.15);
   var stroke = (ease(beat / 0.6) - ease((beat - 0.6) / 0.4)) * busy;
   attend_0(_this__u8e3s4, move, time, 0.6);
   bendDown(_this__u8e3s4, move, on);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + (6.0 * on - 15.0 * stroke));
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 9.0 * move.v1a_1 * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 8.0 * on);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.3 * busy);
-  _this__u8e3s4.i1a(Bend_TONGUE_getInstance(), busy * ease(beat / 0.15) * ease((0.78 - beat) / 0.15));
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + (6.0 * on - 15.0 * stroke));
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 9.0 * move.n1a_1 * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 8.0 * on);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.3 * busy);
+  _this__u8e3s4.a1a(Bend_TONGUE_getInstance(), busy * ease(beat / 0.15) * ease((0.78 - beat) / 0.15));
   enjoyIt(_this__u8e3s4, on, 0.25);
 }
 function bendDown(_this__u8e3s4, move, amount) {
-  return reach(_this__u8e3s4, move, amount, new PetWay(move.j1a_1.fv_1.nv_1, coerceIn(0.5 * move.s1a_1.w12_1.ov_1, 0.16, 0.5)));
+  return reach(_this__u8e3s4, move, amount, new PetWay(move.b1a_1.fv_1.nv_1, coerceIn(0.5 * move.k1a_1.k12_1.ov_1, 0.16, 0.5)));
 }
 function wakeFriend(_this__u8e3s4, move, time) {
   var on = during(time, 0.2, 1.9, 0.35);
   var push = bump((time - 0.6) / 0.42) + bump((time - 1.15) / 0.42);
-  var after = during(time, 1.9, move.t1a_1 + 0.3);
+  var after = during(time, 1.9, move.l1a_1 + 0.3);
   attend_0(_this__u8e3s4, move, time);
   bendDown(_this__u8e3s4, move, 0.6 * on);
-  rightPawTo(_this__u8e3s4, new PetWay(0.38 + 0.1 * push, coerceIn(0.36 * move.s1a_1.w12_1.ov_1, 0.1, 0.34)), on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 7.0 * move.v1a_1 * on - 17.0 * move.v1a_1 * after);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -12.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.15);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.6 * after);
+  rightPawTo(_this__u8e3s4, new PetWay(0.38 + 0.1 * push, coerceIn(0.36 * move.k1a_1.k12_1.ov_1, 0.1, 0.34)), on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 7.0 * move.n1a_1 * on - 17.0 * move.n1a_1 * after);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -12.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.15);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.6 * after);
 }
 function wakeUp(_this__u8e3s4, move, time) {
   var up = time - 1.9;
   var stands = ease((up - 0.75) / 0.5);
-  var before = move.r1a_1;
-  before.a1b();
+  var before = move.j1a_1;
+  before.s1a();
   lieAwake(before, move);
-  before.i1a(Bend_NECK_getInstance(), 14.0);
-  before.i1a(Bend_HEAD_getInstance(), 3.0 - 0.8 * move.x1a_1);
-  before.i1a(Bend_EYES_getInstance(), 0.6 * ease(up / 0.4));
-  before.i1a(Bend_EARS_getInstance(), 6.0);
+  before.a1a(Bend_NECK_getInstance(), 14.0);
+  before.a1a(Bend_HEAD_getInstance(), 3.0 - 0.8 * move.p1a_1);
+  before.a1a(Bend_EYES_getInstance(), 0.6 * ease(up / 0.4));
+  before.a1a(Bend_EARS_getInstance(), 6.0);
   yawn(_this__u8e3s4, move, up - 0.75, 1.35);
   var tmp = Bend_EYES_getInstance();
   // Inline function 'kotlin.comparisons.minOf' call
-  var a = _this__u8e3s4.z1a(Bend_EYES_getInstance());
+  var a = _this__u8e3s4.r1a(Bend_EYES_getInstance());
   var tmp$ret$0 = Math.min(a, 0.85);
-  _this__u8e3s4.i1a(tmp, tmp$ret$0);
-  _this__u8e3s4.b1b(before, _this__u8e3s4, stands);
+  _this__u8e3s4.a1a(tmp, tmp$ret$0);
+  _this__u8e3s4.t1a(before, _this__u8e3s4, stands);
 }
 function nuzzle(_this__u8e3s4, move, time) {
-  var on = move.c1b(time);
-  var seconds = 1.25 * move.w1a_1;
-  var rub = sways(move, time, 2.3 * seconds) * move.v1a_1 * on;
+  var on = move.u1a(time);
+  var seconds = 1.25 * move.o1a_1;
+  var rub = sways(move, time, 2.3 * seconds) * move.n1a_1 * on;
   var push = pushes(move, time, seconds) * on;
   var late = pushes(move, time - 0.09, seconds) * on;
-  var weight = sways(move, time - 0.25, 2.3 * seconds) * move.v1a_1 * on;
-  if (move.q1a_1) {
+  var weight = sways(move, time - 0.25, 2.3 * seconds) * move.n1a_1 * on;
+  if (move.i1a_1) {
     loaf(_this__u8e3s4, time);
   } else {
     standHappily(_this__u8e3s4, move, time, on);
   }
   faceUser(_this__u8e3s4, move, 0.7);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.045 * push);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.045 * push);
   var _index_0__fvwizt = Bend_BODY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 5.0 * push);
-  _this__u8e3s4.i1a(Bend_SWAY_getInstance(), -4.0 * weight);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 5.0 * push);
+  _this__u8e3s4.a1a(Bend_SWAY_getInstance(), -4.0 * weight);
   var _index_0__fvwizt_0 = Bend_NECK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + (5.0 * on - 11.0 * push));
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 11.0 * on - 26.0 * late);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 23.0 * rub);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + (5.0 * on - 11.0 * push));
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 11.0 * on - 26.0 * late);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 23.0 * rub);
   var _index_0__fvwizt_1 = Bend_HEAD_TURN_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) - 16.0 * rub);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 3.5 * weight);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 14.0 * on + 5.0 * late);
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) - 16.0 * rub);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 3.5 * weight);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 14.0 * on + 5.0 * late);
   enjoyIt(_this__u8e3s4, on);
-  if (!move.j1a_1.equals(PetKind_CAT_getInstance()))
+  if (!move.b1a_1.equals(PetKind_CAT_getInstance()))
     return Unit_instance;
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.06 * push * push);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.05 * push * push);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.06 * push * push);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.05 * push * push);
   var _index_0__fvwizt_2 = Bend_TAIL_SWAY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) + 1.6 * wave(time, 0.11) * push);
+  _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) + 1.6 * wave(time, 0.11) * push);
 }
 function kiss(_this__u8e3s4, move, time) {
-  var on = move.c1b(time);
-  var seconds = (move.j1a_1.equals(PetKind_DOG_getInstance()) ? 0.42 : 0.6) * move.w1a_1;
+  var on = move.u1a(time);
+  var seconds = (move.b1a_1.equals(PetKind_DOG_getInstance()) ? 0.42 : 0.6) * move.o1a_1;
   var beat = time % seconds / seconds;
   var licks = ease(1.6 + 2.2 * sways(move, time + 0.4, 7.0 * seconds));
   var stroke = (ease(beat / 0.6) - ease((beat - 0.6) / 0.4)) * on * licks;
   standHappily(_this__u8e3s4, move, time, on);
   faceUser(_this__u8e3s4, move, 0.75);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), (move.q1a_1 ? 0.03 : 0.075) * on);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.05 * on + 0.015 * stroke);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 4.0 * on - 4.0 * stroke);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 16.0 * on - 9.0 * stroke);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 8.0 * on - 26.0 * stroke);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 9.0 * sways(move, time, 2.6) * on);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), (move.i1a_1 ? 0.03 : 0.075) * on);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.05 * on + 0.015 * stroke);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 4.0 * on - 4.0 * stroke);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 16.0 * on - 9.0 * stroke);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 8.0 * on - 26.0 * stroke);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 9.0 * sways(move, time, 2.6) * on);
   var _index_0__fvwizt = Bend_HEAD_TURN_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 7.0 * sways(move, time + 1.0, 3.1) * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 9.0 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 7.0 * sways(move, time + 1.0, 3.1) * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 9.0 * on);
   enjoyIt(_this__u8e3s4, on, mix_0(0.75, 0.25, licks));
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.35 * on * licks);
-  _this__u8e3s4.i1a(Bend_TONGUE_getInstance(), on * licks * ease(beat / 0.15) * ease((0.78 - beat) / 0.15));
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.35 * on * licks);
+  _this__u8e3s4.a1a(Bend_TONGUE_getInstance(), on * licks * ease(beat / 0.15) * ease((0.78 - beat) / 0.15));
 }
 function sniff(_this__u8e3s4, move, time) {
-  var on = move.c1b(time);
-  var knows = ease((time - 0.6 * move.t1a_1) / 0.25);
+  var on = move.u1a(time);
+  var knows = ease((time - 0.6 * move.l1a_1) / 0.25);
   standHappily(_this__u8e3s4, move, time, knows);
   faceUser(_this__u8e3s4, move);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.04 * on);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.04 * on);
   var _index_0__fvwizt = Bend_NECK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 12.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 4.0 * on - 9.0 * knows + 3.0 * wave(time, 0.2) * pushes(move, time, 0.7) * (1.0 - knows));
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 12.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 4.0 * on - 9.0 * knows + 3.0 * wave(time, 0.2) * pushes(move, time, 0.7) * (1.0 - knows));
   var _index_0__fvwizt_0 = Bend_HEAD_TURN_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + 9.0 * wave(time, 1.2) * move.v1a_1 * (1.0 - knows) * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 8.0 * move.v1a_1 * knows * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.08);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -8.0 * (1.0 - knows));
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + 9.0 * wave(time, 1.2) * move.n1a_1 * (1.0 - knows) * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 8.0 * move.n1a_1 * knows * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.08);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -8.0 * (1.0 - knows));
   enjoyIt(_this__u8e3s4, knows, 0.6);
 }
 function tilt(_this__u8e3s4, move, time) {
-  var on = move.c1b(time, 0.2);
-  var side = (1.0 - 2.0 * ease((time - 0.5 * move.t1a_1) / 0.22)) * move.v1a_1;
+  var on = move.u1a(time, 0.2);
+  var side = (1.0 - 2.0 * ease((time - 0.5 * move.l1a_1) / 0.22)) * move.n1a_1;
   settle_0(_this__u8e3s4, move, time, 0.7);
   faceUser(_this__u8e3s4, move, on);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 4.0 * side * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), (move.j1a_1.equals(PetKind_DOG_getInstance()) ? 31.0 : 27.0) * side * on);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 4.0 * side * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), (move.b1a_1.equals(PetKind_DOG_getInstance()) ? 31.0 : 27.0) * side * on);
   var _index_0__fvwizt = Bend_HEAD_TURN_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 7.0 * side * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 7.0 * side * on);
   var _index_0__fvwizt_0 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) - 5.0 * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -15.0 * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.17);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.1);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) - 5.0 * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -15.0 * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.17);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.1);
 }
 function arch(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.4, 0.45);
-  var push = on * (0.68 + 0.5 * pushes(move, time + 0.5, 1.5 * move.w1a_1));
+  var on = move.q1a(time, 0.4, 0.45);
+  var push = on * (0.68 + 0.5 * pushes(move, time + 0.5, 1.5 * move.o1a_1));
   stand_0(_this__u8e3s4, time);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 - 0.06 * push);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -19.0 * push);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), 42.0 * push);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 2.0 * push);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 9.0 * push);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 - 0.06 * push);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -19.0 * push);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), 42.0 * push);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 2.0 * push);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 9.0 * push);
   faceUser(_this__u8e3s4, move, 0.55 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 11.0 * sways(move, time, 2.9) * on);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 2.0 * sways(move, time, 3.3) * on);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), -0.05 * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), -0.03 * on);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.07 * on);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.05 * on);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), 4.0 + 34.0 * on);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 10.0 * sways(move, time, 1.3));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 10.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 11.0 * sways(move, time, 2.9) * on);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 2.0 * sways(move, time, 3.3) * on);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), -0.05 * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), -0.03 * on);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.07 * on);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.05 * on);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), 4.0 + 34.0 * on);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 10.0 * sways(move, time, 1.3));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 10.0 * on);
   enjoyIt(_this__u8e3s4, on, 0.25 * (1.0 - push));
 }
 function raiseBack(_this__u8e3s4, move, time) {
-  var on = move.c1b(time, 0.4);
-  var tread = wave(time, 0.66 * move.w1a_1) * on * ease(0.9 + 1.3 * sways(move, time, 3.4));
+  var on = move.u1a(time, 0.4);
+  var tread = wave(time, 0.66 * move.o1a_1) * on * ease(0.9 + 1.3 * sways(move, time, 3.4));
   var push = (0.78 + 0.3 * pushes(move, time, 1.4)) * on;
   stand_0(_this__u8e3s4, time);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 - 0.055 * on);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 17.0 * push);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), -9.0 * on);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), -6.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -6.0 * on);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 - 0.055 * on);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 17.0 * push);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), -9.0 * on);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), -6.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -6.0 * on);
   faceUser(_this__u8e3s4, move, 0.6 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 8.0 * sways(move, time, 2.1) * on);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 2.5 * tread);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.05 * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.05 * on);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_UP_getInstance(), 0.024 * coerceAtLeast_1(tread, 0.0));
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_UP_getInstance(), 0.024 * coerceAtLeast_1(-tread, 0.0));
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), 4.0 + 28.0 * on);
-  _this__u8e3s4.i1a(Bend_TAIL_CURL_getInstance(), -2.0 * on);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 5.0 * wave(time, 1.3) + 3.5 * wave(time, 0.1) * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 8.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 8.0 * sways(move, time, 2.1) * on);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 2.5 * tread);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.05 * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.05 * on);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_UP_getInstance(), 0.024 * coerceAtLeast_1(tread, 0.0));
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_UP_getInstance(), 0.024 * coerceAtLeast_1(-tread, 0.0));
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), 4.0 + 28.0 * on);
+  _this__u8e3s4.a1a(Bend_TAIL_CURL_getInstance(), -2.0 * on);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 5.0 * wave(time, 1.3) + 3.5 * wave(time, 0.1) * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 8.0 * on);
   enjoyIt(_this__u8e3s4, on, 0.3 * pushes(move, time, 2.7));
 }
 function turnEars(_this__u8e3s4, move, time) {
-  var on = move.c1b(time);
-  var beat = sways(move, time, 1.5 * move.w1a_1);
+  var on = move.u1a(time);
+  var beat = sways(move, time, 1.5 * move.o1a_1);
   loaf(_this__u8e3s4, time);
   faceUser(_this__u8e3s4, move, on);
-  _this__u8e3s4.i1a(Bend_EAR_LEFT_TURN_getInstance(), 62.0 * coerceAtLeast_1(beat, 0.0) * on);
-  _this__u8e3s4.i1a(Bend_EAR_RIGHT_TURN_getInstance(), 62.0 * coerceAtLeast_1(-beat, 0.0) * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 10.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 11.0 * beat * on);
+  _this__u8e3s4.a1a(Bend_EAR_LEFT_TURN_getInstance(), 62.0 * coerceAtLeast_1(beat, 0.0) * on);
+  _this__u8e3s4.a1a(Bend_EAR_RIGHT_TURN_getInstance(), 62.0 * coerceAtLeast_1(-beat, 0.0) * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 10.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 11.0 * beat * on);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 5.0 * on);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.8 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 5.0 * on);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.8 * on);
 }
 function lean(_this__u8e3s4, move, time) {
-  var on = move.c1b(time, 0.45);
-  var rub = sways(move, time, 1.8 * move.w1a_1) * on;
+  var on = move.u1a(time, 0.45);
+  var rub = sways(move, time, 1.8 * move.o1a_1) * on;
   var weight = (ease(time / 3.0) * 0.35 + 0.75 - 0.3 * pushes(move, time, 3.1)) * on;
   settle_0(_this__u8e3s4, move, time);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), -16.0 * weight - 1.5 * rub);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), 20.0 * weight);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), -16.0 * weight - 1.5 * rub);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), 20.0 * weight);
   var _index_0__fvwizt = Bend_NECK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 4.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -16.0 * weight + 5.0 * rub);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 24.0 * weight + 7.0 * rub);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 4.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -16.0 * weight + 5.0 * rub);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 24.0 * weight + 7.0 * rub);
   var _index_0__fvwizt_0 = Bend_HEAD_TURN_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + 5.0 * sways(move, time + 0.6, 2.7) * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 12.0 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + 5.0 * sways(move, time + 0.6, 2.7) * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 12.0 * on);
   enjoyIt(_this__u8e3s4, on, 0.35 * pushes(move, time, 3.1));
-  if (move.j1a_1.equals(PetKind_DOG_getInstance())) {
+  if (move.b1a_1.equals(PetKind_DOG_getInstance())) {
     pant(_this__u8e3s4, time, 0.55 * on);
   }
 }
 function liftChin(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.4, 0.45);
-  var turn = sways(move, time, 2.5 * move.w1a_1) * move.v1a_1 * on;
-  var push = pushes(move, time, 1.4 * move.w1a_1) * on;
+  var on = move.q1a(time, 0.4, 0.45);
+  var turn = sways(move, time, 2.5 * move.o1a_1) * move.n1a_1 * on;
+  var push = pushes(move, time, 1.4 * move.o1a_1) * on;
   settle_0(_this__u8e3s4, move, time);
   faceUser(_this__u8e3s4, move, 0.8 * on);
-  if (move.j1a_1.equals(PetKind_RABBIT_getInstance())) {
-    _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.03 * on);
-    _this__u8e3s4.i1a(Bend_NECK_getInstance(), 12.0 * on);
-    _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -8.0 * on);
+  if (move.b1a_1.equals(PetKind_RABBIT_getInstance())) {
+    _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.03 * on);
+    _this__u8e3s4.a1a(Bend_NECK_getInstance(), 12.0 * on);
+    _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -8.0 * on);
     var _index_0__fvwizt = Bend_HEAD_TURN_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 18.0 * sways(move, time, 1.0) * on);
-    _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 9.0 * sways(move, time - 0.08, 1.0) * on);
+    _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 18.0 * sways(move, time, 1.0) * on);
+    _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 9.0 * sways(move, time - 0.08, 1.0) * on);
   } else {
     var _index_0__fvwizt_0 = Bend_BODY_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) - (2.0 * on + 2.5 * push));
+    _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) - (2.0 * on + 2.5 * push));
     var _index_0__fvwizt_1 = Bend_NECK_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) - (9.0 * on + 6.0 * push));
+    _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) - (9.0 * on + 6.0 * push));
     var tmp = Bend_HEAD_getInstance();
     var tmp_0 = -28.0 * on - 7.0 * push;
     // Inline function 'kotlin.math.abs' call
     var tmp$ret$0 = Math.abs(turn);
-    _this__u8e3s4.i1a(tmp, tmp_0 + 3.0 * tmp$ret$0);
-    _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 15.0 * turn);
+    _this__u8e3s4.a1a(tmp, tmp_0 + 3.0 * tmp$ret$0);
+    _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 15.0 * turn);
     var _index_0__fvwizt_2 = Bend_HEAD_TURN_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) + 10.0 * turn);
-    _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 1.5 * turn);
+    _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) + 10.0 * turn);
+    _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 1.5 * turn);
   }
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 13.0 * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 13.0 * on);
   enjoyIt(_this__u8e3s4, on, 0.2 * (1.0 - push) * pushes(move, time, 3.7));
 }
 function yawn(_this__u8e3s4, move, time, length) {
-  length = length === VOID ? move.t1a_1 : length;
+  length = length === VOID ? move.l1a_1 : length;
   var long = bump((time - 0.1) / (length - 0.35));
   var wide = bump((time - 0.35) / coerceAtLeast_1(length - 0.95, 0.6));
   standHappily(_this__u8e3s4, move, time, 0.4);
   faceUser(_this__u8e3s4, move, 0.5);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 * (1.0 - long));
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.07 * long);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 27.0 * long);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), -8.0 * long);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -2.0 - 14.0 * long);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 7.0 * move.v1a_1 * long);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.14 * long);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.12 * long);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 18.0 * wide);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), wide * wide);
-  _this__u8e3s4.i1a(Bend_TONGUE_getInstance(), 0.6 * wide * wide);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.9 * (1.0 - ease(wide * 1.5)));
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.4);
-  if (!move.q1a_1)
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 * (1.0 - long));
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.07 * long);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 27.0 * long);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), -8.0 * long);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -2.0 - 14.0 * long);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 7.0 * move.n1a_1 * long);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.14 * long);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.12 * long);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 18.0 * wide);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), wide * wide);
+  _this__u8e3s4.a1a(Bend_TONGUE_getInstance(), 0.6 * wide * wide);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.9 * (1.0 - ease(wide * 1.5)));
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.4);
+  if (!move.i1a_1)
     return Unit_instance;
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.0);
   var _index_0__fvwizt = Bend_SHIFT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) * 0.6);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) * 0.6);
   var _index_0__fvwizt_0 = Bend_BODY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) * 0.6);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) * 0.6);
   var _index_0__fvwizt_1 = Bend_FRONT_LEFT_FORWARD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) * 0.7);
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) * 0.7);
   var _index_0__fvwizt_2 = Bend_FRONT_RIGHT_FORWARD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) * 0.7);
+  _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) * 0.7);
 }
 function moveLikeADog(_this__u8e3s4, move, time) {
   share(_this__u8e3s4, move, time);
   restTail(_this__u8e3s4);
-  switch (move.k1a_1.ss_1.g3_1) {
+  switch (move.c1a_1.ss_1.g3_1) {
     case 0:
       wagSitting(_this__u8e3s4, time, 0.9);
       pant(_this__u8e3s4, time, ease(wave(time, 9.0) * 3.0));
       break;
     case 1:
       wagSitting(_this__u8e3s4, time, 0.7);
-      _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 20.0 * ease(wave(time, 5.0) * 2.0) - 16.0 * ease(-wave(time, 5.0) * 2.0));
-      _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 14.0 * wave(time, 4.0));
-      _this__u8e3s4.i1a(Bend_EARS_getInstance(), -16.0);
+      _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 20.0 * ease(wave(time, 5.0) * 2.0) - 16.0 * ease(-wave(time, 5.0) * 2.0));
+      _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 14.0 * wave(time, 4.0));
+      _this__u8e3s4.a1a(Bend_EARS_getInstance(), -16.0);
       break;
     case 2:
       scratch(_this__u8e3s4, time);
@@ -10622,24 +10675,24 @@ function moveLikeADog(_this__u8e3s4, move, time) {
       break;
     case 15:
     case 16:
-      _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), 4.0);
-      _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 9.0 * wave(time, 0.5));
+      _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), 4.0);
+      _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 9.0 * wave(time, 0.5));
       var _index_0__fvwizt = Bend_NECK_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 6.0);
-      if (move.k1a_1.ss_1.equals(PetAction_RUN_getInstance())) {
+      _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 6.0);
+      if (move.c1a_1.ss_1.equals(PetAction_RUN_getInstance())) {
         pant(_this__u8e3s4, time, 0.8);
       }
 
       break;
     case 8:
-      _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.85);
-      _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 16.0 * wave(time, 0.26));
-      _this__u8e3s4.i1a(Bend_EARS_getInstance(), -14.0 * wave(time, 0.8));
+      _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.85);
+      _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 16.0 * wave(time, 0.26));
+      _this__u8e3s4.a1a(Bend_EARS_getInstance(), -14.0 * wave(time, 0.8));
       pant(_this__u8e3s4, time, 1.0);
       break;
     case 9:
       wagSitting(_this__u8e3s4, time, 0.3);
-      _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.4);
+      _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.4);
       pant(_this__u8e3s4, time, 0.9);
       break;
     default:
@@ -10647,88 +10700,88 @@ function moveLikeADog(_this__u8e3s4, move, time) {
   }
 }
 function restTail(_this__u8e3s4) {
-  if (_this__u8e3s4.z1a(Bend_TAIL_SWAY_getInstance()) < 30.0)
+  if (_this__u8e3s4.r1a(Bend_TAIL_SWAY_getInstance()) < 30.0)
     return Unit_instance;
-  var lying = _this__u8e3s4.z1a(Bend_TAIL_LIFT_getInstance()) < -80.0;
-  var rolledUp = !(_this__u8e3s4.z1a(Bend_COIL_getInstance()) === 0.0);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), rolledUp ? -104.0 : lying ? -116.0 : -50.0);
-  _this__u8e3s4.i1a(Bend_TAIL_CURL_getInstance(), lying ? 3.0 : -17.0);
+  var lying = _this__u8e3s4.r1a(Bend_TAIL_LIFT_getInstance()) < -80.0;
+  var rolledUp = !(_this__u8e3s4.r1a(Bend_COIL_getInstance()) === 0.0);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), rolledUp ? -104.0 : lying ? -116.0 : -50.0);
+  _this__u8e3s4.a1a(Bend_TAIL_CURL_getInstance(), lying ? 3.0 : -17.0);
 }
 function restTail_0(_this__u8e3s4, move) {
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 44.0);
-  if (move.j1a_1.equals(PetKind_DOG_getInstance())) {
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 44.0);
+  if (move.b1a_1.equals(PetKind_DOG_getInstance())) {
     restTail(_this__u8e3s4);
   }
 }
 function wagSitting(_this__u8e3s4, time, seconds) {
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 44.0 + 5.0 * wave(time, seconds));
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 44.0 + 5.0 * wave(time, seconds));
 }
 function pant(_this__u8e3s4, time, amount) {
   var breath = wave(time, 0.34);
   var tmp = Bend_MOUTH_getInstance();
-  var tmp0 = _this__u8e3s4.z1a(Bend_MOUTH_getInstance());
+  var tmp0 = _this__u8e3s4.r1a(Bend_MOUTH_getInstance());
   // Inline function 'kotlin.comparisons.maxOf' call
   var b = (0.62 + 0.07 * breath) * amount;
   var tmp$ret$0 = Math.max(tmp0, b);
-  _this__u8e3s4.i1a(tmp, tmp$ret$0);
-  _this__u8e3s4.i1a(Bend_TONGUE_getInstance(), (0.92 + 0.08 * breath) * ease(amount * 1.5));
+  _this__u8e3s4.a1a(tmp, tmp$ret$0);
+  _this__u8e3s4.a1a(Bend_TONGUE_getInstance(), (0.92 + 0.08 * breath) * ease(amount * 1.5));
   var tmp_0 = Bend_SMILE_getInstance();
-  var tmp0_0 = _this__u8e3s4.z1a(Bend_SMILE_getInstance());
+  var tmp0_0 = _this__u8e3s4.r1a(Bend_SMILE_getInstance());
   // Inline function 'kotlin.comparisons.maxOf' call
   var b_0 = 0.35 * amount;
   var tmp$ret$1 = Math.max(tmp0_0, b_0);
-  _this__u8e3s4.i1a(tmp_0, tmp$ret$1);
+  _this__u8e3s4.a1a(tmp_0, tmp$ret$1);
   var _index_0__fvwizt = Bend_SQUASH_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 0.006 * breath * amount);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 0.006 * breath * amount);
 }
 function scratch(_this__u8e3s4, time) {
   var busy = ease(time % 1.7 / 0.2) * ease((1.35 - time % 1.7) / 0.2);
   var beat = wave(time, 0.17) * busy;
-  _this__u8e3s4.a1b();
+  _this__u8e3s4.s1a();
   sit(_this__u8e3s4);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 6.0 + 3.0 * busy + 2.0 * beat);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), -34.0);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), -17.0 - 8.0 * busy + 5.0 * beat);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), -16.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 4.0 + 9.0 * busy + 3.0 * wave(time - 0.04, 0.17) * busy);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 6.0 * beat);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.55 - 0.35 * busy);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.8);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_UP_getInstance(), 0.24 + 0.06 * busy + 0.045 * beat);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.37 + 0.03 * beat);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_SIDE_getInstance(), -0.065);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_FOLD_getInstance(), -30.0);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 6.0 + 3.0 * busy + 2.0 * beat);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), -34.0);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), -17.0 - 8.0 * busy + 5.0 * beat);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), -16.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 4.0 + 9.0 * busy + 3.0 * wave(time - 0.04, 0.17) * busy);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 6.0 * beat);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.55 - 0.35 * busy);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.8);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_UP_getInstance(), 0.24 + 0.06 * busy + 0.045 * beat);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.37 + 0.03 * beat);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_SIDE_getInstance(), -0.065);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_FOLD_getInstance(), -30.0);
   restTail(_this__u8e3s4);
   wagSitting(_this__u8e3s4, time, 1.1);
 }
 function givePaw(_this__u8e3s4, time) {
   var up = ease(time % 1.6 / 0.3) * ease((1.5 - time % 1.6) / 0.3);
-  _this__u8e3s4.a1b();
+  _this__u8e3s4.s1a();
   sit(_this__u8e3s4);
   restTail(_this__u8e3s4);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.2 * up);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), -0.05 + 0.2 * up);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 12.0 * up);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -12.0);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.0);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.2 * up);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), -0.05 + 0.2 * up);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 12.0 * up);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -12.0);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.0);
   wagSitting(_this__u8e3s4, time, 0.6);
 }
 function bow(_this__u8e3s4, time) {
   var hop = bump(time / 0.7 % 1.0);
-  _this__u8e3s4.a1b();
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.01);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.06);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 27.0 - 6.0 * hop);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), -6.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -14.0 + 5.0 * hop);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 9.0 * wave(time, 1.4));
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.14);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.14);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -12.0 + 20.0 * hop);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), 14.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 17.0 * wave(time, 0.27));
+  _this__u8e3s4.s1a();
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.01);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.06);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 27.0 - 6.0 * hop);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), -6.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -14.0 + 5.0 * hop);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 9.0 * wave(time, 1.4));
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.14);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.14);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -12.0 + 20.0 * hop);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), 14.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 17.0 * wave(time, 0.27));
   pant(_this__u8e3s4, time, 0.9);
 }
 function get_DAINTY() {
@@ -10768,57 +10821,57 @@ function get_manners(_this__u8e3s4) {
 }
 function eat(_this__u8e3s4, move, time) {
   _init_properties_EatPoses_kt__72zec6();
-  var meal = Companion_getInstance_9().m1b(move.j1a_1);
-  var manners = get_manners(move.j1a_1);
-  var number = meal.v1b(time);
-  var since = time - meal.w1b(number);
-  var gap = meal.x1b(number);
+  var meal = Companion_getInstance_9().e1b(move.b1a_1);
+  var manners = get_manners(move.b1a_1);
+  var number = meal.n1b(time);
+  var since = time - meal.o1b(number);
+  var gap = meal.p1b(number);
   var down = ease((time - 0.5) / 0.4);
-  var done = ease((time - meal.u1b_1 - 0.55) / 0.4);
+  var done = ease((time - meal.m1b_1 - 0.55) / 0.4);
   var there = down * (1.0 - done);
-  var sniffs = during(time, 0.55, meal.w1b(0) - 0.12, 0.15);
+  var sniffs = during(time, 0.55, meal.o1b(0) - 0.12, 0.15);
   var opens = ease((since + 0.24) / 0.16) * (1.0 - ease((since + 0.04) / 0.07));
   var lunge = ease((since + 0.24) / 0.22) * (1.0 - ease((since - 0.03) / 0.16));
   var tug = bump((since - 0.02) / 0.26);
   var rip = wave(since - 0.02, 0.13) * tug;
   var chews = ease((since - 0.17) / 0.1) * (1.0 - ease((since - gap + 0.3) / 0.08));
   // Inline function 'kotlin.math.abs' call
-  var x = wave(time, 2.0 * manners.d1b_1);
+  var x = wave(time, 2.0 * manners.v1a_1);
   var jaw = Math.abs(x) * chews;
-  var beat = wave(time, 2.0 * manners.d1b_1) * chews;
-  var looks = gap < meal.x1b(0) + 0.1 || number === (meal.p1b_1 - 1 | 0) ? 0.0 : ease((since - 0.22) / 0.25) * (1.0 - ease((since - gap + 0.5) / 0.28));
+  var beat = wave(time, 2.0 * manners.v1a_1) * chews;
+  var looks = gap < meal.p1b(0) + 0.1 || number === (meal.h1b_1 - 1 | 0) ? 0.0 : ease((since - 0.22) / 0.25) * (1.0 - ease((since - gap + 0.5) / 0.28));
   standHappily(_this__u8e3s4, move, time, 1.0);
   seeItFall(_this__u8e3s4, move, time);
-  var low = there * (1.0 - manners.e1b_1 * chews - (0.95 - manners.e1b_1) * looks) + 0.12 * lunge;
-  reach(_this__u8e3s4, move, low, meal.r1b_1);
+  var low = there * (1.0 - manners.w1a_1 * chews - (0.95 - manners.w1a_1) * looks) + 0.12 * lunge;
+  reach(_this__u8e3s4, move, low, meal.j1b_1);
   var _index_0__fvwizt = Bend_SINK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + ((move.q1a_1 ? 0.006 : 0.045) * there * (1.0 - 0.5 * looks) + 0.012 * lunge));
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + ((move.i1a_1 ? 0.006 : 0.045) * there * (1.0 - 0.5 * looks) + 0.012 * lunge));
   var _index_0__fvwizt_0 = Bend_SHIFT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + (0.02 * lunge - 0.022 * tug));
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + (0.02 * lunge - 0.022 * tug));
   var _index_0__fvwizt_1 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) + (-manners.f1b_1 * tug + 6.0 * lunge + 3.5 * jaw + 2.4 * wave(time, 0.17) * sniffs));
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) + (-manners.x1a_1 * tug + 6.0 * lunge + 3.5 * jaw + 2.4 * wave(time, 0.17) * sniffs));
   var _index_0__fvwizt_2 = Bend_HEAD_TURN_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) + manners.g1b_1 * rip);
+  _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) + manners.y1a_1 * rip);
   var _index_0__fvwizt_3 = Bend_HEAD_TILT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_3, _this__u8e3s4.z1a(_index_0__fvwizt_3) + (manners.g1b_1 * 0.5 * rip + 2.5 * beat + (move.j1a_1.equals(PetKind_CAT_getInstance()) ? 13.0 : 5.0) * chews * ((number % 2 | 0) === 0 ? 1.0 : -1.0)));
+  _this__u8e3s4.a1a(_index_0__fvwizt_3, _this__u8e3s4.r1a(_index_0__fvwizt_3) + (manners.y1a_1 * 0.5 * rip + 2.5 * beat + (move.b1a_1.equals(PetKind_CAT_getInstance()) ? 13.0 : 5.0) * chews * ((number % 2 | 0) === 0 ? 1.0 : -1.0)));
   var _index_0__fvwizt_4 = Bend_ROLL_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_4, _this__u8e3s4.z1a(_index_0__fvwizt_4) + 1.6 * rip);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), maxOf(_this__u8e3s4.z1a(Bend_MOUTH_getInstance()), new Float32Array([1.3 * opens, 0.46 * jaw, 0.08 * sniffs])));
+  _this__u8e3s4.a1a(_index_0__fvwizt_4, _this__u8e3s4.r1a(_index_0__fvwizt_4) + 1.6 * rip);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), maxOf(_this__u8e3s4.r1a(Bend_MOUTH_getInstance()), new Float32Array([1.3 * opens, 0.46 * jaw, 0.08 * sniffs])));
   var _index_0__fvwizt_5 = Bend_EARS_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_5, _this__u8e3s4.z1a(_index_0__fvwizt_5) + (6.0 * there + 5.0 * jaw - 12.0 * looks));
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.05);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_EYES_getInstance()), 0.5, 0.75 * tug));
-  _this__u8e3s4.i1a(Bend_BROW_getInstance(), (move.j1a_1.equals(PetKind_DOG_getInstance()) ? -4.0 : -14.0) * there);
+  _this__u8e3s4.a1a(_index_0__fvwizt_5, _this__u8e3s4.r1a(_index_0__fvwizt_5) + (6.0 * there + 5.0 * jaw - 12.0 * looks));
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.05);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_EYES_getInstance()), 0.5, 0.75 * tug));
+  _this__u8e3s4.a1a(Bend_BROW_getInstance(), (move.b1a_1.equals(PetKind_DOG_getInstance()) ? -4.0 : -14.0) * there);
   var tmp = Bend_SMILE_getInstance();
-  var tmp0 = _this__u8e3s4.z1a(Bend_SMILE_getInstance());
+  var tmp0 = _this__u8e3s4.r1a(Bend_SMILE_getInstance());
   // Inline function 'kotlin.comparisons.maxOf' call
   var b = 0.7 * chews;
   var tmp$ret$1 = Math.max(tmp0, b);
-  _this__u8e3s4.i1a(tmp, tmp$ret$1);
+  _this__u8e3s4.a1a(tmp, tmp$ret$1);
   faceUser(_this__u8e3s4, move, looks);
   enjoyIt(_this__u8e3s4, looks, 0.28);
   busyTail(_this__u8e3s4, move, time, there);
-  lickLips(_this__u8e3s4, move, time - meal.u1b_1 - 0.75, done);
+  lickLips(_this__u8e3s4, move, time - meal.m1b_1 - 0.75, done);
 }
 function seeItFall(_this__u8e3s4, move, time) {
   _init_properties_EatPoses_kt__72zec6();
@@ -10826,24 +10879,24 @@ function seeItFall(_this__u8e3s4, move, time) {
   var falls = ease((time - 0.08) / 0.36);
   var hops = bump(time / 0.2 % 1.0) * during(time, 0.05, 0.55, 0.08);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + (-24.0 + 34.0 * falls) * sees);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + (-24.0 + 34.0 * falls) * sees);
   var _index_0__fvwizt_0 = Bend_NECK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) - 6.0 * sees);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.0 + 0.18 * sees);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) - 6.0 * sees);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.0 + 0.18 * sees);
   var _index_0__fvwizt_1 = Bend_EARS_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) - 14.0 * sees);
-  switch (move.j1a_1.g3_1) {
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) - 14.0 * sees);
+  switch (move.b1a_1.g3_1) {
     case 0:
     case 1:
       var steps = (numberToInt(time / 0.2) % 2 | 0) === 0 ? Bend_FRONT_LEFT_UP_getInstance() : Bend_FRONT_RIGHT_UP_getInstance();
-      _this__u8e3s4.i1a(steps, 0.04 * hops);
+      _this__u8e3s4.a1a(steps, 0.04 * hops);
       break;
     case 2:
     case 3:
       var _index_0__fvwizt_2 = Bend_BODY_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) - 15.0 * sees);
+      _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) - 15.0 * sees);
       var _index_0__fvwizt_3 = Bend_NECK_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt_3, _this__u8e3s4.z1a(_index_0__fvwizt_3) + 8.0 * sees);
+      _this__u8e3s4.a1a(_index_0__fvwizt_3, _this__u8e3s4.r1a(_index_0__fvwizt_3) + 8.0 * sees);
       break;
     default:
       noWhenBranchMatchedException();
@@ -10852,22 +10905,22 @@ function seeItFall(_this__u8e3s4, move, time) {
 }
 function busyTail(_this__u8e3s4, move, time, there) {
   _init_properties_EatPoses_kt__72zec6();
-  switch (move.j1a_1.g3_1) {
+  switch (move.b1a_1.g3_1) {
     case 0:
-      _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_TAIL_LIFT_getInstance()), 16.0, there));
-      _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 13.0 * wave(time, 1.3));
+      _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_TAIL_LIFT_getInstance()), 16.0, there));
+      _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 13.0 * wave(time, 1.3));
       break;
     case 1:
-      _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 26.0 * wave(time - 0.05, 0.3));
+      _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 26.0 * wave(time - 0.05, 0.3));
       var _index_0__fvwizt = Bend_SWAY_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 7.0 * wave(time, 0.3));
+      _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 7.0 * wave(time, 0.3));
       break;
     case 2:
-      _this__u8e3s4.i1a(Bend_EAR_LEFT_TURN_getInstance(), 22.0 * bump((time % 1.7 - 0.6) / 0.5) * there);
+      _this__u8e3s4.a1a(Bend_EAR_LEFT_TURN_getInstance(), 22.0 * bump((time % 1.7 - 0.6) / 0.5) * there);
       break;
     case 3:
       var _index_0__fvwizt_0 = Bend_SWAY_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + 4.0 * wave(time, 0.5) * there);
+      _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + 4.0 * wave(time, 0.5) * there);
       break;
     default:
       noWhenBranchMatchedException();
@@ -10882,27 +10935,27 @@ function lickLips(_this__u8e3s4, move, time, done) {
   var second = bump((time - 0.44) / 0.42);
   // Inline function 'kotlin.comparisons.maxOf' call
   var licks = Math.max(first, second);
-  var ends = ease((move.t1a_1 - time - Companion_getInstance_9().m1b(move.j1a_1).u1b_1 - 0.75) / 0.3);
+  var ends = ease((move.l1a_1 - time - Companion_getInstance_9().e1b(move.b1a_1).m1b_1 - 0.75) / 0.3);
   faceUser(_this__u8e3s4, move, 0.8 * done * ends);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - (6.0 * done + 6.0 * licks) * ends);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - (6.0 * done + 6.0 * licks) * ends);
   var _index_0__fvwizt_0 = Bend_HEAD_TILT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + (9.0 * first - 9.0 * second) * ends);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + (9.0 * first - 9.0 * second) * ends);
   var tmp = Bend_MOUTH_getInstance();
-  var tmp0 = _this__u8e3s4.z1a(Bend_MOUTH_getInstance());
+  var tmp0 = _this__u8e3s4.r1a(Bend_MOUTH_getInstance());
   // Inline function 'kotlin.comparisons.maxOf' call
   var b = 0.34 * licks;
   var tmp$ret$1 = Math.max(tmp0, b);
-  _this__u8e3s4.i1a(tmp, tmp$ret$1);
-  _this__u8e3s4.i1a(Bend_TONGUE_getInstance(), licks);
+  _this__u8e3s4.a1a(tmp, tmp$ret$1);
+  _this__u8e3s4.a1a(Bend_TONGUE_getInstance(), licks);
   var _index_0__fvwizt_1 = Bend_SINK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) + 0.022 * bump((time - 0.75) / 0.4));
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_EYES_getInstance()), 0.3 + 0.6 * second, 0.8 * done));
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) + 0.022 * bump((time - 0.75) / 0.4));
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_EYES_getInstance()), 0.3 + 0.6 * second, 0.8 * done));
   var tmp_0 = Bend_SMILE_getInstance();
   // Inline function 'kotlin.comparisons.maxOf' call
-  var a = _this__u8e3s4.z1a(Bend_SMILE_getInstance());
+  var a = _this__u8e3s4.r1a(Bend_SMILE_getInstance());
   var tmp$ret$2 = Math.max(a, done);
-  _this__u8e3s4.i1a(tmp_0, tmp$ret$2);
+  _this__u8e3s4.a1a(tmp_0, tmp$ret$2);
 }
 var properties_initialized_EatPoses_kt_haf28c;
 function _init_properties_EatPoses_kt__72zec6() {
@@ -10914,191 +10967,191 @@ function _init_properties_EatPoses_kt__72zec6() {
   }
 }
 function enjoy_0(_this__u8e3s4, move, time) {
-  var near = ease(time / 0.7) * ease((move.t1a_1 - time) / 0.4);
+  var near = ease(time / 0.7) * ease((move.l1a_1 - time) / 0.4);
   var push = wave(time, 0.75) * near;
   stand_0(_this__u8e3s4, time);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), (move.q1a_1 ? 0.035 : 0.14) * near);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.03 * near);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 3.0 * near);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 22.0 * near);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 16.0 * near + 2.5 * push);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), -9.0 * near + 2.0 * push);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 18.0 * near);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), -18.0 * near);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 9.0 * wave(time, 1.5));
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), (move.i1a_1 ? 0.035 : 0.14) * near);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.03 * near);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 3.0 * near);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 22.0 * near);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 16.0 * near + 2.5 * push);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), -9.0 * near + 2.0 * push);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 18.0 * near);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), -18.0 * near);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 9.0 * wave(time, 1.5));
   enjoyIt(_this__u8e3s4, near);
 }
 function lick(_this__u8e3s4, move, time) {
-  var near = ease((time - 0.1) / 0.6) * ease((move.t1a_1 - time) / 0.4);
+  var near = ease((time - 0.1) / 0.6) * ease((move.l1a_1 - time) / 0.4);
   attend_0(_this__u8e3s4, move, time, 0.6);
   reach(_this__u8e3s4, move, near);
   lap(_this__u8e3s4, time, near);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 8.0 * near);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 8.0 * near);
 }
 function lap(_this__u8e3s4, time, near) {
   var beat = time % 0.75 / 0.75;
   var stroke = ease(beat / 0.6) - ease((beat - 0.6) / 0.4);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + (9.0 - 18.0 * stroke) * near);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.25 * near);
-  _this__u8e3s4.i1a(Bend_TONGUE_getInstance(), near * ease(beat / 0.15) * ease((0.75 - beat) / 0.15));
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + (9.0 - 18.0 * stroke) * near);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.25 * near);
+  _this__u8e3s4.a1a(Bend_TONGUE_getInstance(), near * ease(beat / 0.15) * ease((0.75 - beat) / 0.15));
   enjoyIt(_this__u8e3s4, near, 0.25);
 }
 function washEachOther(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.5, 0.45);
-  var half = move.t1a_1 / 2;
+  var on = move.q1a(time, 0.5, 0.45);
+  var half = move.l1a_1 / 2;
   var second = ease((time - half + 0.25) / 0.5);
-  var licks = (move.s1a_1.t12_1 ? 1.0 - second : second) * on;
+  var licks = (move.k1a_1.h12_1 ? 1.0 - second : second) * on;
   var waits = on - licks;
   attend_0(_this__u8e3s4, move, time, 0.6);
   reach(_this__u8e3s4, move, on);
   lap(_this__u8e3s4, time, licks);
   var _index_0__fvwizt = Bend_SHIFT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 0.02 * waits);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 0.02 * waits);
   var _index_0__fvwizt_0 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + (7.0 * waits + 2.0 * wave(time, 0.75) * waits));
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), -21.0 * waits);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 8.0 * licks - 15.0 * waits);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 15.0 * waits);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + (7.0 * waits + 2.0 * wave(time, 0.75) * waits));
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), -21.0 * waits);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 8.0 * licks - 15.0 * waits);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 15.0 * waits);
   enjoyIt(_this__u8e3s4, on, 0.25 * licks / coerceAtLeast_1(on, 0.01));
 }
 function kissFriend(_this__u8e3s4, move, time) {
   var kissed = 1.55;
   var near = ease((time - 0.1) / 0.6) * ease((kissed - time) / 0.3);
-  var after = during(time, kissed, move.t1a_1 + 0.2, 0.3);
+  var after = during(time, kissed, move.l1a_1 + 0.2, 0.3);
   attend_0(_this__u8e3s4, move, time, 1.0);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.02 * (1.0 - near));
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.02 * (1.0 - near));
   reach(_this__u8e3s4, move, near);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 12.0 * near);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 10.0 * near);
-  if (move.s1a_1.t12_1) {
-    _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), -48.0 * after);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 12.0 * near);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 10.0 * near);
+  if (move.k1a_1.h12_1) {
+    _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), -48.0 * after);
     var _index_0__fvwizt = Bend_HEAD_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 11.0 * after);
+    _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 11.0 * after);
     var _index_0__fvwizt_0 = Bend_NECK_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + 8.0 * after);
+    _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + 8.0 * after);
     var _index_0__fvwizt_1 = Bend_HEAD_TILT_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) - 9.0 * after);
-    _this__u8e3s4.i1a(Bend_GAZE_getInstance(), 15.0 * after);
+    _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) - 9.0 * after);
+    _this__u8e3s4.a1a(Bend_GAZE_getInstance(), 15.0 * after);
     var _index_0__fvwizt_2 = Bend_EARS_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) + 22.0 * after);
+    _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) + 22.0 * after);
     // Inline function 'kotlin.comparisons.maxOf' call
     var tmp$ret$0 = Math.max(near, after);
     return enjoyIt(_this__u8e3s4, tmp$ret$0, 0.6 * after);
   }
   var hop = bump((time - kissed - 0.12) / 0.4);
-  _this__u8e3s4.i1a(Bend_LIFT_getInstance(), 0.075 * hop);
-  _this__u8e3s4.i1a(Bend_SHADOW_getInstance(), 1.0 - 0.2 * hop);
+  _this__u8e3s4.a1a(Bend_LIFT_getInstance(), 0.075 * hop);
+  _this__u8e3s4.a1a(Bend_SHADOW_getInstance(), 1.0 - 0.2 * hop);
   var _index_0__fvwizt_3 = Bend_BODY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_3, _this__u8e3s4.z1a(_index_0__fvwizt_3) - 5.0 * hop);
+  _this__u8e3s4.a1a(_index_0__fvwizt_3, _this__u8e3s4.r1a(_index_0__fvwizt_3) - 5.0 * hop);
   var _index_0__fvwizt_4 = Bend_HEAD_TILT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_4, _this__u8e3s4.z1a(_index_0__fvwizt_4) + 13.0 * wave(time, 0.8) * after);
+  _this__u8e3s4.a1a(_index_0__fvwizt_4, _this__u8e3s4.r1a(_index_0__fvwizt_4) + 13.0 * wave(time, 0.8) * after);
   var _index_0__fvwizt_5 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_5, _this__u8e3s4.z1a(_index_0__fvwizt_5) - 8.0 * after);
+  _this__u8e3s4.a1a(_index_0__fvwizt_5, _this__u8e3s4.r1a(_index_0__fvwizt_5) - 8.0 * after);
   // Inline function 'kotlin.comparisons.maxOf' call
   var tmp$ret$1 = Math.max(near, after);
   enjoyIt(_this__u8e3s4, tmp$ret$1);
 }
 function hug(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.6, 0.5);
-  var sway = wave(time, 1.7 * move.w1a_1) * on;
-  if (!move.s1a_1.t12_1) {
-    var near = ease((time - 0.35) / 0.45) * ease((move.t1a_1 - time) / 0.4);
+  var on = move.q1a(time, 0.6, 0.5);
+  var sway = wave(time, 1.7 * move.o1a_1) * on;
+  if (!move.k1a_1.h12_1) {
+    var near = ease((time - 0.35) / 0.45) * ease((move.l1a_1 - time) / 0.4);
     attend_0(_this__u8e3s4, move, time, 1.0);
-    _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.02 * near);
-    _this__u8e3s4.i1a(Bend_NECK_getInstance(), -3.0 * near);
-    _this__u8e3s4.i1a(Bend_HEAD_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_HEAD_getInstance()), 5.0, near));
-    _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), -13.0 * near);
-    _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), (-15.0 + 3.0 * sway) * near);
-    _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 2.0 * sway);
-    _this__u8e3s4.i1a(Bend_EARS_getInstance(), 15.0 * near);
+    _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.02 * near);
+    _this__u8e3s4.a1a(Bend_NECK_getInstance(), -3.0 * near);
+    _this__u8e3s4.a1a(Bend_HEAD_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_HEAD_getInstance()), 5.0, near));
+    _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), -13.0 * near);
+    _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), (-15.0 + 3.0 * sway) * near);
+    _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 2.0 * sway);
+    _this__u8e3s4.a1a(Bend_EARS_getInstance(), 15.0 * near);
     return enjoyIt(_this__u8e3s4, near);
   }
-  var back = 0.82 * move.s1a_1.w12_1.ov_1;
+  var back = 0.82 * move.k1a_1.k12_1.ov_1;
   var high = coerceIn(back, 0.24, 0.58);
-  if (move.q1a_1) {
+  if (move.i1a_1) {
     standUp(_this__u8e3s4, 0.4 * on);
-    _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 0.0);
-    _this__u8e3s4.i1a(Bend_GAZE_getInstance(), 0.0);
+    _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 0.0);
+    _this__u8e3s4.a1a(Bend_GAZE_getInstance(), 0.0);
   } else {
     rise(_this__u8e3s4, move, time, on * coerceIn((high - 0.1) / 0.4, 0.4, 1.0));
   }
   var _index_0__fvwizt = Bend_SHIFT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 0.05 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 0.05 * on);
   var _index_0__fvwizt_0 = Bend_NECK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) - 1.3 * coerceAtMost(move.x1a_1, 0.0) * on);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), (high + 0.012 * sway) * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), (high - 0.012 * sway) * on);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.3 * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.27 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 9.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 14.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), (15.0 + 3.0 * sway) * on);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 2.0 * sway);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 14.0 * on);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.0);
-  _this__u8e3s4.i1a(Bend_TONGUE_getInstance(), 0.0);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) - 1.3 * coerceAtMost(move.p1a_1, 0.0) * on);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), (high + 0.012 * sway) * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), (high - 0.012 * sway) * on);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.3 * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.27 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 9.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 14.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), (15.0 + 3.0 * sway) * on);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 2.0 * sway);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 14.0 * on);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_TONGUE_getInstance(), 0.0);
   enjoyIt(_this__u8e3s4, on);
 }
 function nudge(_this__u8e3s4, move, time) {
-  var own = move.s1a_1.t12_1 ? pushAt(time, 0.4) + pushAt(time, 0.95) : pushAt(time, 1.65);
-  var others = move.s1a_1.t12_1 ? pushAt(time, 1.65) : pushAt(time, 0.4) + pushAt(time, 0.95);
-  var on = move.y1a(time, 0.35, 0.4);
+  var own = move.k1a_1.h12_1 ? pushAt(time, 0.4) + pushAt(time, 0.95) : pushAt(time, 1.65);
+  var others = move.k1a_1.h12_1 ? pushAt(time, 1.65) : pushAt(time, 0.4) + pushAt(time, 0.95);
+  var on = move.q1a(time, 0.35, 0.4);
   attend_0(_this__u8e3s4, move, time, 1.0);
   reach(_this__u8e3s4, move, on);
   var _index_0__fvwizt = Bend_SHIFT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + (0.05 * own - 0.03 * others));
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + (0.05 * own - 0.03 * others));
   var _index_0__fvwizt_0 = Bend_NECK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + (22.0 * own - 7.0 * others));
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + (22.0 * own - 7.0 * others));
   var _index_0__fvwizt_1 = Bend_BODY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) + (5.0 * own - 3.0 * others));
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) + (5.0 * own - 3.0 * others));
   var _index_0__fvwizt_2 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) + (9.0 * own * (1.0 - own) - 14.0 * own - 17.0 * others));
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 9.0 * get_passes(move) * own + 7.0 * move.v1a_1 * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 8.0 * on + 12.0 * others);
+  _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) + (9.0 * own * (1.0 - own) - 14.0 * own - 17.0 * others));
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 9.0 * get_passes(move) * own + 7.0 * move.n1a_1 * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 8.0 * on + 12.0 * others);
   // Inline function 'kotlin.comparisons.maxOf' call
   var tmp$ret$0 = Math.max(others, own);
   enjoyIt(_this__u8e3s4, on * coerceIn(tmp$ret$0, 0.0, 1.0), 0.25);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.7 * on);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.7 * on);
 }
 function pushAt(time, start) {
   return bump((time - start) / 0.58);
 }
 function rubAlong_0(_this__u8e3s4, move, time) {
-  var on = ease((time - 0.25) / 0.4) * ease((move.t1a_1 - 0.2 - time) / 0.4);
+  var on = ease((time - 0.25) / 0.4) * ease((move.l1a_1 - 0.2 - time) / 0.4);
   travel(_this__u8e3s4, move, time);
   var _index_0__fvwizt = Bend_ROLL_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 6.0 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 6.0 * on);
   var _index_0__fvwizt_0 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + 3.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 9.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 17.0 * on);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), 7.0 * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 11.0 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + 3.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 9.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 17.0 * on);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), 7.0 * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 11.0 * on);
   enjoyIt(_this__u8e3s4, on, 0.2);
-  if (!move.j1a_1.equals(PetKind_CAT_getInstance()))
+  if (!move.b1a_1.equals(PetKind_CAT_getInstance()))
     return Unit_instance;
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), 26.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 12.0 * wave(time, 1.3));
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), 26.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 12.0 * wave(time, 1.3));
 }
 function beRubbed(_this__u8e3s4, move, time) {
-  var walk = move.s1a_1.a13_1;
+  var walk = move.k1a_1.o12_1;
   var on = during(time, 0.3, walk, 0.35);
   var part = coerceIn((time - 0.3) / (walk - 0.5), 0.0, 1.0);
   attend_0(_this__u8e3s4, move, time, 1.0);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), -4.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), mix_0(4.0, -42.0, ease(part * 1.2)) * on);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), -4.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), mix_0(4.0, -42.0, ease(part * 1.2)) * on);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + (-8.0 * on + 6.0 * bump(part)));
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), -12.0 * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 10.0 * on);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), -8.0 * ease(part) * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + (-8.0 * on + 6.0 * bump(part)));
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), -12.0 * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 10.0 * on);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), -8.0 * ease(part) * on);
   enjoyIt(_this__u8e3s4, on, 0.35 * ease((part - 0.7) / 0.2));
 }
 function travel(_this__u8e3s4, move, time) {
-  var round = move.n1a_1.y17(time);
-  var speed = move.n1a_1.a18(round);
-  switch (move.m1a_1.p17_1.g3_1) {
+  var round = move.f1a_1.p17(time);
+  var speed = move.f1a_1.r17(round);
+  switch (move.e1a_1.g17_1.g3_1) {
     case 0:
       walk(_this__u8e3s4, move, round, speed);
       break;
@@ -11115,59 +11168,59 @@ function travel(_this__u8e3s4, move, time) {
       noWhenBranchMatchedException();
       break;
   }
-  var push = speed - move.n1a_1.a18(round - 0.25);
+  var push = speed - move.f1a_1.r17(round - 0.25);
   var _index_0__fvwizt = Bend_SHIFT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 0.06 * push);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 0.06 * push);
   var _index_0__fvwizt_0 = Bend_BODY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + 9.0 * push);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + 9.0 * push);
 }
 function paw(_this__u8e3s4, move, leg, round, lands) {
-  var step = move.p1a_1;
-  move.n1a_1.b18(round, lands, step);
-  _this__u8e3s4.i1a(leg.f1c_1, step.v17_1);
-  _this__u8e3s4.i1a(leg.e1c_1, step.w17_1 * move.m1a_1.u17_1);
-  _this__u8e3s4.i1a(leg.h1c_1, step.x17_1 * (leg.i1c() ? 78.0 : 62.0));
+  var step = move.h1a_1;
+  move.f1a_1.s17(round, lands, step);
+  _this__u8e3s4.a1a(leg.x1b_1, step.m17_1);
+  _this__u8e3s4.a1a(leg.w1b_1, step.n17_1 * move.e1a_1.l17_1);
+  _this__u8e3s4.a1a(leg.z1b_1, step.o17_1 * (leg.a1c() ? 78.0 : 62.0));
 }
 function reachUnder(_this__u8e3s4, far) {
   var _index_0__fvwizt = Bend_HIND_LEFT_FORWARD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + far);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + far);
   var _index_0__fvwizt_0 = Bend_HIND_RIGHT_FORWARD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + far);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + far);
 }
 function walk(_this__u8e3s4, move, round, speed) {
   paw(_this__u8e3s4, move, PetLeg_HIND_LEFT_getInstance(), round, 0.0);
   paw(_this__u8e3s4, move, PetLeg_FRONT_LEFT_getInstance(), round, 0.25);
   paw(_this__u8e3s4, move, PetLeg_HIND_RIGHT_getInstance(), round, 0.5);
   paw(_this__u8e3s4, move, PetLeg_FRONT_RIGHT_getInstance(), round, 0.75);
-  var middle = move.m1a_1.s17_1 / 2;
+  var middle = move.e1a_1.j17_1 / 2;
   var hips = beat(round, middle, 0.5) * speed;
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.008 - 0.008 * hips);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 2.2 * speed + 2.4 * hips);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.008 - 0.008 * hips);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 2.2 * speed + 2.4 * hips);
   reachUnder(_this__u8e3s4, 0.03 * speed);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), -1.2 * hips);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 2.6 * beat(round, middle) * speed);
-  _this__u8e3s4.i1a(Bend_SWAY_getInstance(), -7.0 * beat(round, 0.0) * speed);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 5.0 + 2.0 * beat(round, 0.1, 0.5) * speed);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 1.5 * beat(round, 0.15, 0.5) * speed);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), 14.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 7.0 * beat(round, 0.4, 2.0));
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), -1.2 * hips);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 2.6 * beat(round, middle) * speed);
+  _this__u8e3s4.a1a(Bend_SWAY_getInstance(), -7.0 * beat(round, 0.0) * speed);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 5.0 + 2.0 * beat(round, 0.1, 0.5) * speed);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 1.5 * beat(round, 0.15, 0.5) * speed);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), 14.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 7.0 * beat(round, 0.4, 2.0));
 }
 function trot(_this__u8e3s4, move, round, speed) {
   paw(_this__u8e3s4, move, PetLeg_HIND_LEFT_getInstance(), round, 0.0);
   paw(_this__u8e3s4, move, PetLeg_FRONT_RIGHT_getInstance(), round, 0.02);
   paw(_this__u8e3s4, move, PetLeg_HIND_RIGHT_getInstance(), round, 0.5);
   paw(_this__u8e3s4, move, PetLeg_FRONT_LEFT_getInstance(), round, 0.52);
-  var bounce = beat(round, move.m1a_1.s17_1 + 0.04, 0.5) * speed;
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.012 - 0.016 * bounce);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 2.0 * speed + 1.2 * beat(round, 0.3, 0.5) * speed);
+  var bounce = beat(round, move.e1a_1.j17_1 + 0.04, 0.5) * speed;
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.012 - 0.016 * bounce);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 2.0 * speed + 1.2 * beat(round, 0.3, 0.5) * speed);
   reachUnder(_this__u8e3s4, 0.03 * speed);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 2.0 * beat(round, move.m1a_1.s17_1 / 2) * speed);
-  _this__u8e3s4.i1a(Bend_SWAY_getInstance(), -5.0 * beat(round, 0.0) * speed);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 8.0 * speed - 2.5 * bounce);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 2.0 * beat(round, 0.6, 0.5) * speed);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 4.0 * speed);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), 6.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 6.0 * beat(round, 0.4, 2.0));
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 2.0 * beat(round, move.e1a_1.j17_1 / 2) * speed);
+  _this__u8e3s4.a1a(Bend_SWAY_getInstance(), -5.0 * beat(round, 0.0) * speed);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 8.0 * speed - 2.5 * bounce);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 2.0 * beat(round, 0.6, 0.5) * speed);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 4.0 * speed);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), 6.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 6.0 * beat(round, 0.4, 2.0));
 }
 function gallop(_this__u8e3s4, move, round, speed) {
   paw(_this__u8e3s4, move, PetLeg_HIND_LEFT_getInstance(), round, 0.0);
@@ -11177,60 +11230,60 @@ function gallop(_this__u8e3s4, move, round, speed) {
   reachUnder(_this__u8e3s4, 0.07 * speed);
   var gathered = beat(round, 0.95) * speed;
   var flying = beat(round, 0.445, 0.5) * speed;
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 - 0.03 * flying);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.025 * gathered);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -6.0 * beat(round, 0.3) * speed - 11.0 * gathered);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), 25.0 * gathered);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 16.0 * speed);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 3.0 * beat(round, 0.75) * speed);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 16.0 * speed);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), -16.0 - 12.0 * gathered);
-  _this__u8e3s4.i1a(Bend_TAIL_CURL_getInstance(), 3.0);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 - 0.03 * flying);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.025 * gathered);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -6.0 * beat(round, 0.3) * speed - 11.0 * gathered);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), 25.0 * gathered);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 16.0 * speed);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 3.0 * beat(round, 0.75) * speed);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 16.0 * speed);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), -16.0 - 12.0 * gathered);
+  _this__u8e3s4.a1a(Bend_TAIL_CURL_getInstance(), 3.0);
 }
 function hop(_this__u8e3s4, move, round, speed) {
   paw(_this__u8e3s4, move, PetLeg_HIND_LEFT_getInstance(), round, 0.0);
   paw(_this__u8e3s4, move, PetLeg_HIND_RIGHT_getInstance(), round, 0.02);
   paw(_this__u8e3s4, move, PetLeg_FRONT_LEFT_getInstance(), round, 0.5);
   paw(_this__u8e3s4, move, PetLeg_FRONT_RIGHT_getInstance(), round, 0.58);
-  var lift = move.m1a_1.u17_1;
+  var lift = move.e1a_1.l17_1;
   var pushed = beat(round, 0.42) * speed;
   var gathered = beat(round, 0.95) * speed;
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.012 - lift * (0.35 * speed + 0.5 * beat(round, 0.52) * speed));
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -4.0 - 130.0 * lift * pushed - 4.0 * gathered);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), 16.0 * gathered);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -2.0 + 3.0 * beat(round, 0.8) * speed);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 12.0 + 18.0 * speed);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.012 - lift * (0.35 * speed + 0.5 * beat(round, 0.52) * speed));
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -4.0 - 130.0 * lift * pushed - 4.0 * gathered);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), 16.0 * gathered);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -2.0 + 3.0 * beat(round, 0.8) * speed);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 12.0 + 18.0 * speed);
 }
 function peekaboo(_this__u8e3s4, move, time) {
-  var pops = move.t1a_1 - 1.25;
-  if (move.s1a_1.t12_1) {
+  var pops = move.l1a_1 - 1.25;
+  if (move.k1a_1.h12_1) {
     var out = ease((time - pops) / 0.24);
     var peeks = bump((time - 0.36 * pops) / (0.4 * pops)) + out;
     var hides = ease(time / 0.45) * (1.0 - out);
     var up = bump((time - pops) / 0.36);
-    var before = move.r1a_1;
-    before.a1b();
+    var before = move.j1a_1;
+    before.s1a();
     attend_0(before, move, time, 1.0);
     lieAwake(_this__u8e3s4, move);
-    _this__u8e3s4.i1a(Bend_NECK_getInstance(), 24.0 - 10.0 * peeks);
-    _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 24.0 - 10.0 * peeks);
+    _this__u8e3s4.a1a(Bend_NECK_getInstance(), 24.0 - 10.0 * peeks);
+    _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 24.0 - 10.0 * peeks);
     watchFriend(_this__u8e3s4, move, 0.5 * peeks);
-    _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), -11.0 * hides);
-    _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), (0.26 - 0.13 * peeks) * ease(time / 0.22) * (1.0 - out));
-    _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.05 + 0.21 * hides);
-    _this__u8e3s4.i1a(Bend_FRONT_RIGHT_SIDE_getInstance(), 0.04 * hides);
-    _this__u8e3s4.i1a(Bend_EARS_getInstance(), move.j1a_1.equals(PetKind_RABBIT_getInstance()) ? 66.0 * hides - 40.0 * peeks * (1.0 - out) : 18.0 * hides);
-    _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1 * coerceAtMost(peeks, 1.0));
-    _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.1);
-    _this__u8e3s4.b1b(_this__u8e3s4, before, out);
-    _this__u8e3s4.i1a(Bend_LIFT_getInstance(), 0.09 * up);
-    _this__u8e3s4.i1a(Bend_SHADOW_getInstance(), 1.0 - 0.2 * up);
+    _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), -11.0 * hides);
+    _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), (0.26 - 0.13 * peeks) * ease(time / 0.22) * (1.0 - out));
+    _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.05 + 0.21 * hides);
+    _this__u8e3s4.a1a(Bend_FRONT_RIGHT_SIDE_getInstance(), 0.04 * hides);
+    _this__u8e3s4.a1a(Bend_EARS_getInstance(), move.b1a_1.equals(PetKind_RABBIT_getInstance()) ? 66.0 * hides - 40.0 * peeks * (1.0 - out) : 18.0 * hides);
+    _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1 * coerceAtMost(peeks, 1.0));
+    _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.1);
+    _this__u8e3s4.t1a(_this__u8e3s4, before, out);
+    _this__u8e3s4.a1a(Bend_LIFT_getInstance(), 0.09 * up);
+    _this__u8e3s4.a1a(Bend_SHADOW_getInstance(), 1.0 - 0.2 * up);
     var tmp = Bend_SMILE_getInstance();
     // Inline function 'kotlin.comparisons.maxOf' call
-    var a = _this__u8e3s4.z1a(Bend_SMILE_getInstance());
+    var a = _this__u8e3s4.r1a(Bend_SMILE_getInstance());
     var tmp$ret$0 = Math.max(a, out);
-    _this__u8e3s4.i1a(tmp, tmp$ret$0);
+    _this__u8e3s4.a1a(tmp, tmp$ret$0);
     return Unit_instance;
   }
   if (time < pops)
@@ -11242,183 +11295,183 @@ function peekaboo(_this__u8e3s4, move, time) {
     if (tmp4 >= 0.12) {
       break $l$block;
     }
-    var old = move.r1a_1;
-    old.a1b();
+    var old = move.j1a_1;
+    old.s1a();
     search(old, move, pops);
-    _this__u8e3s4.b1b(old, _this__u8e3s4, ease(tmp4 / 0.12));
+    _this__u8e3s4.t1a(old, _this__u8e3s4, ease(tmp4 / 0.12));
   }
 }
 function search(_this__u8e3s4, move, time) {
   var on = ease(time / 0.5);
-  var side = wave(time, 1.7) * move.v1a_1;
+  var side = wave(time, 1.7) * move.n1a_1;
   attend_0(_this__u8e3s4, move, time);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 + 0.35 * get_lowest(move) * on);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.03 * on);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 16.0 * on);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 + 0.35 * get_lowest(move) * on);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.03 * on);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 16.0 * on);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 9.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 20.0 * side * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.15);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -12.0 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 9.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 20.0 * side * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.15);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -12.0 * on);
 }
 function hopInTurns(_this__u8e3s4, move, time) {
-  var seconds = 0.52 * move.w1a_1;
-  var hops = numberToInt((move.t1a_1 - 0.25) / seconds);
+  var seconds = 0.52 * move.o1a_1;
+  var hops = numberToInt((move.l1a_1 - 0.25) / seconds);
   var hop = numberToInt(time / seconds);
   var together = hop >= (hops - 2 | 0);
-  var mine = hop < hops && (together || (hop % 2 | 0) === 0 === move.s1a_1.t12_1);
+  var mine = hop < hops && (together || (hop % 2 | 0) === 0 === move.k1a_1.h12_1);
   var part = time / seconds % 1.0;
   var up = mine ? bump(part) : 0.0;
   var land = mine ? bump((part - 0.72) / 0.5) + bump((part + 0.22) / 0.44) : 0.0;
   attend_0(_this__u8e3s4, move, time, 1.0);
-  var side = (hop % 4 | 0) < 2 ? move.v1a_1 : -move.v1a_1;
-  _this__u8e3s4.i1a(Bend_LIFT_getInstance(), (together ? 0.15 : 0.12) * up);
-  _this__u8e3s4.i1a(Bend_SHADOW_getInstance(), 1.0 - 0.35 * up);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), (move.q1a_1 ? 0.012 : 0.045) * land);
-  _this__u8e3s4.i1a(Bend_SQUASH_getInstance(), 0.04 * land);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -9.0 * up);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), 13.0 * up * side);
+  var side = (hop % 4 | 0) < 2 ? move.n1a_1 : -move.n1a_1;
+  _this__u8e3s4.a1a(Bend_LIFT_getInstance(), (together ? 0.15 : 0.12) * up);
+  _this__u8e3s4.a1a(Bend_SHADOW_getInstance(), 1.0 - 0.35 * up);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), (move.i1a_1 ? 0.012 : 0.045) * land);
+  _this__u8e3s4.a1a(Bend_SQUASH_getInstance(), 0.04 * land);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -9.0 * up);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), 13.0 * up * side);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + -7.0 * up);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + -7.0 * up);
   if (!mine) {
     var _index_0__fvwizt_0 = Bend_HEAD_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + 7.0 * bump(part));
+    _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + 7.0 * bump(part));
   }
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 11.0 * side * up);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 6.0 - 16.0 * up);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), together ? 1.0 : 0.5);
-  if (move.j1a_1.equals(PetKind_DOG_getInstance())) {
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 11.0 * side * up);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 6.0 - 16.0 * up);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), together ? 1.0 : 0.5);
+  if (move.b1a_1.equals(PetKind_DOG_getInstance())) {
     pant(_this__u8e3s4, time, 0.7);
   }
 }
 function copy(_this__u8e3s4, move, time) {
   var seconds = 1.15;
-  var own = time - 0.15 - (move.s1a_1.t12_1 ? 0.0 : 0.5);
+  var own = time - 0.15 - (move.k1a_1.h12_1 ? 0.0 : 0.5);
   var round = numberToInt(own / seconds);
   var on = own > 0.0 && round < 3 ? during(own % seconds, 0.0, 0.95, 0.26) : 0.0;
   sitWith(_this__u8e3s4, move, time);
-  var what = (imul(round, 1 + (move.u1a_1 % 4 | 0) | 0) + (move.u1a_1 / 7 | 0) | 0) % 5 | 0;
+  var what = (imul(round, 1 + (move.m1a_1 % 4 | 0) | 0) + (move.m1a_1 / 7 | 0) | 0) % 5 | 0;
   switch (what) {
     case 0:
-      _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 27.0 * on);
-      _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 4.0 * on);
+      _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 27.0 * on);
+      _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 4.0 * on);
       break;
     case 1:
-      _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), -27.0 * on);
-      _this__u8e3s4.i1a(Bend_ROLL_getInstance(), -4.0 * on);
+      _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), -27.0 * on);
+      _this__u8e3s4.a1a(Bend_ROLL_getInstance(), -4.0 * on);
       break;
     case 2:
-      if (move.q1a_1) {
+      if (move.i1a_1) {
         var _index_0__fvwizt = Bend_BODY_getInstance();
-        _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 30.0 * on);
+        _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 30.0 * on);
       } else {
-        _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.34 * on);
-        _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), -0.05 + 0.17 * on);
+        _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.34 * on);
+        _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), -0.05 + 0.17 * on);
         var _index_0__fvwizt_0 = Bend_HEAD_getInstance();
-        _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) - 6.0 * on);
+        _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) - 6.0 * on);
       }
 
       break;
     case 3:
       var _index_0__fvwizt_1 = Bend_HEAD_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) - 32.0 * on);
+      _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) - 32.0 * on);
       var _index_0__fvwizt_2 = Bend_NECK_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) - 10.0 * on);
-      _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.5 * on);
-      _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.0 - 0.8 * on);
+      _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) - 10.0 * on);
+      _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.5 * on);
+      _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.0 - 0.8 * on);
       break;
     default:
       var _index_0__fvwizt_3 = Bend_NECK_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt_3, _this__u8e3s4.z1a(_index_0__fvwizt_3) + 16.0 * on);
+      _this__u8e3s4.a1a(_index_0__fvwizt_3, _this__u8e3s4.r1a(_index_0__fvwizt_3) + 16.0 * on);
       var _index_0__fvwizt_4 = Bend_HEAD_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt_4, _this__u8e3s4.z1a(_index_0__fvwizt_4) + 24.0 * on);
-      _this__u8e3s4.i1a(Bend_EARS_getInstance(), 26.0 * on);
+      _this__u8e3s4.a1a(_index_0__fvwizt_4, _this__u8e3s4.r1a(_index_0__fvwizt_4) + 24.0 * on);
+      _this__u8e3s4.a1a(Bend_EARS_getInstance(), 26.0 * on);
       break;
   }
-  var pleased = during(time, move.t1a_1 - 0.85, move.t1a_1 + 0.2);
+  var pleased = during(time, move.l1a_1 - 0.85, move.l1a_1 + 0.2);
   enjoyIt(_this__u8e3s4, pleased, 0.35);
 }
 function boop(_this__u8e3s4, move, time) {
-  var answers = move.t1a_1 - 1.4;
-  var own = move.s1a_1.t12_1 ? time - 0.25 : time - 0.25 - answers / 2;
-  var others = move.s1a_1.t12_1 ? own - answers / 2 : own + answers / 2;
+  var answers = move.l1a_1 - 1.4;
+  var own = move.k1a_1.h12_1 ? time - 0.25 : time - 0.25 - answers / 2;
+  var others = move.k1a_1.h12_1 ? own - answers / 2 : own + answers / 2;
   var on = during(own, 0.0, 0.95, 0.22);
   var tap = bump((own - 0.34) / 0.26);
   var ow = during(others, 0.44, 1.15, 0.12);
-  var size = move.q1a_1 ? 0.6 : 1.0;
+  var size = move.i1a_1 ? 0.6 : 1.0;
   attend_0(_this__u8e3s4, move, time);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.05 * tap - 0.05 * ow - 0.02 * on * (1.0 - tap));
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -11.0 * size * on + 3.0 * ow);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 4.0 * on);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 + 0.025 * ow);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.05 * tap - 0.05 * ow - 0.02 * on * (1.0 - tap));
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -11.0 * size * on + 3.0 * ow);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 4.0 * on);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 + 0.025 * ow);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + (3.0 * on - 12.0 * ow));
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 9.0 * move.v1a_1 * on);
-  var nose = move.s1a_1.w12_1;
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), (mix_0(0.3, coerceIn(nose.ov_1, 0.25, 0.62), tap) + 0.02) * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), mix_0(0.1, coerceAtMost(nose.nv_1 - 0.17, 0.38), tap) * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 12.0 * on + 24.0 * ow);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), (1.12 + 0.1 * ow) * (1.0 - bump((others - 0.4) / 0.24)));
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_GAZE_UP_getInstance(), -9.0 * ow);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.6 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + (3.0 * on - 12.0 * ow));
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 9.0 * move.n1a_1 * on);
+  var nose = move.k1a_1.k12_1;
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), (mix_0(0.3, coerceIn(nose.ov_1, 0.25, 0.62), tap) + 0.02) * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), mix_0(0.1, coerceAtMost(nose.nv_1 - 0.17, 0.38), tap) * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 12.0 * on + 24.0 * ow);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), (1.12 + 0.1 * ow) * (1.0 - bump((others - 0.4) / 0.24)));
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_GAZE_UP_getInstance(), -9.0 * ow);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.6 * on);
 }
 function leapfrog(_this__u8e3s4, move, time) {
-  if (move.s1a_1.t12_1) {
+  if (move.k1a_1.h12_1) {
     var on = ease(time / 0.3);
     attend_0(_this__u8e3s4, move, time);
-    _this__u8e3s4.i1a(Bend_BODY_getInstance(), -9.0 * on);
-    _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -14.0 * on + 18.0 * bump((time - 0.25) / 0.45));
-    _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.15);
+    _this__u8e3s4.a1a(Bend_BODY_getInstance(), -9.0 * on);
+    _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -14.0 * on + 18.0 * bump((time - 0.25) / 0.45));
+    _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.15);
     return Unit_instance;
   }
-  var left = move.s1a_1.a13_1 - time;
+  var left = move.k1a_1.o12_1 - time;
   var low = ease(time / 0.45);
   var scared = ease((0.55 - left) / 0.2) * ease((left + 0.35) / 0.2);
   attend_0(_this__u8e3s4, move, time, 0.0);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), get_lowest(move) * low);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 3.0 * low);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 26.0 * low);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 8.0 * low + 10.0 * scared);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 14.0 * low + 26.0 * scared);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.15 * (1.0 - scared));
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), -34.0 * low);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 6.0 * wave(time, 1.0));
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), get_lowest(move) * low);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 3.0 * low);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 26.0 * low);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 8.0 * low + 10.0 * scared);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 14.0 * low + 26.0 * scared);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.15 * (1.0 - scared));
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), -34.0 * low);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 6.0 * wave(time, 1.0));
 }
 function catchTail(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.4, 0.4);
-  var seconds = 0.74 * move.w1a_1;
-  var caught = during(time, move.t1a_1 - 0.95, move.t1a_1, 0.18);
+  var on = move.q1a(time, 0.4, 0.4);
+  var seconds = 0.74 * move.o1a_1;
+  var caught = during(time, move.l1a_1 - 0.95, move.l1a_1, 0.18);
   var hit = bump(time / seconds % 1.0) * (1.0 - caught);
-  if (move.s1a_1.t12_1) {
+  if (move.k1a_1.h12_1) {
     attend_0(_this__u8e3s4, move, time);
-    _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 + 0.07 * on);
-    _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.05 * caught);
-    _this__u8e3s4.i1a(Bend_BODY_getInstance(), -5.0 * on + 9.0 * caught);
-    _this__u8e3s4.i1a(Bend_NECK_getInstance(), 10.0 * on);
-    _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 9.0 * on + 6.0 * caught);
-    _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 10.0 * wave(time, 2 * seconds) * on);
-    _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 2.5 * wave(time, seconds) * on);
-    _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), (0.14 + 0.16 * hit + 0.05 * caught) * on);
-    _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), (0.13 + 0.11 * hit + 0.1 * caught) * on);
-    _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.17 * caught);
-    _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.2 * caught);
-    _this__u8e3s4.i1a(Bend_EARS_getInstance(), -8.0 + 16.0 * caught);
-    _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.17);
-    _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.2);
+    _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 + 0.07 * on);
+    _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.05 * caught);
+    _this__u8e3s4.a1a(Bend_BODY_getInstance(), -5.0 * on + 9.0 * caught);
+    _this__u8e3s4.a1a(Bend_NECK_getInstance(), 10.0 * on);
+    _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 9.0 * on + 6.0 * caught);
+    _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 10.0 * wave(time, 2 * seconds) * on);
+    _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 2.5 * wave(time, seconds) * on);
+    _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), (0.14 + 0.16 * hit + 0.05 * caught) * on);
+    _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), (0.13 + 0.11 * hit + 0.1 * caught) * on);
+    _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.17 * caught);
+    _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.2 * caught);
+    _this__u8e3s4.a1a(Bend_EARS_getInstance(), -8.0 + 16.0 * caught);
+    _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.17);
+    _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.2);
     return Unit_instance;
   }
   standHappily(_this__u8e3s4, move, time, 0.0);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 52.0 * on);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), 15.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -4.0 * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.8 + 0.4 * caught);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.7 * on * (1.0 - caught));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 12.0 * caught);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), mix_0(4.0, -22.0, on) - 10.0 * caught);
-  _this__u8e3s4.i1a(Bend_TAIL_CURL_getInstance(), -3.0 * on);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 26.0 * wave(time, 2 * seconds) * on * (1.0 - 0.8 * caught));
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 52.0 * on);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), 15.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -4.0 * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.8 + 0.4 * caught);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.7 * on * (1.0 - caught));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 12.0 * caught);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), mix_0(4.0, -22.0, on) - 10.0 * caught);
+  _this__u8e3s4.a1a(Bend_TAIL_CURL_getInstance(), -3.0 * on);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 26.0 * wave(time, 2 * seconds) * on * (1.0 - 0.8 * caught));
 }
 function drink(_this__u8e3s4, move, time) {
   var up = ease((time - 0.45) / 0.35) * (1.0 - ease((time - 2.3 - 0.08) / 0.3));
@@ -11430,48 +11483,48 @@ function drink(_this__u8e3s4, move, time) {
   standHappily(_this__u8e3s4, move, time, 1.0);
   seeItFall(_this__u8e3s4, move, time);
   var _index_0__fvwizt = Bend_BODY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - (move.q1a_1 ? 15.0 : 5.0) * up);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - (move.i1a_1 ? 15.0 : 5.0) * up);
   var _index_0__fvwizt_0 = Bend_NECK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + ((move.q1a_1 ? 4.0 : -8.0) * up + 3.0 * gulp));
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + ((move.i1a_1 ? 4.0 : -8.0) * up + 3.0 * gulp));
   var _index_0__fvwizt_1 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) - (30.0 * up - 5.0 * gulp + 7.0 * lick));
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) - (30.0 * up - 5.0 * gulp + 7.0 * lick));
   var _index_0__fvwizt_2 = Bend_SHIFT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) + 0.015 * up);
+  _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) + 0.015 * up);
   var _index_0__fvwizt_3 = Bend_SINK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_3, _this__u8e3s4.z1a(_index_0__fvwizt_3) + (0.008 * gulp - 0.02 * magic));
+  _this__u8e3s4.a1a(_index_0__fvwizt_3, _this__u8e3s4.r1a(_index_0__fvwizt_3) + (0.008 * gulp - 0.02 * magic));
   var _index_0__fvwizt_4 = Bend_HEAD_TILT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_4, _this__u8e3s4.z1a(_index_0__fvwizt_4) + (8.0 * lick + 7.0 * wave(time, 0.17) * magic));
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), maxOf(_this__u8e3s4.z1a(Bend_MOUTH_getInstance()), new Float32Array([(0.75 - 0.3 * gulp) * up, 0.34 * lick, 0.3 * magic])));
-  _this__u8e3s4.i1a(Bend_TONGUE_getInstance(), lick);
+  _this__u8e3s4.a1a(_index_0__fvwizt_4, _this__u8e3s4.r1a(_index_0__fvwizt_4) + (8.0 * lick + 7.0 * wave(time, 0.17) * magic));
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), maxOf(_this__u8e3s4.r1a(Bend_MOUTH_getInstance()), new Float32Array([(0.75 - 0.3 * gulp) * up, 0.34 * lick, 0.3 * magic])));
+  _this__u8e3s4.a1a(Bend_TONGUE_getInstance(), lick);
   var _index_0__fvwizt_5 = Bend_SWAY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_5, _this__u8e3s4.z1a(_index_0__fvwizt_5) + 5.0 * wave(time, 0.15) * magic);
+  _this__u8e3s4.a1a(_index_0__fvwizt_5, _this__u8e3s4.r1a(_index_0__fvwizt_5) + 5.0 * wave(time, 0.15) * magic);
   var _index_0__fvwizt_6 = Bend_ROLL_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_6, _this__u8e3s4.z1a(_index_0__fvwizt_6) + 3.0 * wave(time - 0.04, 0.15) * magic);
-  _this__u8e3s4.i1a(Bend_SQUASH_getInstance(), 0.012 * gulp + 0.05 * wave(time, 0.42) * magic);
+  _this__u8e3s4.a1a(_index_0__fvwizt_6, _this__u8e3s4.r1a(_index_0__fvwizt_6) + 3.0 * wave(time - 0.04, 0.15) * magic);
+  _this__u8e3s4.a1a(Bend_SQUASH_getInstance(), 0.012 * gulp + 0.05 * wave(time, 0.42) * magic);
   var _index_0__fvwizt_7 = Bend_EARS_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_7, _this__u8e3s4.z1a(_index_0__fvwizt_7) + (7.0 * up + 5.0 * gulp - 14.0 * magic));
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), mix_0(mix_0(_this__u8e3s4.z1a(Bend_EYES_getInstance()), 0.12, 0.9 * gulps), 1.26, magic));
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.0 + 0.25 * magic);
+  _this__u8e3s4.a1a(_index_0__fvwizt_7, _this__u8e3s4.r1a(_index_0__fvwizt_7) + (7.0 * up + 5.0 * gulp - 14.0 * magic));
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), mix_0(mix_0(_this__u8e3s4.r1a(Bend_EYES_getInstance()), 0.12, 0.9 * gulps), 1.26, magic));
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.0 + 0.25 * magic);
   var tmp = Bend_SMILE_getInstance();
-  var tmp0 = _this__u8e3s4.z1a(Bend_SMILE_getInstance());
+  var tmp0 = _this__u8e3s4.r1a(Bend_SMILE_getInstance());
   // Inline function 'kotlin.comparisons.maxOf' call
   var c = 0.7 * lick;
   var tmp$ret$0 = Math.max(tmp0, done, c);
-  _this__u8e3s4.i1a(tmp, tmp$ret$0);
+  _this__u8e3s4.a1a(tmp, tmp$ret$0);
   faceUser(_this__u8e3s4, move, ease((time - 2.3 - 0.2) / 0.35));
-  if (move.j1a_1.equals(PetKind_CAT_getInstance())) {
+  if (move.b1a_1.equals(PetKind_CAT_getInstance())) {
     var _index_0__fvwizt_8 = Bend_TAIL_LIFT_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_8, _this__u8e3s4.z1a(_index_0__fvwizt_8) + 8.0 * magic);
+    _this__u8e3s4.a1a(_index_0__fvwizt_8, _this__u8e3s4.r1a(_index_0__fvwizt_8) + 8.0 * magic);
   }
 }
 function moveLikeAGuineaPig(_this__u8e3s4, move, time) {
-  switch (move.k1a_1.ss_1.g3_1) {
+  switch (move.c1a_1.ss_1.g3_1) {
     case 0:
     case 25:
       munch(_this__u8e3s4, move, time);
       break;
     case 1:
-      if (chance(move.u1a_1, 5) < 0.35) {
+      if (chance(move.m1a_1, 5) < 0.35) {
         standUp(_this__u8e3s4, time);
       } else {
         listen(_this__u8e3s4, move, time);
@@ -11502,15 +11555,15 @@ function moveLikeAGuineaPig(_this__u8e3s4, move, time) {
     case 18:
     case 20:
       moveLikeARabbit(_this__u8e3s4, move, time);
-      if (_this__u8e3s4.z1a(Bend_BODY_getInstance()) > 0.0) {
+      if (_this__u8e3s4.r1a(Bend_BODY_getInstance()) > 0.0) {
         var _index_0__fvwizt = Bend_BODY_getInstance();
-        _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) * 0.45);
+        _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) * 0.45);
       }
 
       var _index_0__fvwizt_0 = Bend_HIND_LEFT_UP_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) * 0.6);
+      _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) * 0.6);
       var _index_0__fvwizt_1 = Bend_HIND_RIGHT_UP_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) * 0.6);
+      _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) * 0.6);
       break;
     default:
       moveLikeARabbit(_this__u8e3s4, move, time);
@@ -11520,209 +11573,209 @@ function moveLikeAGuineaPig(_this__u8e3s4, move, time) {
 function munch(_this__u8e3s4, move, time) {
   var chews = bump(time / 5.2 % 1.0 * 1.6);
   loaf(_this__u8e3s4, time);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -3.0);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -3.0);
   var tmp = Bend_HEAD_getInstance();
   // Inline function 'kotlin.math.abs' call
   var x = wave(time, 0.36);
   var tmp$ret$0 = Math.abs(x);
-  _this__u8e3s4.i1a(tmp, 1.0 + 1.2 * tmp$ret$0 * chews);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 3.0 * wave(time, 4.4) * move.v1a_1);
+  _this__u8e3s4.a1a(tmp, 1.0 + 1.2 * tmp$ret$0 * chews);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 3.0 * wave(time, 4.4) * move.n1a_1);
   var tmp_0 = Bend_MOUTH_getInstance();
   // Inline function 'kotlin.math.abs' call
   var x_0 = wave(time, 0.36);
   var tmp$ret$1 = Math.abs(x_0);
-  _this__u8e3s4.i1a(tmp_0, 0.13 * tmp$ret$1 * chews);
+  _this__u8e3s4.a1a(tmp_0, 0.13 * tmp$ret$1 * chews);
 }
 function listen(_this__u8e3s4, move, time) {
   var up = ease(time / 0.18);
-  var side = move.v1a_1 * (1.0 - 2.0 * ease((time - 1.7) / 0.2));
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.034 - 0.03 * up);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.015 * up);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -13.0 * up);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), -6.0 * up);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -10.0 * up);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 21.0 * side * up);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), -5.0 * side * up);
-  _this__u8e3s4.i1a(Bend_GAZE_getInstance(), 7.0 * side);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.14);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.0);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -14.0 * up);
-  _this__u8e3s4.i1a(Bend_EAR_LEFT_TURN_getInstance(), 30.0 * bump((time - 0.9) / 0.5));
+  var side = move.n1a_1 * (1.0 - 2.0 * ease((time - 1.7) / 0.2));
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.034 - 0.03 * up);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.015 * up);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -13.0 * up);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), -6.0 * up);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -10.0 * up);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 21.0 * side * up);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), -5.0 * side * up);
+  _this__u8e3s4.a1a(Bend_GAZE_getInstance(), 7.0 * side);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.14);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.0);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -14.0 * up);
+  _this__u8e3s4.a1a(Bend_EAR_LEFT_TURN_getInstance(), 30.0 * bump((time - 0.9) / 0.5));
   twitch(_this__u8e3s4, time);
 }
 function washNose(_this__u8e3s4, time) {
   var rub = wave(time, 0.3) * ease(wave(time, 2.2) * 2.0 + 1.2);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.01);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.01);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -40.0);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 26.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 17.0 + 4.0 * rub);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 7.0 * wave(time, 2.2));
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.0);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.6);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 16.0 + 5.0 * rub);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.235 + 0.022 * rub);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.235 + 0.022 * rub);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.1);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.1);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.01);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.01);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -40.0);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 26.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 17.0 + 4.0 * rub);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 7.0 * wave(time, 2.2));
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.6);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 16.0 + 5.0 * rub);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.235 + 0.022 * rub);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.235 + 0.022 * rub);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.1);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.1);
 }
 function stretchALeg(_this__u8e3s4, move, time) {
-  var done = time / move.t1a_1;
+  var done = time / move.l1a_1;
   var all = bump(done);
   var front = bump(done * 1.5);
   var back = bump((done - 0.32) * 1.5);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.02 * all);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.03 * front + 0.045 * back);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 11.0 * front - 7.0 * back);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -14.0 * all);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.08 * front);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.08 * front);
-  _this__u8e3s4.i1a(move.v1a_1 > 0.0 ? Bend_HIND_LEFT_FORWARD_getInstance() : Bend_HIND_RIGHT_FORWARD_getInstance(), -0.085 * back);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.0 - all);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.5 * all);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 26.0 * all);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), all * all);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.02 * all);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.03 * front + 0.045 * back);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 11.0 * front - 7.0 * back);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -14.0 * all);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.08 * front);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.08 * front);
+  _this__u8e3s4.a1a(move.n1a_1 > 0.0 ? Bend_HIND_LEFT_FORWARD_getInstance() : Bend_HIND_RIGHT_FORWARD_getInstance(), -0.085 * back);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.0 - all);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.5 * all);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 26.0 * all);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), all * all);
 }
 function flop(_this__u8e3s4, move, time) {
   nap(_this__u8e3s4, time, 0.9);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), 15.0 * move.v1a_1);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 6.0 * move.v1a_1);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 24.0);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), 15.0 * move.n1a_1);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 6.0 * move.n1a_1);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 24.0);
   var tmp = Bend_MOUTH_getInstance();
   // Inline function 'kotlin.math.abs' call
   var x = wave(time, 0.34);
   var tmp$ret$0 = Math.abs(x);
-  _this__u8e3s4.i1a(tmp, 0.1 * tmp$ret$0 * bump((time % 7.0 - 4.0) / 1.6));
+  _this__u8e3s4.a1a(tmp, 0.1 * tmp$ret$0 * bump((time % 7.0 - 4.0) / 1.6));
 }
 function nibble(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.25, 0.25);
+  var on = move.q1a(time, 0.25, 0.25);
   var up = bump(time / 1.5 % 1.0 * 1.5 - 0.5) * on;
   // Inline function 'kotlin.math.abs' call
   var x = wave(time, 0.2);
   var chew = Math.abs(x);
   loaf(_this__u8e3s4, time);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.02 * on);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 3.0 * on - 8.0 * up);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 13.0 * on - 12.0 * up);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 23.0 * on - 25.0 * up + 2.5 * chew * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 9.0 * wave(time, 3.0) * move.v1a_1 * on);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.2 * chew * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.08);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 6.0 + 4.0 * chew);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.02 * on);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 3.0 * on - 8.0 * up);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 13.0 * on - 12.0 * up);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 23.0 * on - 25.0 * up + 2.5 * chew * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 9.0 * wave(time, 3.0) * move.n1a_1 * on);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.2 * chew * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.08);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 6.0 + 4.0 * chew);
 }
 function chatter(_this__u8e3s4, move, time) {
   loaf(_this__u8e3s4, time);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.012);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -7.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -13.0 + 0.8 * wave(time, 0.09));
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), -26.0 * move.v1a_1);
-  _this__u8e3s4.i1a(Bend_GAZE_getInstance(), 12.0 * move.v1a_1);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 2.0 * wave(time, 1.3));
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.1 + 0.08 * wave(time, 0.09));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 26.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.68);
-  _this__u8e3s4.i1a(Bend_BROW_getInstance(), 17.0);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.012);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -7.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -13.0 + 0.8 * wave(time, 0.09));
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), -26.0 * move.n1a_1);
+  _this__u8e3s4.a1a(Bend_GAZE_getInstance(), 12.0 * move.n1a_1);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 2.0 * wave(time, 1.3));
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.1 + 0.08 * wave(time, 0.09));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 26.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.68);
+  _this__u8e3s4.a1a(Bend_BROW_getInstance(), 17.0);
 }
 function popcorn(_this__u8e3s4, time) {
   var hop = numberToInt(time / 0.46);
   var up = bump(time / 0.46 % 1.0 / 0.86);
   var side = (hop % 2 | 0) === 0 ? 1.0 : -1.0;
   var kick = (hop % 3 | 0) === 1 ? 14.0 : -17.0;
-  _this__u8e3s4.i1a(Bend_LIFT_getInstance(), 0.2 * up);
-  _this__u8e3s4.i1a(Bend_SHADOW_getInstance(), 1.0 - 0.4 * up);
-  _this__u8e3s4.i1a(Bend_LOOSE_getInstance(), ease(up * 2.0));
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.02 * (1.0 - up));
-  _this__u8e3s4.i1a(Bend_SQUASH_getInstance(), 0.03 * (1.0 - up));
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), kick * up);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 9.0 * up * side);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), 30.0 * up * side);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -6.0 * up);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), -13.0 * up * side);
-  _this__u8e3s4.i1a(Bend_FRONT_HANG_getInstance(), -0.1);
-  _this__u8e3s4.i1a(Bend_FRONT_REACH_getInstance(), 0.05);
-  _this__u8e3s4.i1a(Bend_HIND_HANG_getInstance(), -0.12);
-  _this__u8e3s4.i1a(Bend_HIND_REACH_getInstance(), -0.1);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 14.0 - 30.0 * up);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.6);
+  _this__u8e3s4.a1a(Bend_LIFT_getInstance(), 0.2 * up);
+  _this__u8e3s4.a1a(Bend_SHADOW_getInstance(), 1.0 - 0.4 * up);
+  _this__u8e3s4.a1a(Bend_LOOSE_getInstance(), ease(up * 2.0));
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.02 * (1.0 - up));
+  _this__u8e3s4.a1a(Bend_SQUASH_getInstance(), 0.03 * (1.0 - up));
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), kick * up);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 9.0 * up * side);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), 30.0 * up * side);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -6.0 * up);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), -13.0 * up * side);
+  _this__u8e3s4.a1a(Bend_FRONT_HANG_getInstance(), -0.1);
+  _this__u8e3s4.a1a(Bend_FRONT_REACH_getInstance(), 0.05);
+  _this__u8e3s4.a1a(Bend_HIND_HANG_getInstance(), -0.12);
+  _this__u8e3s4.a1a(Bend_HIND_REACH_getInstance(), -0.1);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 14.0 - 30.0 * up);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.6);
 }
 function bliss(_this__u8e3s4, move, time) {
   nap(_this__u8e3s4, time);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.048);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 0.5 * wave(time, 0.085));
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 8.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -5.0 - 5.0 * pushes(move, time, 1.7));
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 11.0 * sways(move, time, 2.8) * move.v1a_1);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 14.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.45 * pushes(move, time, 2.6));
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 1.0);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.048);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 0.5 * wave(time, 0.085));
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 8.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -5.0 - 5.0 * pushes(move, time, 1.7));
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 11.0 * sways(move, time, 2.8) * move.n1a_1);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 14.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.45 * pushes(move, time, 2.6));
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 1.0);
 }
 function wheek(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.22, 0.3);
-  var seconds = 0.37 * move.w1a_1;
-  var calls = numberToInt((move.t1a_1 - 0.35) / seconds);
+  var on = move.q1a(time, 0.22, 0.3);
+  var seconds = 0.37 * move.o1a_1;
+  var calls = numberToInt((move.l1a_1 - 0.35) / seconds);
   var part = (time - 0.12) / seconds;
   var voice = part > 0.0 && part < calls ? bump(part % 1.0) : 0.0;
   loaf(_this__u8e3s4, time);
   faceUser(_this__u8e3s4, move);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.034 - 0.022 * on);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -9.0 * on - 9.0 * voice);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), -8.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -12.0 * on - 9.0 * voice);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 7.0 * move.v1a_1 * on);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.05 * voice);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.035 * voice);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.75 * voice);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -14.0 * on + 12.0 * voice);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.14 - 0.2 * voice);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.05);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.034 - 0.022 * on);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -9.0 * on - 9.0 * voice);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), -8.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -12.0 * on - 9.0 * voice);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 7.0 * move.n1a_1 * on);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.05 * voice);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.035 * voice);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.75 * voice);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -14.0 * on + 12.0 * voice);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.14 - 0.2 * voice);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.05);
 }
 function rumble(_this__u8e3s4, move, time) {
-  var on = move.c1b(time);
-  var beat = wave(time, 0.92 * move.w1a_1) * on * (0.65 + 0.4 * sways(move, time, 4.3));
+  var on = move.u1a(time);
+  var beat = wave(time, 0.92 * move.o1a_1) * on * (0.65 + 0.4 * sways(move, time, 4.3));
   standHappily(_this__u8e3s4, move, time, 1.0);
   faceUser(_this__u8e3s4, move, 0.8);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.012 + 0.012 * on);
-  _this__u8e3s4.i1a(Bend_SWAY_getInstance(), 17.0 * beat);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), -16.0 * beat);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 5.0 * beat + 0.6 * wave(time, 0.085) * on);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 4.0 * on);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 5.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 3.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), -7.0 * beat);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_UP_getInstance(), 0.022 * coerceAtLeast_1(beat, 0.0));
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_UP_getInstance(), 0.022 * coerceAtLeast_1(-beat, 0.0));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 12.0 * on);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.012 + 0.012 * on);
+  _this__u8e3s4.a1a(Bend_SWAY_getInstance(), 17.0 * beat);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), -16.0 * beat);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 5.0 * beat + 0.6 * wave(time, 0.085) * on);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 4.0 * on);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 5.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 3.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), -7.0 * beat);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_UP_getInstance(), 0.022 * coerceAtLeast_1(beat, 0.0));
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_UP_getInstance(), 0.022 * coerceAtLeast_1(-beat, 0.0));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 12.0 * on);
   enjoyIt(_this__u8e3s4, on, 0.55);
 }
 function beg_0(_this__u8e3s4, move, time) {
-  var on = move.c1b(time);
-  var hopes = ease((time - 0.45 * move.t1a_1) / 0.3);
+  var on = move.u1a(time);
+  var hopes = ease((time - 0.45 * move.l1a_1) / 0.3);
   nibble(_this__u8e3s4, move, time);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_BODY_getInstance()), -15.0, hopes * on));
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_NECK_getInstance()), -9.0, hopes * on));
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_HEAD_getInstance()), -16.0, hopes * on));
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_BODY_getInstance()), -15.0, hopes * on));
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_NECK_getInstance()), -9.0, hopes * on));
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_HEAD_getInstance()), -16.0, hopes * on));
   faceUser(_this__u8e3s4, move, on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 14.0 * move.v1a_1 * hopes * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.08 + 0.1 * hopes);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 0.95 + 0.2 * hopes);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.4 * hopes * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 14.0 * move.n1a_1 * hopes * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.08 + 0.1 * hopes);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 0.95 + 0.2 * hopes);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.4 * hopes * on);
 }
 function spin(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.25, 0.4);
+  var on = move.q1a(time, 0.25, 0.4);
   standHappily(_this__u8e3s4, move, time, 1.0);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 + 0.012 * wave(time, 0.3));
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), 16.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 8.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 5.0 * on);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), -4.0 * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.12);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.05);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 10.0 * on);
-  if (move.j1a_1.equals(PetKind_DOG_getInstance())) {
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 + 0.012 * wave(time, 0.3));
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), 16.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 8.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 5.0 * on);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), -4.0 * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.12);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.05);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 10.0 * on);
+  if (move.b1a_1.equals(PetKind_DOG_getInstance())) {
     pant(_this__u8e3s4, time, on);
   } else {
-    _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.5 * on);
+    _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.5 * on);
   }
 }
 function pounce(_this__u8e3s4, move, time) {
@@ -11731,318 +11784,318 @@ function pounce(_this__u8e3s4, move, time) {
   var caught = ease((time - 1.27) / 0.22) * ease((2.05 - time) / 0.3);
   var ready = 1.0 - ease((time - 0.86) / 0.2);
   lurk(_this__u8e3s4, move, time);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.13 * ready + 0.05 * caught);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.13 * ready + 0.05 * caught);
   var _index_0__fvwizt = Bend_ROLL_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) * ready);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) * ready);
   var _index_0__fvwizt_0 = Bend_SWAY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) * ready);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 6.0 * ready - 14.0 * up + 13.0 * caught);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 8.0 + 8.0 * caught);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 4.0 * ready - 4.0 * up + 24.0 * caught);
-  _this__u8e3s4.i1a(Bend_LIFT_getInstance(), 0.19 * up);
-  _this__u8e3s4.i1a(Bend_SHADOW_getInstance(), 1.0 - 0.3 * up);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.13 * up);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.1 * up);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.13 * up + 0.1 * caught);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.1 * up + 0.1 * caught);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_FORWARD_getInstance(), -0.09 * up);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_FORWARD_getInstance(), -0.07 * up);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 14.0 * ready - 8.0 * caught);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), -30.0 * ready + 10.0 * up);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) * ready);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 6.0 * ready - 14.0 * up + 13.0 * caught);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 8.0 + 8.0 * caught);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 4.0 * ready - 4.0 * up + 24.0 * caught);
+  _this__u8e3s4.a1a(Bend_LIFT_getInstance(), 0.19 * up);
+  _this__u8e3s4.a1a(Bend_SHADOW_getInstance(), 1.0 - 0.3 * up);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.13 * up);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.1 * up);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.13 * up + 0.1 * caught);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.1 * up + 0.1 * caught);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_FORWARD_getInstance(), -0.09 * up);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_FORWARD_getInstance(), -0.07 * up);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 14.0 * ready - 8.0 * caught);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), -30.0 * ready + 10.0 * up);
 }
 function askToPlay(_this__u8e3s4, move, time) {
   bow(_this__u8e3s4, time);
-  var woof = bump((time - move.t1a_1 + 0.75) / 0.3);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 0.0);
+  var woof = bump((time - move.l1a_1 + 0.75) / 0.3);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 0.0);
   faceUser(_this__u8e3s4, move, 0.6);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 8.0 * woof);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 8.0 * woof);
   var tmp = Bend_MOUTH_getInstance();
-  var tmp0 = _this__u8e3s4.z1a(Bend_MOUTH_getInstance());
+  var tmp0 = _this__u8e3s4.r1a(Bend_MOUTH_getInstance());
   // Inline function 'kotlin.comparisons.maxOf' call
   var b = 0.95 * woof;
   var tmp$ret$0 = Math.max(tmp0, b);
-  _this__u8e3s4.i1a(tmp, tmp$ret$0);
+  _this__u8e3s4.a1a(tmp, tmp$ret$0);
 }
 function wiggle(_this__u8e3s4, move, time) {
-  var on = move.c1b(time);
-  var beat = wave(time, 0.44 * move.w1a_1) * on;
+  var on = move.u1a(time);
+  var beat = wave(time, 0.44 * move.o1a_1) * on;
   standHappily(_this__u8e3s4, move, time, 1.0);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.045 * on);
-  _this__u8e3s4.i1a(Bend_SWAY_getInstance(), 15.0 * beat);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), -20.0 * beat);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 3.0 * beat);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 8.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 2.0 * on);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.045 * on);
+  _this__u8e3s4.a1a(Bend_SWAY_getInstance(), 15.0 * beat);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), -20.0 * beat);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 3.0 * beat);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 8.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 2.0 * on);
   faceUser(_this__u8e3s4, move);
   var _index_0__fvwizt = Bend_HEAD_TURN_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 10.0 * beat);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), -8.0 * beat);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 24.0 * wave(time - 0.06, 0.44 * move.w1a_1));
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_UP_getInstance(), 0.022 * coerceAtLeast_1(beat, 0.0));
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_UP_getInstance(), 0.022 * coerceAtLeast_1(-beat, 0.0));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 24.0 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 10.0 * beat);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), -8.0 * beat);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 24.0 * wave(time - 0.06, 0.44 * move.o1a_1));
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_UP_getInstance(), 0.022 * coerceAtLeast_1(beat, 0.0));
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_UP_getInstance(), 0.022 * coerceAtLeast_1(-beat, 0.0));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 24.0 * on);
   enjoyIt(_this__u8e3s4, on, 0.5);
   pant(_this__u8e3s4, time, 0.8 * on);
 }
 function flick(_this__u8e3s4, move, time) {
   var part = time / 0.62;
   var up = part < 2.0 ? bump(part % 1.0) : 0.0;
-  var side = part < 1.0 ? move.v1a_1 : -move.v1a_1;
+  var side = part < 1.0 ? move.n1a_1 : -move.n1a_1;
   loaf(_this__u8e3s4, time);
-  _this__u8e3s4.i1a(Bend_LIFT_getInstance(), 0.085 * up);
-  _this__u8e3s4.i1a(Bend_SHADOW_getInstance(), 1.0 - 0.2 * up);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -8.0 - 14.0 * up);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), 30.0 * up * side);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 20.0 * wave(time, 0.21) * up);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 18.0 * up * side);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -8.0 * up);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 14.0 * up);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.05);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.6);
+  _this__u8e3s4.a1a(Bend_LIFT_getInstance(), 0.085 * up);
+  _this__u8e3s4.a1a(Bend_SHADOW_getInstance(), 1.0 - 0.2 * up);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -8.0 - 14.0 * up);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), 30.0 * up * side);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 20.0 * wave(time, 0.21) * up);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 18.0 * up * side);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -8.0 * up);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 14.0 * up);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.05);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.6);
 }
 function meow(_this__u8e3s4, move, time) {
-  var on = move.c1b(time);
+  var on = move.u1a(time);
   var voice = bump((time - 0.2) / 0.5) + 0.85 * bump((time - 0.85) / 0.45);
   standHappily(_this__u8e3s4, move, time, on);
   faceUser(_this__u8e3s4, move);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 - 0.035 * voice);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.02 * voice);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -8.0 * voice);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), -8.0 * voice);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -7.0 * on - 12.0 * voice);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 8.0 * move.v1a_1 * on);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.9 * voice);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.08 - 0.6 * voice);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.0);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -6.0 + 10.0 * voice);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 - 0.035 * voice);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.02 * voice);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -8.0 * voice);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), -8.0 * voice);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -7.0 * on - 12.0 * voice);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 8.0 * move.n1a_1 * on);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.9 * voice);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.08 - 0.6 * voice);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.0);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -6.0 + 10.0 * voice);
 }
 function bark(_this__u8e3s4, move, time) {
-  var seconds = 0.47 * move.w1a_1;
-  var barks = numberToInt((move.t1a_1 - 0.2) / seconds);
+  var seconds = 0.47 * move.o1a_1;
+  var barks = numberToInt((move.l1a_1 - 0.2) / seconds);
   var up = time < barks * seconds ? bump(time % seconds / (0.85 * seconds)) : 0.0;
   standHappily(_this__u8e3s4, move, time, 1.0);
   faceUser(_this__u8e3s4, move);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.045 * (1.0 - up));
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -16.0 * up);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -4.0 - 9.0 * up);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.13 * up);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.11 * up);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.05 * up);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.03 * up);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 8.0 - 28.0 * up);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.9 * up);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.35);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.045 * (1.0 - up));
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -16.0 * up);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -4.0 - 9.0 * up);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.13 * up);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.11 * up);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.05 * up);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.03 * up);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 8.0 - 28.0 * up);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.9 * up);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.35);
 }
 function reachUp(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.4, 0.45);
-  if (move.q1a_1) {
+  var on = move.q1a(time, 0.4, 0.45);
+  if (move.i1a_1) {
     standUp(_this__u8e3s4, 0.4 * on);
-    _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 0.0);
-    _this__u8e3s4.i1a(Bend_GAZE_getInstance(), 0.0);
+    _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 0.0);
+    _this__u8e3s4.a1a(Bend_GAZE_getInstance(), 0.0);
     twitch(_this__u8e3s4, time);
   } else {
     rise(_this__u8e3s4, move, time, on);
   }
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -14.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 9.0 * wave(time, 1.6) * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -14.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 9.0 * wave(time, 1.6) * on);
   faceUser(_this__u8e3s4, move);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.05);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.4 * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.05);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.4 * on);
 }
 function dance(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.35, 0.4);
+  var on = move.q1a(time, 0.35, 0.4);
   rise(_this__u8e3s4, move, time, on);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), (0.07 + 0.025 * wave(time, 0.4)) * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -10.0 * on);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 18.0 * wave(time, 0.25));
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), (0.07 + 0.025 * wave(time, 0.4)) * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -10.0 * on);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 18.0 * wave(time, 0.25));
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1);
 }
 function rise(_this__u8e3s4, move, time, on) {
-  var tread = wave(time, 0.6 * move.w1a_1);
+  var tread = wave(time, 0.6 * move.o1a_1);
   standHappily(_this__u8e3s4, move, time, 1.0 - on);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.045 * on);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.03 * on);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -50.0 * on);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), -4.0 * on);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 12.0 * on);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.05 * on);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.0);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), (0.36 + 0.05 * tread) * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), (0.36 - 0.05 * tread) * on);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.06 * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.06 * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -8.0);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_TAIL_LIFT_getInstance()), -16.0, on));
-  if (move.j1a_1.equals(PetKind_DOG_getInstance())) {
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.045 * on);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.03 * on);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -50.0 * on);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), -4.0 * on);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 12.0 * on);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.05 * on);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), (0.36 + 0.05 * tread) * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), (0.36 - 0.05 * tread) * on);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.06 * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.06 * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -8.0);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_TAIL_LIFT_getInstance()), -16.0, on));
+  if (move.b1a_1.equals(PetKind_DOG_getInstance())) {
     pant(_this__u8e3s4, time, 0.8 * on);
   }
 }
 function givePaw_0(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.35, 0.4);
+  var on = move.q1a(time, 0.35, 0.4);
   settle_0(_this__u8e3s4, move, time);
   faceUser(_this__u8e3s4, move, on);
-  if (move.j1a_1.equals(PetKind_CAT_getInstance())) {
+  if (move.b1a_1.equals(PetKind_CAT_getInstance())) {
     var pat = bump((time - 0.55) / 0.4) + bump((time - 1.1) / 0.4);
     var _index_0__fvwizt = Bend_BODY_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 6.0 * on);
-    _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), (0.47 - 0.1 * pat) * on);
-    _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), -0.05 + (0.2 + 0.06 * pat) * on);
+    _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 6.0 * on);
+    _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), (0.47 - 0.1 * pat) * on);
+    _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), -0.05 + (0.2 + 0.06 * pat) * on);
   } else {
     var _index_0__fvwizt_0 = Bend_BODY_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) - 4.0 * on);
-    _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), (0.36 + 0.03 * wave(time, 0.5)) * on);
-    _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), -0.05 + 0.24 * on);
+    _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) - 4.0 * on);
+    _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), (0.36 + 0.03 * wave(time, 0.5)) * on);
+    _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), -0.05 + 0.24 * on);
     pant(_this__u8e3s4, time, 0.7 * ease((time - 0.7) / 0.3) * on);
   }
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), -4.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 15.0 * move.v1a_1 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -5.0 * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.05);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -10.0 * on);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), -4.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 15.0 * move.n1a_1 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -5.0 * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.05);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -10.0 * on);
 }
 function shake(_this__u8e3s4, move, time) {
-  var end = move.t1a_1 - 0.3;
+  var end = move.l1a_1 - 0.3;
   var on = ease(time / 0.15) * ease((end - time) / 0.2);
   standHappily(_this__u8e3s4, move, time, 1.0 - on);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 + 0.02 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 9.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 25.0 * shake$part(time, end, 0.0));
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 8.0 * shake$part(time, end, 0.07));
-  _this__u8e3s4.i1a(Bend_SWAY_getInstance(), 5.0 * shake$part(time, end, 0.1));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 16.0 * on + 20.0 * shake$part(time, end, 0.03));
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 + 0.02 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 9.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 25.0 * shake$part(time, end, 0.0));
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 8.0 * shake$part(time, end, 0.07));
+  _this__u8e3s4.a1a(Bend_SWAY_getInstance(), 5.0 * shake$part(time, end, 0.1));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 16.0 * on + 20.0 * shake$part(time, end, 0.03));
   var _index_0__fvwizt = Bend_TAIL_SWAY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 26.0 * shake$part(time, end, 0.16));
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 26.0 * shake$part(time, end, 0.16));
   enjoyIt(_this__u8e3s4, ease(time / 0.12), 0.55 * (1.0 - on));
 }
 function shake$part($time, end, late) {
   return wave($time - late, 0.15) * ease(($time - late) / 0.14) * ease((end + late - $time) / 0.3);
 }
 function greet_0(_this__u8e3s4, move, time) {
-  var near = ease((time - 0.15) / 0.55) * ease((move.t1a_1 - time) / 0.3);
+  var near = ease((time - 0.15) / 0.55) * ease((move.l1a_1 - time) / 0.3);
   var sniff = wave(time, 0.3) * bump(time / 0.9 % 1.0);
   stand_0(_this__u8e3s4, time);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), move.q1a_1 ? 0.0 : -10.0);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.0);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.03 * (1.0 - near));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), move.i1a_1 ? 0.0 : -10.0);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.0);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.03 * (1.0 - near));
   reach(_this__u8e3s4, move, near);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 2.5 * sniff);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 4.0 * wave(time, 2.1));
-  if (move.j1a_1.equals(PetKind_DOG_getInstance())) {
-    _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 13.0 * wave(time, 0.34));
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 2.5 * sniff);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 4.0 * wave(time, 2.1));
+  if (move.b1a_1.equals(PetKind_DOG_getInstance())) {
+    _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 13.0 * wave(time, 0.34));
   }
 }
 function rubCheeks(_this__u8e3s4, move, time) {
-  var on = move.c1b(time, 0.4);
-  var seconds = 1.15 * move.w1a_1;
-  var push = bump((time / seconds + (move.s1a_1.t12_1 ? 0.0 : 0.5)) % 1.0) * on;
+  var on = move.u1a(time, 0.4);
+  var seconds = 1.15 * move.o1a_1;
+  var push = bump((time / seconds + (move.k1a_1.h12_1 ? 0.0 : 0.5)) % 1.0) * on;
   var rub = wave(time, 2 * seconds) * on;
   attend_0(_this__u8e3s4, move, time);
   reach(_this__u8e3s4, move, on);
   var _index_0__fvwizt = Bend_SHIFT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + (0.05 + 0.02 * push) * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + (0.05 + 0.02 * push) * on);
   var _index_0__fvwizt_0 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + (9.0 * on - 20.0 * push));
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), get_passes(move) * (16.0 + 7.0 * rub) * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), get_passes(move) * (17.0 + 7.0 * rub) * on);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 2.0 * rub);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 14.0 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + (9.0 * on - 20.0 * push));
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), get_passes(move) * (16.0 + 7.0 * rub) * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), get_passes(move) * (17.0 + 7.0 * rub) * on);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 2.0 * rub);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 14.0 * on);
   enjoyIt(_this__u8e3s4, on);
 }
 function bumpHeads(_this__u8e3s4, move, time) {
   var back = during(time, 0.0, 0.72, 0.2) + 0.6 * bump((time - 0.86) / 0.36);
-  var hit = during(time, 0.6, 0.96, 0.14) + during(time, 1.08, move.t1a_1, 0.2);
+  var hit = during(time, 0.6, 0.96, 0.14) + during(time, 1.08, move.l1a_1, 0.2);
   attend_0(_this__u8e3s4, move, time);
   reach(_this__u8e3s4, move, 0.9 * hit);
   var _index_0__fvwizt = Bend_SHIFT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + (0.03 * hit - 0.06 * back));
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + (0.03 * hit - 0.06 * back));
   var _index_0__fvwizt_0 = Bend_BODY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + (5.0 * hit - 5.0 * back));
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + (5.0 * hit - 5.0 * back));
   var _index_0__fvwizt_1 = Bend_NECK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) + (20.0 * hit + 10.0 * back));
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) + (20.0 * hit + 10.0 * back));
   var _index_0__fvwizt_2 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) + (22.0 * hit + 8.0 * back));
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 7.0 * get_passes(move) * ease((time - 1.2) / 0.3) * hit);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 20.0 * hit);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.05);
+  _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) + (22.0 * hit + 8.0 * back));
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 7.0 * get_passes(move) * ease((time - 1.2) / 0.3) * hit);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 20.0 * hit);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.05);
   enjoyIt(_this__u8e3s4, hit);
 }
 function highFive(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.4, 0.4);
-  var again = chance(move.u1a_1, 3) < 0.5;
+  var on = move.q1a(time, 0.4, 0.4);
+  var again = chance(move.m1a_1, 3) < 0.5;
   var clap = bump((time - 0.6) / 0.32) + (again ? bump((time - 1.05) / 0.32) : 0.0);
-  var touch = move.s1a_1.v12_1;
+  var touch = move.k1a_1.j12_1;
   sitWith(_this__u8e3s4, move, time, 0.4);
   var _index_0__fvwizt = Bend_BODY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 7.0 * on);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), -3.0 * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), coerceIn(0.8 * touch.ov_1, 0.14, 0.5) * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), -0.05 * (1.0 - on) + (touch.nv_1 - 0.08 - 0.1 * (1.0 - clap)) * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 11.0 * move.v1a_1 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 7.0 * on);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), -3.0 * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), coerceIn(0.8 * touch.ov_1, 0.14, 0.5) * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), -0.05 * (1.0 - on) + (touch.nv_1 - 0.08 - 0.1 * (1.0 - clap)) * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 11.0 * move.n1a_1 * on);
   var _index_0__fvwizt_0 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) - 5.0 * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.12);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) - 5.0 * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.12);
   enjoyIt(_this__u8e3s4, coerceAtMost(clap, 1.0), 0.4);
 }
 function sniffOver(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.35, 0.4);
-  var part = (time - 0.3) / (move.t1a_1 - 0.8);
+  var on = move.q1a(time, 0.35, 0.4);
+  var part = (time - 0.3) / (move.l1a_1 - 0.8);
   attend_0(_this__u8e3s4, move, time, 0.5);
-  if (move.s1a_1.t12_1) {
+  if (move.k1a_1.h12_1) {
     var down = bump(part / 0.7);
     var up = during(part, 0.62, 1.05, 0.15);
     reach(_this__u8e3s4, move, on * (1.0 - 0.6 * down));
     var _index_0__fvwizt = Bend_SINK_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + (move.q1a_1 ? 0.0 : 0.05) * down);
+    _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + (move.i1a_1 ? 0.0 : 0.05) * down);
     var _index_0__fvwizt_0 = Bend_SHIFT_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + (0.03 * down + 0.03 * up));
+    _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + (0.03 * down + 0.03 * up));
     var _index_0__fvwizt_1 = Bend_BODY_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) + (5.0 * down - 7.0 * up));
+    _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) + (5.0 * down - 7.0 * up));
     var _index_0__fvwizt_2 = Bend_NECK_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) + (30.0 * down - 8.0 * up));
+    _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) + (30.0 * down - 8.0 * up));
     var _index_0__fvwizt_3 = Bend_HEAD_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_3, _this__u8e3s4.z1a(_index_0__fvwizt_3) + (14.0 * down - 13.0 * up + 3.0 * wave(time, 0.21) * on));
-    _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 10.0 * wave(time, 1.1) * move.v1a_1 * on);
+    _this__u8e3s4.a1a(_index_0__fvwizt_3, _this__u8e3s4.r1a(_index_0__fvwizt_3) + (14.0 * down - 13.0 * up + 3.0 * wave(time, 0.21) * on));
+    _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 10.0 * wave(time, 1.1) * move.n1a_1 * on);
     return Unit_instance;
   }
   var tickled = during(part, 0.2, 0.75, 0.15);
   var done = ease((part - 0.9) / 0.15);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.01);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -4.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -13.0 * on * (1.0 - done));
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), -24.0 * on * (1.0 - done));
-  _this__u8e3s4.i1a(Bend_GAZE_getInstance(), 16.0 * on * (1.0 - done));
-  _this__u8e3s4.i1a(Bend_SWAY_getInstance(), 3.0 * wave(time, 0.23) * tickled);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 16.0 * tickled);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1 - 0.35 * tickled);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.01);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -4.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -13.0 * on * (1.0 - done));
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), -24.0 * on * (1.0 - done));
+  _this__u8e3s4.a1a(Bend_GAZE_getInstance(), 16.0 * on * (1.0 - done));
+  _this__u8e3s4.a1a(Bend_SWAY_getInstance(), 3.0 * wave(time, 0.23) * tickled);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 16.0 * tickled);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1 - 0.35 * tickled);
   var tmp = Bend_SMILE_getInstance();
   // Inline function 'kotlin.comparisons.maxOf' call
   var tmp$ret$0 = Math.max(tickled, done);
-  _this__u8e3s4.i1a(tmp, 0.8 * tmp$ret$0);
+  _this__u8e3s4.a1a(tmp, 0.8 * tmp$ret$0);
 }
 function bowTo(_this__u8e3s4, move, time) {
-  var down = during(move.s1a_1.t12_1 ? time : time - 0.6, 0.15, 1.25, 0.38);
-  var size = move.q1a_1 ? 0.6 : 1.0;
+  var down = during(move.k1a_1.h12_1 ? time : time - 0.6, 0.15, 1.25, 0.38);
+  var size = move.i1a_1 ? 0.6 : 1.0;
   attend_0(_this__u8e3s4, move, time, 1.0);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 * (1.0 - down));
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.05 * size * down);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 22.0 * size * down);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 4.0 * down);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_HEAD_getInstance()), 30.0, down));
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.12 * size * down);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.08 * size * down);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 * (1.0 - down));
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.05 * size * down);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 22.0 * size * down);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 4.0 * down);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_HEAD_getInstance()), 30.0, down));
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.12 * size * down);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.08 * size * down);
   var _index_0__fvwizt = Bend_EARS_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 14.0 * down);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 14.0 * down);
   var _index_0__fvwizt_0 = Bend_TAIL_LIFT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + 8.0 * down);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + 8.0 * down);
   enjoyIt(_this__u8e3s4, down);
 }
 function beGlad(_this__u8e3s4, move, time) {
-  switch (move.j1a_1.g3_1) {
+  switch (move.b1a_1.g3_1) {
     case 1:
       wiggle(_this__u8e3s4, move, time);
       break;
@@ -12053,19 +12106,19 @@ function beGlad(_this__u8e3s4, move, time) {
       rumble(_this__u8e3s4, move, time);
       break;
     case 0:
-      var on = move.c1b(time);
-      var tread = wave(time, 0.52 * move.w1a_1) * on;
+      var on = move.u1a(time);
+      var tread = wave(time, 0.52 * move.o1a_1) * on;
       attend_0(_this__u8e3s4, move, time, 1.0);
-      _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 - 0.045 * on);
-      _this__u8e3s4.i1a(Bend_BODY_getInstance(), -5.0 * on);
-      _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 2.5 * tread);
+      _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 - 0.045 * on);
+      _this__u8e3s4.a1a(Bend_BODY_getInstance(), -5.0 * on);
+      _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 2.5 * tread);
       var _index_0__fvwizt = Bend_HEAD_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 6.0 * on);
-      _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 11.0 * wave(time, 1.04 * move.w1a_1) * on);
-      _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.06 * coerceAtLeast_1(tread, 0.0));
-      _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.06 * coerceAtLeast_1(-tread, 0.0));
-      _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.7 * bump((time - 0.35) / 0.5));
-      _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 6.0 * wave(time, 0.14) * on);
+      _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 6.0 * on);
+      _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 11.0 * wave(time, 1.04 * move.o1a_1) * on);
+      _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.06 * coerceAtLeast_1(tread, 0.0));
+      _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.06 * coerceAtLeast_1(-tread, 0.0));
+      _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.7 * bump((time - 0.35) / 0.5));
+      _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 6.0 * wave(time, 0.14) * on);
       enjoyIt(_this__u8e3s4, on, 0.35);
       break;
     default:
@@ -12074,208 +12127,208 @@ function beGlad(_this__u8e3s4, move, time) {
   }
 }
 function showBelly(_this__u8e3s4, move, time) {
-  if (move.q1a_1)
+  if (move.i1a_1)
     return flopOver(_this__u8e3s4, move, time);
   // Inline function 'com.example.avatar.pose.lieOnBack' call
-  var down = ease(time / 0.45) * ease((move.t1a_1 - time) / 0.45);
-  var over = ease((time - 0.15) / 0.6) * ease((move.t1a_1 - 0.15 - time) / 0.6);
-  var before = move.r1a_1;
-  before.a1b();
+  var down = ease(time / 0.45) * ease((move.l1a_1 - time) / 0.45);
+  var over = ease((time - 0.15) / 0.6) * ease((move.l1a_1 - 0.15 - time) / 0.6);
+  var before = move.j1a_1;
+  before.s1a();
   settle_0(before, move, time);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.25);
-  _this__u8e3s4.i1a(Bend_LOOSE_getInstance(), over);
-  _this__u8e3s4.i1a(Bend_FRONT_HANG_getInstance(), 0.1);
-  _this__u8e3s4.i1a(Bend_HIND_HANG_getInstance(), 0.14);
-  _this__u8e3s4.i1a(Bend_ARMS_OUT_getInstance(), 20.0);
-  _this__u8e3s4.i1a(Bend_LEGS_OUT_getInstance(), 28.0);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), 12.0);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 72.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 50.0);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 36.0 + 6.0 * move.v1a_1);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 60.0 + 9.0 * move.v1a_1);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), -40.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 28.0);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 6.0);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.25);
+  _this__u8e3s4.a1a(Bend_LOOSE_getInstance(), over);
+  _this__u8e3s4.a1a(Bend_FRONT_HANG_getInstance(), 0.1);
+  _this__u8e3s4.a1a(Bend_HIND_HANG_getInstance(), 0.14);
+  _this__u8e3s4.a1a(Bend_ARMS_OUT_getInstance(), 20.0);
+  _this__u8e3s4.a1a(Bend_LEGS_OUT_getInstance(), 28.0);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), 12.0);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 72.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 50.0);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 36.0 + 6.0 * move.n1a_1);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 60.0 + 9.0 * move.n1a_1);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), -40.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 28.0);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 6.0);
   enjoyIt(_this__u8e3s4, 1.0, 0.3);
-  _this__u8e3s4.b1b(before, _this__u8e3s4, down);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), -135.0 * over);
-  var play = sways(move, time, 1.4 * move.w1a_1) * over;
+  _this__u8e3s4.t1a(before, _this__u8e3s4, down);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), -135.0 * over);
+  var play = sways(move, time, 1.4 * move.o1a_1) * over;
   var stretch = pushes(move, time, 2.6) * over;
   var paddle = sways(move, time, 0.8) * over * (1.0 - stretch);
   var _index_0__fvwizt = Bend_ROLL_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 9.0 * play);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 9.0 * play);
   var _index_0__fvwizt_0 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + (4.0 * play - 6.0 * stretch));
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + (4.0 * play - 6.0 * stretch));
   var _index_0__fvwizt_1 = Bend_HEAD_TILT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) + 6.0 * sways(move, time - 0.15, 1.4 * move.w1a_1) * over);
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) + 6.0 * sways(move, time - 0.15, 1.4 * move.o1a_1) * over);
   var _index_0__fvwizt_2 = Bend_FRONT_HANG_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) + (0.03 * stretch + 0.014 * paddle));
-  _this__u8e3s4.i1a(Bend_FRONT_REACH_getInstance(), 0.03 * paddle);
+  _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) + (0.03 * stretch + 0.014 * paddle));
+  _this__u8e3s4.a1a(Bend_FRONT_REACH_getInstance(), 0.03 * paddle);
   var _index_0__fvwizt_3 = Bend_HIND_HANG_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_3, _this__u8e3s4.z1a(_index_0__fvwizt_3) + (0.025 * stretch - 0.014 * paddle));
-  _this__u8e3s4.i1a(Bend_HIND_REACH_getInstance(), -0.05 * stretch);
+  _this__u8e3s4.a1a(_index_0__fvwizt_3, _this__u8e3s4.r1a(_index_0__fvwizt_3) + (0.025 * stretch - 0.014 * paddle));
+  _this__u8e3s4.a1a(Bend_HIND_REACH_getInstance(), -0.05 * stretch);
   var _index_0__fvwizt_4 = Bend_TAIL_SWAY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_4, _this__u8e3s4.z1a(_index_0__fvwizt_4) + 8.0 * sways(move, time, 1.7) * over);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_EYES_getInstance()), 0.55, over * pushes(move, time + 1.0, 3.3)));
+  _this__u8e3s4.a1a(_index_0__fvwizt_4, _this__u8e3s4.r1a(_index_0__fvwizt_4) + 8.0 * sways(move, time, 1.7) * over);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_EYES_getInstance()), 0.55, over * pushes(move, time + 1.0, 3.3)));
 }
 function flopOver(_this__u8e3s4, move, time) {
-  var over = ease((time - 0.12) / 0.32) * ease((move.t1a_1 - time) / 0.5);
+  var over = ease((time - 0.12) / 0.32) * ease((move.l1a_1 - time) / 0.5);
   var bounce = bump((time - 0.4) / 0.3);
   var stretch = pushes(move, time + 0.6, 2.6) * over;
   var kick = wave(time, 0.21) * bump((time - 1.8) % 3.1 / 0.7) * ease((time - 1.7) / 0.1);
   loaf(_this__u8e3s4, time);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_SINK_getInstance()), 0.1, over) - 0.022 * bounce);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), -68.0 * over + 7.0 * bounce);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_SINK_getInstance()), 0.1, over) - 0.022 * bounce);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), -68.0 * over + 7.0 * bounce);
   var _index_0__fvwizt = Bend_BODY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) * (1.0 - over));
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), (24.0 - 5.0 * stretch) * over);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 8.0 * over - 5.0 * stretch);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 55.0 * over - 8.0 * bounce);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), -10.0 * over);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), (0.08 + 0.03 * stretch) * over);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_SIDE_getInstance(), -0.24 * over);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), (0.06 + 0.02 * stretch) * over);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_SIDE_getInstance(), -0.12 * over);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_FORWARD_getInstance(), (-0.09 - 0.03 * stretch + 0.02 * kick) * over);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_SIDE_getInstance(), -0.32 * over);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_FORWARD_getInstance(), (-0.12 - 0.02 * stretch - 0.02 * kick) * over);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_SIDE_getInstance(), -0.15 * over);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_EARS_getInstance()), 34.0, over) + 8.0 * bounce);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) * (1.0 - over));
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), (24.0 - 5.0 * stretch) * over);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 8.0 * over - 5.0 * stretch);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 55.0 * over - 8.0 * bounce);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), -10.0 * over);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), (0.08 + 0.03 * stretch) * over);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_SIDE_getInstance(), -0.24 * over);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), (0.06 + 0.02 * stretch) * over);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_SIDE_getInstance(), -0.12 * over);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_FORWARD_getInstance(), (-0.09 - 0.03 * stretch + 0.02 * kick) * over);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_SIDE_getInstance(), -0.32 * over);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_FORWARD_getInstance(), (-0.12 - 0.02 * stretch - 0.02 * kick) * over);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_SIDE_getInstance(), -0.15 * over);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_EARS_getInstance()), 34.0, over) + 8.0 * bounce);
   enjoyIt(_this__u8e3s4, over, 0.5 * (1.0 - stretch));
 }
 function rollAbout(_this__u8e3s4, move, time) {
   // Inline function 'com.example.avatar.pose.lieOnBack' call
-  var down = ease(time / 0.45) * ease((move.t1a_1 - time) / 0.45);
-  var over = ease((time - 0.15) / 0.6) * ease((move.t1a_1 - 0.15 - time) / 0.6);
-  var before = move.r1a_1;
-  before.a1b();
+  var down = ease(time / 0.45) * ease((move.l1a_1 - time) / 0.45);
+  var over = ease((time - 0.15) / 0.6) * ease((move.l1a_1 - 0.15 - time) / 0.6);
+  var before = move.j1a_1;
+  before.s1a();
   settle_0(before, move, time);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.25);
-  _this__u8e3s4.i1a(Bend_LOOSE_getInstance(), over);
-  _this__u8e3s4.i1a(Bend_FRONT_HANG_getInstance(), 0.1);
-  _this__u8e3s4.i1a(Bend_HIND_HANG_getInstance(), 0.14);
-  _this__u8e3s4.i1a(Bend_ARMS_OUT_getInstance(), 20.0);
-  _this__u8e3s4.i1a(Bend_LEGS_OUT_getInstance(), 28.0);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), 12.0);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 72.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 50.0);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 36.0 + 6.0 * move.v1a_1);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 60.0 + 9.0 * move.v1a_1);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), -40.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 28.0);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 6.0);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.25);
+  _this__u8e3s4.a1a(Bend_LOOSE_getInstance(), over);
+  _this__u8e3s4.a1a(Bend_FRONT_HANG_getInstance(), 0.1);
+  _this__u8e3s4.a1a(Bend_HIND_HANG_getInstance(), 0.14);
+  _this__u8e3s4.a1a(Bend_ARMS_OUT_getInstance(), 20.0);
+  _this__u8e3s4.a1a(Bend_LEGS_OUT_getInstance(), 28.0);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), 12.0);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 72.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 50.0);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 36.0 + 6.0 * move.n1a_1);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 60.0 + 9.0 * move.n1a_1);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), -40.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 28.0);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 6.0);
   enjoyIt(_this__u8e3s4, 1.0, 0.3);
-  _this__u8e3s4.b1b(before, _this__u8e3s4, down);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), -135.0 * over);
+  _this__u8e3s4.t1a(before, _this__u8e3s4, down);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), -135.0 * over);
   var wild = 0.3 + 0.7 * ease(1.1 + 1.6 * sways(move, time, 4.6));
-  var beat = wave(time, 0.66 * move.w1a_1) * over * wild;
-  var kick = wave(time, 0.34 * move.w1a_1) * over * wild;
+  var beat = wave(time, 0.66 * move.o1a_1) * over * wild;
+  var kick = wave(time, 0.34 * move.o1a_1) * over * wild;
   var _index_0__fvwizt = Bend_ROLL_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 21.0 * beat);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), (13.0 * wave(time - 0.1, 0.66 * move.w1a_1) * wild - 8.0) * over);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 21.0 * beat);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), (13.0 * wave(time - 0.1, 0.66 * move.o1a_1) * wild - 8.0) * over);
   var _index_0__fvwizt_0 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) - 9.0 * beat);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) - 9.0 * beat);
   var _index_0__fvwizt_1 = Bend_HEAD_TILT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) + 11.0 * beat);
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) + 11.0 * beat);
   var _index_0__fvwizt_2 = Bend_FRONT_HANG_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) + 0.045 * kick);
-  _this__u8e3s4.i1a(Bend_FRONT_REACH_getInstance(), 0.07 * kick);
+  _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) + 0.045 * kick);
+  _this__u8e3s4.a1a(Bend_FRONT_REACH_getInstance(), 0.07 * kick);
   var _index_0__fvwizt_3 = Bend_HIND_HANG_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_3, _this__u8e3s4.z1a(_index_0__fvwizt_3) - 0.05 * kick);
-  _this__u8e3s4.i1a(Bend_HIND_REACH_getInstance(), -0.08 * kick);
+  _this__u8e3s4.a1a(_index_0__fvwizt_3, _this__u8e3s4.r1a(_index_0__fvwizt_3) - 0.05 * kick);
+  _this__u8e3s4.a1a(Bend_HIND_REACH_getInstance(), -0.08 * kick);
   var _index_0__fvwizt_4 = Bend_TAIL_SWAY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_4, _this__u8e3s4.z1a(_index_0__fvwizt_4) + 16.0 * wave(time, 0.3) * over);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_EYES_getInstance()), 0.7, over));
-  if (move.j1a_1.equals(PetKind_DOG_getInstance())) {
+  _this__u8e3s4.a1a(_index_0__fvwizt_4, _this__u8e3s4.r1a(_index_0__fvwizt_4) + 16.0 * wave(time, 0.3) * over);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_EYES_getInstance()), 0.7, over));
+  if (move.b1a_1.equals(PetKind_DOG_getInstance())) {
     pant(_this__u8e3s4, time, over);
   }
 }
 function lieAwake(_this__u8e3s4, move) {
-  if (move.q1a_1) {
+  if (move.i1a_1) {
     nap(_this__u8e3s4, 0.0);
-    _this__u8e3s4.i1a(Bend_EARS_getInstance(), 6.0);
-    _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.0);
+    _this__u8e3s4.a1a(Bend_EARS_getInstance(), 6.0);
+    _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.0);
     return Unit_instance;
   }
   lie(_this__u8e3s4);
   restTail_0(_this__u8e3s4, move);
 }
 function hideNose(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.55, 0.5);
-  var peeks = bump((time - 0.55 * move.t1a_1) / (0.35 * move.t1a_1));
+  var on = move.q1a(time, 0.55, 0.5);
+  var peeks = bump((time - 0.55 * move.l1a_1) / (0.35 * move.l1a_1));
   var rub = wave(time, 0.5) * on * (1.0 - peeks);
   lie(_this__u8e3s4);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 24.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 24.0 * on - 7.0 * peeks);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 24.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 24.0 * on - 7.0 * peeks);
   faceUser(_this__u8e3s4, move);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), -13.0 * on);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), (0.2 + 0.018 * rub - 0.05 * peeks) * on);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.05 + 0.19 * on);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_SIDE_getInstance(), -0.05 * on);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 45.0 + 4.0 * wave(time, 1.0));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 18.0 * on - 14.0 * peeks);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), -13.0 * on);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), (0.2 + 0.018 * rub - 0.05 * peeks) * on);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.05 + 0.19 * on);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_SIDE_getInstance(), -0.05 * on);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 45.0 + 4.0 * wave(time, 1.0));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 18.0 * on - 14.0 * peeks);
   enjoyIt(_this__u8e3s4, on, 0.95 * peeks);
 }
 function knead(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.5, 0.5);
-  var beat = sways(move, time, 1.1 * move.w1a_1) * on;
+  var on = move.q1a(time, 0.5, 0.5);
+  var beat = sways(move, time, 1.1 * move.o1a_1) * on;
   var deep = pushes(move, time, 2.4) * on;
   lie(_this__u8e3s4);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.17);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -5.0);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 12.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 6.0 + 4.0 * deep);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 5.0 * beat + 5.0 * sways(move, time, 4.1) * on);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.17);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -5.0);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 12.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 6.0 + 4.0 * deep);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 5.0 * beat + 5.0 * sways(move, time, 4.1) * on);
   faceUser(_this__u8e3s4, move, 0.7);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 2.0 * beat);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.06 + 0.045 * beat);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.06 - 0.045 * beat);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.05 * coerceAtLeast_1(beat, 0.0));
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.05 * coerceAtLeast_1(-beat, 0.0));
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 45.0 + 4.0 * sways(move, time, 1.9));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 8.0 + 5.0 * deep);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 2.0 * beat);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.06 + 0.045 * beat);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.06 - 0.045 * beat);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.05 * coerceAtLeast_1(beat, 0.0));
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.05 * coerceAtLeast_1(-beat, 0.0));
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 45.0 + 4.0 * sways(move, time, 1.9));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 8.0 + 5.0 * deep);
   enjoyIt(_this__u8e3s4, 1.0, 0.4 * (1.0 - deep) * pushes(move, time, 3.3));
 }
 function blinkSlowly(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.5, 0.5);
+  var on = move.q1a(time, 0.5, 0.5);
   var shut = bump((time - 0.45) / 1.15) + bump((time - 1.7) / 1.15);
   lie(_this__u8e3s4);
   faceUser(_this__u8e3s4, move);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.2);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -3.0);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 6.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -4.0 * on + 5.0 * shut);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 10.0 * move.v1a_1 * on);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 45.0 + 4.0 * wave(time, 1.4));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 5.0 * shut);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 0.85);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.0 - ease(shut));
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.9 * on);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.2);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -3.0);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 6.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -4.0 * on + 5.0 * shut);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 10.0 * move.n1a_1 * on);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 45.0 + 4.0 * wave(time, 1.4));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 5.0 * shut);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 0.85);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.0 - ease(shut));
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.9 * on);
 }
 function sinkDown(_this__u8e3s4, move, time) {
   var on = ease(time / 0.7);
   var breath = sways(move, time, 3.0);
   var sigh = pushes(move, time - 1.0, 3.4) * on * ease(time - 1.0);
-  if (move.q1a_1) {
+  if (move.i1a_1) {
     nap(_this__u8e3s4, time);
   } else {
     lie(_this__u8e3s4);
   }
-  _this__u8e3s4.i1a(Bend_SQUASH_getInstance(), 0.014 * breath + 0.016 * sigh);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 34.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 14.0 * on + 1.5 * breath);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 11.0 * move.v1a_1 * on);
+  _this__u8e3s4.a1a(Bend_SQUASH_getInstance(), 0.014 * breath + 0.016 * sigh);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 34.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 14.0 * on + 1.5 * breath);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 11.0 * move.n1a_1 * on);
   faceUser(_this__u8e3s4, move, 0.8);
   enjoyIt(_this__u8e3s4, on, 0.5 * pushes(move, time, 2.6) * (1.0 - 0.8 * ease(time / 9.0)));
-  if (move.q1a_1)
+  if (move.i1a_1)
     return Unit_instance;
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 12.0 * on);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.01);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), -0.02);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 44.0 + (move.j1a_1.equals(PetKind_DOG_getInstance()) ? 5.0 : 3.0) * wave(time, 0.9));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 12.0 * on);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.01);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), -0.02);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 44.0 + (move.b1a_1.equals(PetKind_DOG_getInstance()) ? 5.0 : 3.0) * wave(time, 0.9));
 }
 function meet(_this__u8e3s4, move, time) {
-  switch (move.k1a_1.ss_1.g3_1) {
+  switch (move.c1a_1.ss_1.g3_1) {
     case 13:
       return attend_0(_this__u8e3s4, move, time);
     case 15:
@@ -12283,7 +12336,7 @@ function meet(_this__u8e3s4, move, time) {
     default:
       break;
   }
-  switch (move.s1a_1.s12_1.g3_1) {
+  switch (move.k1a_1.g12_1.g3_1) {
     case 0:
       greet_0(_this__u8e3s4, move, time);
       break;
@@ -12374,7 +12427,7 @@ function meet(_this__u8e3s4, move, time) {
       lookAtUser(_this__u8e3s4, move, time);
       break;
     case 30:
-      if (move.s1a_1.t12_1) {
+      if (move.k1a_1.h12_1) {
         lick(_this__u8e3s4, move, time);
       } else {
         enjoy_0(_this__u8e3s4, move, time);
@@ -12406,7 +12459,7 @@ function meet(_this__u8e3s4, move, time) {
       nudge(_this__u8e3s4, move, time);
       break;
     case 40:
-      if (move.s1a_1.t12_1) {
+      if (move.k1a_1.h12_1) {
         hiss(_this__u8e3s4, move, time);
       } else {
         flinch(_this__u8e3s4, move, time);
@@ -12429,7 +12482,7 @@ function meet(_this__u8e3s4, move, time) {
       kissGoodnight(_this__u8e3s4, move, time);
       break;
     case 48:
-      if (move.s1a_1.t12_1) {
+      if (move.k1a_1.h12_1) {
         wakeFriend(_this__u8e3s4, move, time);
       } else {
         wakeUp(_this__u8e3s4, move, time);
@@ -12449,72 +12502,72 @@ function attend_0(_this__u8e3s4, move, time, glad) {
   glad = glad === VOID ? 0.7 : glad;
   standHappily(_this__u8e3s4, move, time, glad);
   watchFriend(_this__u8e3s4, move);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), move.q1a_1 ? 0.0 : -10.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.08);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.0);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 3.0 * wave(time, 2.3));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), move.i1a_1 ? 0.0 : -10.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.08);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.0);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 3.0 * wave(time, 2.3));
 }
 function sitWith(_this__u8e3s4, move, time, wag) {
   wag = wag === VOID ? 0.8 : wag;
   settle_0(_this__u8e3s4, move, time, wag);
   watchFriend(_this__u8e3s4, move);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), move.q1a_1 ? 0.0 : -8.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.06);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.0);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), move.i1a_1 ? 0.0 : -8.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.06);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.0);
 }
 function watchFriend(_this__u8e3s4, move, amount) {
   amount = amount === VOID ? 1.0 : amount;
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 0.8 * move.x1a_1 * amount);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 0.8 * move.p1a_1 * amount);
   var _index_0__fvwizt_0 = Bend_HEAD_TURN_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + coerceIn(62.0 - move.s1a_1.t16().p16_1, 0.0, 55.0) * amount);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + coerceIn(62.0 - move.k1a_1.j16().f16_1, 0.0, 55.0) * amount);
 }
 function reach(_this__u8e3s4, move, amount, to) {
-  to = to === VOID ? move.s1a_1.v12_1 : to;
-  var up = coerceAtMost(to.ov_1 - move.j1a_1.fv_1.ov_1, 0.18) * amount;
+  to = to === VOID ? move.k1a_1.j12_1 : to;
+  var up = coerceAtMost(to.ov_1 - move.b1a_1.fv_1.ov_1, 0.18) * amount;
   var _index_0__fvwizt = Bend_SHIFT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 0.03 * amount);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 0.03 * amount);
   var _index_0__fvwizt_0 = Bend_NECK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + 8.0 * amount);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + 8.0 * amount);
   var _index_0__fvwizt_1 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) - 3.0 * amount);
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) - 3.0 * amount);
   if (up < 0.0) {
     var deep = coerceAtLeast_1(-up - 0.38, 0.0);
     var _index_0__fvwizt_2 = Bend_BODY_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) + (34.0 * -up + 100.0 * deep));
+    _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) + (34.0 * -up + 100.0 * deep));
     var _index_0__fvwizt_3 = Bend_NECK_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_3, _this__u8e3s4.z1a(_index_0__fvwizt_3) - 95.0 * up);
+    _this__u8e3s4.a1a(_index_0__fvwizt_3, _this__u8e3s4.r1a(_index_0__fvwizt_3) - 95.0 * up);
     var _index_0__fvwizt_4 = Bend_HEAD_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_4, _this__u8e3s4.z1a(_index_0__fvwizt_4) - 40.0 * up);
+    _this__u8e3s4.a1a(_index_0__fvwizt_4, _this__u8e3s4.r1a(_index_0__fvwizt_4) - 40.0 * up);
     var _index_0__fvwizt_5 = Bend_SHIFT_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_5, _this__u8e3s4.z1a(_index_0__fvwizt_5) + 0.1 * up);
+    _this__u8e3s4.a1a(_index_0__fvwizt_5, _this__u8e3s4.r1a(_index_0__fvwizt_5) + 0.1 * up);
   } else {
     var _index_0__fvwizt_6 = Bend_BODY_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_6, _this__u8e3s4.z1a(_index_0__fvwizt_6) - 150.0 * up);
+    _this__u8e3s4.a1a(_index_0__fvwizt_6, _this__u8e3s4.r1a(_index_0__fvwizt_6) - 150.0 * up);
     var _index_0__fvwizt_7 = Bend_NECK_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_7, _this__u8e3s4.z1a(_index_0__fvwizt_7) - 20.0 * up);
+    _this__u8e3s4.a1a(_index_0__fvwizt_7, _this__u8e3s4.r1a(_index_0__fvwizt_7) - 20.0 * up);
     var _index_0__fvwizt_8 = Bend_SHIFT_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_8, _this__u8e3s4.z1a(_index_0__fvwizt_8) + 0.25 * up);
+    _this__u8e3s4.a1a(_index_0__fvwizt_8, _this__u8e3s4.r1a(_index_0__fvwizt_8) + 0.25 * up);
     var off = ease((up - 0.08) / 0.08);
-    _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 1.1 * up * off);
-    _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.9 * up * off);
+    _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 1.1 * up * off);
+    _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.9 * up * off);
   }
   var _index_0__fvwizt_9 = Bend_SHIFT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_9, _this__u8e3s4.z1a(_index_0__fvwizt_9) + (to.nv_1 - move.j1a_1.fv_1.nv_1) * amount);
+  _this__u8e3s4.a1a(_index_0__fvwizt_9, _this__u8e3s4.r1a(_index_0__fvwizt_9) + (to.nv_1 - move.b1a_1.fv_1.nv_1) * amount);
 }
 function get_lowest(_this__u8e3s4) {
-  return _this__u8e3s4.j1a_1.a16() ? 0.05 : 0.17;
+  return _this__u8e3s4.b1a_1.q15() ? 0.05 : 0.17;
 }
 function get_passes(_this__u8e3s4) {
-  return _this__u8e3s4.s1a_1.t12_1 ? 1.0 : -1.0;
+  return _this__u8e3s4.k1a_1.h12_1 ? 1.0 : -1.0;
 }
 function during(time, start, end, soft) {
   soft = soft === VOID ? 0.25 : soft;
   return ease((time - start) / soft) * ease((end - time) / soft);
 }
 function rightPawTo(_this__u8e3s4, place, amount) {
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), place.ov_1 * amount);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), (place.nv_1 - 0.18) * amount);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), place.ov_1 * amount);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), (place.nv_1 - 0.18) * amount);
 }
 function get_TRAVELLING() {
   _init_properties_PetAnimator_kt__16e3jo();
@@ -12532,75 +12585,75 @@ function get_LED() {
 }
 var LED;
 function stay($this, newState, now) {
-  $this.f1d_1 = new PetMove($this.j1c_1, newState, $this.f1d_1.l1a_1);
+  $this.x1c_1 = new PetMove($this.b1c_1, newState, $this.x1c_1.d1a_1);
   // Inline function 'kotlin.Long.div' call
-  var this_0 = subtract(now, $this.g1d_1);
+  var this_0 = subtract(now, $this.y1c_1);
   var time = toNumber(this_0) / 1000.0;
   var passed = sinceBefore($this, now);
-  write($this, $this.d1d_1, time);
-  write($this, $this.e1d_1, time + passed);
-  $this.j1d_1 = 0.4;
-  $this.s1c_1.z1d($this.z1c_1, $this.a1d_1, $this.d1d_1, $this.e1d_1, passed, $this.j1d_1);
-  $this.k1d_1 = now;
-  $this.l1d_1 = $this.m1c_1.d1e_1;
+  write($this, $this.v1c_1, time);
+  write($this, $this.w1c_1, time + passed);
+  $this.b1d_1 = 0.4;
+  $this.k1c_1.r1d($this.r1c_1, $this.s1c_1, $this.v1c_1, $this.w1c_1, passed, $this.b1d_1);
+  $this.c1d_1 = now;
+  $this.d1d_1 = $this.e1c_1.v1d_1;
 }
 function sinceBefore($this, now) {
   // Inline function 'kotlin.Long.div' call
-  var this_0 = subtract(now, $this.b1d_1);
+  var this_0 = subtract(now, $this.t1c_1);
   // Inline function 'kotlin.let' call
   var it = toNumber(this_0) / 1000.0;
   return it > 0.25 ? 0.0 : it;
 }
 function write($this, pose, time) {
-  setAction(pose, $this.f1d_1, time + $this.f1d_1.l1a_1);
-  if ($this.f1d_1.k1a_1.j19()) {
-    pose.k1e();
+  setAction(pose, $this.x1c_1, time + $this.x1c_1.d1a_1);
+  if ($this.x1c_1.c1a_1.a19()) {
+    pose.c1e();
   }
 }
 function update($this, now) {
-  var state = $this.f1d_1.k1a_1;
+  var state = $this.x1c_1.c1a_1;
   var action = state.ss_1;
   // Inline function 'kotlin.Long.div' call
-  var this_0 = subtract(now, $this.g1d_1);
+  var this_0 = subtract(now, $this.y1c_1);
   var tmp$ret$0 = toNumber(this_0) / 1000.0;
   var time = coerceAtLeast_1(tmp$ret$0, 0.0);
   // Inline function 'kotlin.Long.div' call
-  var this_1 = subtract(now, $this.h1d_1);
+  var this_1 = subtract(now, $this.z1c_1);
   var tmp$ret$1 = toNumber(this_1) / 1000.0;
   var passed = coerceAtLeast_1(tmp$ret$1, 0.0);
   var tmp = $this;
   // Inline function 'kotlin.comparisons.maxOf' call
-  var a = $this.h1d_1;
-  tmp.h1d_1 = a >= now ? a : now;
-  if (subtract(now, $this.c1d_1) >= 8n) {
-    $this.a1d_1.l1e($this.z1c_1);
-    $this.b1d_1 = $this.c1d_1;
+  var a = $this.z1c_1;
+  tmp.z1c_1 = a >= now ? a : now;
+  if (subtract(now, $this.u1c_1) >= 8n) {
+    $this.s1c_1.d1e($this.r1c_1);
+    $this.t1c_1 = $this.u1c_1;
   }
-  write($this, $this.x1c_1, time);
+  write($this, $this.p1c_1, time);
   if (action.equals(PetAction_SIT_getInstance())) {
-    addMood($this.x1c_1, time, state.vs_1);
+    addMood($this.p1c_1, time, state.vs_1);
   }
   // Inline function 'kotlin.Long.div' call
   var this_2 = modulo(now, 3600000n);
   var tmp$ret$3 = toNumber(this_2) / 1000.0;
-  addReflexes($this.x1c_1, tmp$ret$3, action);
+  addReflexes($this.p1c_1, tmp$ret$3, action);
   // Inline function 'kotlin.Long.div' call
-  var this_3 = subtract(now, $this.k1d_1);
+  var this_3 = subtract(now, $this.c1d_1);
   var tmp$ret$4 = toNumber(this_3) / 1000.0;
   var joined = coerceAtLeast_1(tmp$ret$4, 0.0);
-  var blended = ease(joined / $this.j1d_1);
-  $this.y1c_1.l1e($this.x1c_1);
-  $this.s1c_1.m1e($this.y1c_1, joined);
-  $this.y1c_1.i1a(Bend_TURN_getInstance(), turnAt($this, time));
-  $this.z1c_1.l1e($this.y1c_1);
-  $this.c1d_1 = now;
-  $this.m1c_1.d1e_1 = mix_0($this.l1d_1, get_LED().y1(action) ? 0.0 : 1.0, blended);
-  $this.y1c_1.i1a(Bend_BREATH_getInstance(), $this.p1c_1.r1e(state, passed));
+  var blended = ease(joined / $this.b1d_1);
+  $this.q1c_1.d1e($this.p1c_1);
+  $this.k1c_1.e1e($this.q1c_1, joined);
+  $this.q1c_1.a1a(Bend_TURN_getInstance(), turnAt($this, time));
+  $this.r1c_1.d1e($this.q1c_1);
+  $this.u1c_1 = now;
+  $this.e1c_1.v1d_1 = mix_0($this.d1d_1, get_LED().y1(action) ? 0.0 : 1.0, blended);
+  $this.q1c_1.a1a(Bend_BREATH_getInstance(), $this.h1c_1.j1e(state, passed));
   turnBody($this, passed);
-  $this.q1c_1.x1e($this.y1c_1, get_WATCHING().y1(action), now, passed);
-  $this.r1c_1.o1f($this.y1c_1, state, !get_LED().y1(action), passed);
+  $this.i1c_1.p1e($this.q1c_1, get_WATCHING().y1(action), now, passed);
+  $this.j1c_1.g1f($this.q1c_1, state, !get_LED().y1(action), passed);
   travel_0($this, time);
-  $this.m1c_1.c1e_1 = $this.v1c_1.u1f($this.w1c_1) ? $this.w1c_1 : $this.v1c_1.t1f($this.w1c_1, passed);
+  $this.e1c_1.u1d_1 = $this.n1c_1.m1f($this.o1c_1) ? $this.o1c_1 : $this.n1c_1.l1f($this.o1c_1, passed);
   var soon = turnAt($this, time + 0.22);
   var tmp_0;
   if (get_TRAVELLING().y1(action)) {
@@ -12611,84 +12664,84 @@ function update($this, now) {
     tmp_0 = 0.0;
   }
   var direction = tmp_0;
-  $this.n1c_1.b1g($this.x1c_1, $this.y1c_1, soon, direction, passed, isQuick($this, state), !get_LED().y1(action));
-  var _array__4zh2yp = $this.y1c_1;
+  $this.f1c_1.t1f($this.p1c_1, $this.q1c_1, soon, direction, passed, isQuick($this, state), !get_LED().y1(action));
+  var _array__4zh2yp = $this.q1c_1;
   var _index_0__fvwizt = Bend_ROLL_getInstance();
-  _array__4zh2yp.i1a(_index_0__fvwizt, _array__4zh2yp.z1a(_index_0__fvwizt) + 1.8 * $this.n1c_1.z1f_1);
+  _array__4zh2yp.a1a(_index_0__fvwizt, _array__4zh2yp.r1a(_index_0__fvwizt) + 1.8 * $this.f1c_1.r1f_1);
   if (passed > 0.25) {
-    $this.m1c_1.j1g($this.y1c_1, $this.n1c_1, $this.o1c_1.d1g_1);
+    $this.e1c_1.b1g($this.q1c_1, $this.f1c_1, $this.g1c_1.v1f_1);
   }
   swing($this, passed);
-  $this.m1c_1.j1g($this.y1c_1, $this.n1c_1, $this.o1c_1.d1g_1);
-  $this.t1d_1 = $this.s1c_1.k1g(joined) || time < $this.o1d_1 || $this.n1c_1.a1g_1 || $this.q1c_1.w1e_1 || $this.r1c_1.n1f_1 || !$this.v1c_1.u1f($this.w1c_1);
+  $this.e1c_1.b1g($this.q1c_1, $this.f1c_1, $this.g1c_1.v1f_1);
+  $this.l1d_1 = $this.k1c_1.c1g(joined) || time < $this.g1d_1 || $this.f1c_1.s1f_1 || $this.i1c_1.o1e_1 || $this.j1c_1.f1f_1 || !$this.n1c_1.m1f($this.o1c_1);
   tellHand($this);
 }
 function tellHand($this) {
-  var body = $this.m1c_1.b1e_1[0];
-  var angle = $this.s1d_1 * 3.141592653589793 / 180;
-  var head = $this.m1c_1.b1e_1[PetJoint_HEAD_getInstance().g3_1];
-  var rear = $this.m1c_1.b1e_1[PetJoint_TAIL_1_getInstance().g3_1];
-  $this.k1c_1.z15(tellHand$across(body, angle, head), tellHand$up(body, head), tellHand$across(body, angle, rear), tellHand$up(body, rear));
+  var body = $this.e1c_1.t1d_1[0];
+  var angle = $this.k1d_1 * 3.141592653589793 / 180;
+  var head = $this.e1c_1.t1d_1[PetJoint_HEAD_getInstance().g3_1];
+  var rear = $this.e1c_1.t1d_1[PetJoint_TAIL_1_getInstance().g3_1];
+  $this.c1c_1.p15(tellHand$across(body, angle, head), tellHand$up(body, head), tellHand$across(body, angle, rear), tellHand$up(body, rear));
 }
 function unwind($this) {
   // Inline function 'kotlin.math.roundToInt' call
-  var this_0 = $this.m1d_1 / 360.0;
+  var this_0 = $this.e1d_1 / 360.0;
   var circles = 360.0 * roundToInt(this_0);
   if (circles === 0.0)
     return Unit_instance;
-  $this.m1d_1 = $this.m1d_1 - circles;
-  var _array__4zh2yp = $this.y1c_1;
+  $this.e1d_1 = $this.e1d_1 - circles;
+  var _array__4zh2yp = $this.q1c_1;
   var _index_0__fvwizt = Bend_TURN_getInstance();
-  _array__4zh2yp.i1a(_index_0__fvwizt, _array__4zh2yp.z1a(_index_0__fvwizt) - circles);
-  $this.n1c_1.l1g(circles);
-  $this.o1c_1.l1g(circles);
+  _array__4zh2yp.a1a(_index_0__fvwizt, _array__4zh2yp.r1a(_index_0__fvwizt) - circles);
+  $this.f1c_1.d1g(circles);
+  $this.g1c_1.d1g(circles);
 }
 function turnBody($this, seconds) {
-  var left = $this.n1d_1 - $this.y1c_1.z1a(Bend_TURN_getInstance());
-  var _array__4zh2yp = $this.y1c_1;
+  var left = $this.f1d_1 - $this.q1c_1.r1a(Bend_TURN_getInstance());
+  var _array__4zh2yp = $this.q1c_1;
   var _index_0__fvwizt = Bend_HEAD_TURN_getInstance();
-  _array__4zh2yp.i1a(_index_0__fvwizt, _array__4zh2yp.z1a(_index_0__fvwizt) + $this.t1c_1.t1f(coerceIn(left * 0.75, -55.0, 55.0), seconds));
-  var _array__4zh2yp_0 = $this.y1c_1;
+  _array__4zh2yp.a1a(_index_0__fvwizt, _array__4zh2yp.r1a(_index_0__fvwizt) + $this.l1c_1.l1f(coerceIn(left * 0.75, -55.0, 55.0), seconds));
+  var _array__4zh2yp_0 = $this.q1c_1;
   var _index_0__fvwizt_0 = Bend_CURL_getInstance();
-  _array__4zh2yp_0.i1a(_index_0__fvwizt_0, _array__4zh2yp_0.z1a(_index_0__fvwizt_0) + $this.u1c_1.t1f(coerceIn(left * 0.45, -26.0, 26.0), seconds));
+  _array__4zh2yp_0.a1a(_index_0__fvwizt_0, _array__4zh2yp_0.r1a(_index_0__fvwizt_0) + $this.m1c_1.l1f(coerceIn(left * 0.45, -26.0, 26.0), seconds));
 }
 function travel_0($this, time) {
-  switch ($this.f1d_1.k1a_1.ss_1.g3_1) {
+  switch ($this.x1c_1.c1a_1.ss_1.g3_1) {
     case 15:
     case 16:
-      var tmp = $this.f1d_1.n1a_1.z17($this.f1d_1.n1a_1.y17(time));
+      var tmp = $this.x1c_1.f1a_1.q17($this.x1c_1.f1a_1.p17(time));
       // Inline function 'kotlin.math.sign' call
 
-      var x = $this.f1d_1.k1a_1.ts_1;
+      var x = $this.x1c_1.c1a_1.ts_1;
       var now = tmp * sign(x);
-      $this.n1c_1.m1g(now - $this.p1d_1);
-      $this.p1d_1 = now;
+      $this.f1c_1.e1g(now - $this.h1d_1);
+      $this.h1d_1 = now;
       break;
     case 13:
-      var now_0 = creptAt(time / $this.f1d_1.t1a_1) * $this.f1d_1.k1a_1.ws_1.nv_1 * $this.f1d_1.k1a_1.at();
-      $this.n1c_1.m1g(now_0 - $this.p1d_1);
-      $this.p1d_1 = now_0;
+      var now_0 = creptAt(time / $this.x1c_1.l1a_1) * $this.x1c_1.c1a_1.ws_1.nv_1 * $this.x1c_1.c1a_1.at();
+      $this.f1c_1.e1g(now_0 - $this.h1d_1);
+      $this.h1d_1 = now_0;
       break;
     case 18:
-      $this.q1d_1 = $this.f1d_1.o1a_1.d18(time).ov_1;
+      $this.i1d_1 = $this.x1c_1.g1a_1.u17(time).ov_1;
       break;
     case 19:
-      $this.q1d_1 = -$this.j1c_1.b16() * time * time / 2;
+      $this.i1d_1 = -$this.b1c_1.r15() * time * time / 2;
       break;
     default:
       break;
   }
 }
 function swing($this, seconds) {
-  var height = $this.r1d_1 + $this.q1d_1 + $this.y1c_1.z1a(Bend_LIFT_getInstance());
-  var head = $this.m1c_1.b1e_1[PetJoint_HEAD_getInstance().g3_1][13];
-  var hips = $this.m1c_1.b1e_1[PetJoint_TAIL_1_getInstance().g3_1][13];
+  var height = $this.j1d_1 + $this.i1d_1 + $this.q1c_1.r1a(Bend_LIFT_getInstance());
+  var head = $this.e1c_1.t1d_1[PetJoint_HEAD_getInstance().g3_1][13];
+  var hips = $this.e1c_1.t1d_1[PetJoint_TAIL_1_getInstance().g3_1][13];
   var tmp = height + head;
   var tmp_0 = height + hips;
   // Inline function 'kotlin.math.abs' call
-  var x = $this.y1c_1.z1a(Bend_TAIL_SWAY_getInstance());
+  var x = $this.q1c_1.r1a(Bend_TAIL_SWAY_getInstance());
   var tmp$ret$0 = Math.abs(x);
-  $this.o1c_1.n1g($this.y1c_1, tmp, tmp_0, tmp$ret$0 > 30.0, seconds);
+  $this.g1c_1.f1g($this.q1c_1, tmp, tmp_0, tmp$ret$0 > 30.0, seconds);
 }
 function headStart($this, old, new_0) {
   var tmp;
@@ -12722,19 +12775,19 @@ function headStart($this, old, new_0) {
   return tmp;
 }
 function turnAt($this, time) {
-  return mix_0($this.m1d_1, $this.n1d_1, ease(time / $this.o1d_1));
+  return mix_0($this.e1d_1, $this.f1d_1, ease(time / $this.g1d_1));
 }
 function secondsToTurn($this, state) {
   // Inline function 'kotlin.math.abs' call
-  var x = $this.n1d_1 - $this.m1d_1;
+  var x = $this.f1d_1 - $this.e1d_1;
   var far = Math.abs(x);
   var tmp;
   if (state.ss_1.equals(PetAction_TURN_getInstance()) && state.us_1 > 0n) {
     // Inline function 'kotlin.Long.div' call
     var this_0 = state.us_1;
     tmp = toNumber(this_0) / 1000.0;
-  } else if (state.g19()) {
-    tmp = $this.f1d_1.t1a_1 - 0.25;
+  } else if (state.x18()) {
+    tmp = $this.x1c_1.l1a_1 - 0.25;
   } else if (isQuick($this, state)) {
     tmp = 0.16 + 0.0022 * far;
   } else {
@@ -12807,11 +12860,11 @@ function _init_properties_PetAnimator_kt__16e3jo() {
 }
 function setSpeed($this, bend, way, passed) {
   var i = bend.g3_1;
-  var most = (Companion_getInstance_6().c1h(Companion_getInstance_6().a1h_1, bend) ? 0.2 : 60.0) / secondsFor($this, i);
-  $this.v1d_1[i] = $this.x1d_1 && passed > 0.0 ? coerceIn(way / passed, -most, most) : 0.0;
+  var most = (Companion_getInstance_6().u1g(Companion_getInstance_6().s1g_1, bend) ? 0.2 : 60.0) / secondsFor($this, i);
+  $this.n1d_1[i] = $this.p1d_1 && passed > 0.0 ? coerceIn(way / passed, -most, most) : 0.0;
 }
 function secondsFor($this, bend) {
-  return $this.x1d_1 ? $this.w1d_1 * Companion_getInstance_6().z1g_1[bend] : $this.w1d_1;
+  return $this.p1d_1 ? $this.o1d_1 * Companion_getInstance_6().r1g_1[bend] : $this.o1d_1;
 }
 var Companion_instance_7;
 function Companion_getInstance_6() {
@@ -12820,7 +12873,7 @@ function Companion_getInstance_6() {
   return Companion_instance_7;
 }
 function breathe($this, amount) {
-  var indexedObject = Companion_getInstance_7().e1h_1;
+  var indexedObject = Companion_getInstance_7().w1g_1;
   var inductionVariable = 0;
   var last = indexedObject.length;
   while (inductionVariable < last) {
@@ -12828,19 +12881,19 @@ function breathe($this, amount) {
     inductionVariable = inductionVariable + 1 | 0;
     grow($this, joint, 1.0 + 0.022 * amount, 1.0 + 0.014 * amount);
   }
-  if ($this.c1e_1 === 0.0)
+  if ($this.u1d_1 === 0.0)
     return Unit_instance;
-  var indexedObject_0 = Companion_getInstance_7().f1h_1;
+  var indexedObject_0 = Companion_getInstance_7().x1g_1;
   var inductionVariable_0 = 0;
   var last_0 = indexedObject_0.length;
   while (inductionVariable_0 < last_0) {
     var joint_0 = indexedObject_0[inductionVariable_0];
     inductionVariable_0 = inductionVariable_0 + 1 | 0;
-    grow($this, joint_0, wideAt($this.a1e_1, joint_0, $this.c1e_1), highAt($this.a1e_1, joint_0, $this.c1e_1));
+    grow($this, joint_0, wideAt($this.s1d_1, joint_0, $this.u1d_1), highAt($this.s1d_1, joint_0, $this.u1d_1));
   }
 }
 function grow($this, joint, wide, high) {
-  var m = $this.b1e_1[joint.g3_1];
+  var m = $this.t1d_1[joint.g3_1];
   var inductionVariable = 0;
   if (inductionVariable <= 2)
     do {
@@ -12860,33 +12913,33 @@ function grow($this, joint, wide, high) {
 }
 function rest($this, pose, feet, flies) {
   var reach = 3.4028235E38;
-  var indexedObject = Companion_getInstance_12().g1h_1;
+  var indexedObject = Companion_getInstance_12().y1g_1;
   var inductionVariable = 0;
   var last = indexedObject.length;
   while (inductionVariable < last) {
     var leg = indexedObject[inductionVariable];
     inductionVariable = inductionVariable + 1 | 0;
-    if (leg.i1c()) {
+    if (leg.a1c()) {
       var tmp0 = reach;
       // Inline function 'kotlin.math.min' call
-      var b = $this.e1e_1.s1h(leg, pose, feet.h1h(leg));
+      var b = $this.w1d_1.k1h(leg, pose, feet.z1g(leg));
       reach = Math.min(tmp0, b);
     }
   }
   var usual = chestUp($this, 0.0, flies, reach);
-  $this.g1e_1 = bodyUp($this, $this.c1e_1, flies);
-  $this.h1e_1 = chestUp($this, $this.c1e_1, flies, reach);
-  $this.i1e_1 = $this.h1e_1 - usual;
-  var _array__4zh2yp = $this.b1e_1[PetJoint_PELVIS_getInstance().g3_1];
-  _array__4zh2yp[13] = _array__4zh2yp[13] + $this.g1e_1;
-  var _array__4zh2yp_0 = $this.b1e_1[PetJoint_SPINE_getInstance().g3_1];
-  _array__4zh2yp_0[13] = _array__4zh2yp_0[13] + ($this.g1e_1 + $this.h1e_1) / 2;
-  var _array__4zh2yp_1 = $this.b1e_1[PetJoint_CHEST_getInstance().g3_1];
-  _array__4zh2yp_1[13] = _array__4zh2yp_1[13] + $this.h1e_1;
+  $this.y1d_1 = bodyUp($this, $this.u1d_1, flies);
+  $this.z1d_1 = chestUp($this, $this.u1d_1, flies, reach);
+  $this.a1e_1 = $this.z1d_1 - usual;
+  var _array__4zh2yp = $this.t1d_1[PetJoint_PELVIS_getInstance().g3_1];
+  _array__4zh2yp[13] = _array__4zh2yp[13] + $this.y1d_1;
+  var _array__4zh2yp_0 = $this.t1d_1[PetJoint_SPINE_getInstance().g3_1];
+  _array__4zh2yp_0[13] = _array__4zh2yp_0[13] + ($this.y1d_1 + $this.z1d_1) / 2;
+  var _array__4zh2yp_1 = $this.t1d_1[PetJoint_CHEST_getInstance().g3_1];
+  _array__4zh2yp_1[13] = _array__4zh2yp_1[13] + $this.z1d_1;
 }
 function bodyUp($this, weight, flies, only) {
   only = only === VOID ? null : only;
-  return coerceAtLeast_1(($this.f1e_1.v1h(weight, only) - flies) * $this.d1e_1, 0.0);
+  return coerceAtLeast_1(($this.x1d_1.n1h(weight, only) - flies) * $this.v1d_1, 0.0);
 }
 function chestUp($this, weight, flies, reach) {
   var tmp0 = bodyUp($this, weight, flies);
@@ -12897,22 +12950,22 @@ function chestUp($this, weight, flies, reach) {
   return Math.min(tmp0, b);
 }
 function keepHeadDown($this) {
-  var head = $this.b1e_1[PetJoint_HEAD_getInstance().g3_1];
-  var down = $this.i1e_1 * (1.0 - ease((head[13] - $this.i1e_1 - 0.19) / 0.1));
-  var _array__4zh2yp = $this.b1e_1[PetJoint_NECK_getInstance().g3_1];
+  var head = $this.t1d_1[PetJoint_HEAD_getInstance().g3_1];
+  var down = $this.a1e_1 * (1.0 - ease((head[13] - $this.a1e_1 - 0.19) / 0.1));
+  var _array__4zh2yp = $this.t1d_1[PetJoint_NECK_getInstance().g3_1];
   _array__4zh2yp[13] = _array__4zh2yp[13] - down / 2;
   head[13] = head[13] - down;
 }
 function poseTail($this, tail) {
   var before = 0.0;
   var inductionVariable = 0;
-  var last = Companion_getInstance_7().d1h_1.length - 1 | 0;
+  var last = Companion_getInstance_7().v1g_1.length - 1 | 0;
   if (inductionVariable <= last)
     do {
       var i = inductionVariable;
       inductionVariable = inductionVariable + 1 | 0;
-      var turn = tail.x1h_1[i] * $this.a1e_1.g1i_1 * 0.017453292;
-      var lift = before + tail.w1h_1[i] * $this.a1e_1.g1i_1 * 0.017453292;
+      var turn = tail.p1h_1[i] * $this.s1d_1.y1h_1 * 0.017453292;
+      var lift = before + tail.o1h_1[i] * $this.s1d_1.y1h_1 * 0.017453292;
       // Inline function 'kotlin.math.sin' call
       var sy = Math.sin(turn);
       // Inline function 'kotlin.math.cos' call
@@ -12927,32 +12980,32 @@ function poseTail($this, tail) {
       var sl = Math.sin(lift);
       // Inline function 'kotlin.math.cos' call
       var cl = Math.cos(lift);
-      $this.j1e_1[0] = cy;
-      $this.j1e_1[1] = -sb * sy;
-      $this.j1e_1[2] = -cb * sy;
-      $this.j1e_1[4] = sy * sl;
-      $this.j1e_1[5] = cb * cl + sb * cy * sl;
-      $this.j1e_1[6] = -sb * cl + cb * cy * sl;
-      $this.j1e_1[8] = sy * cl;
-      $this.j1e_1[9] = -cb * sl + sb * cy * cl;
-      $this.j1e_1[10] = sb * sl + cb * cy * cl;
-      attach($this, Companion_getInstance_7().d1h_1[i]);
+      $this.b1e_1[0] = cy;
+      $this.b1e_1[1] = -sb * sy;
+      $this.b1e_1[2] = -cb * sy;
+      $this.b1e_1[4] = sy * sl;
+      $this.b1e_1[5] = cb * cl + sb * cy * sl;
+      $this.b1e_1[6] = -sb * cl + cb * cy * sl;
+      $this.b1e_1[8] = sy * cl;
+      $this.b1e_1[9] = -cb * sl + sb * cy * cl;
+      $this.b1e_1[10] = sb * sl + cb * cy * cl;
+      attach($this, Companion_getInstance_7().v1g_1[i]);
       before = lift;
     }
      while (inductionVariable <= last);
 }
 function keepTailInside($this) {
-  var root = $this.b1e_1[PetJoint_ROOT_getInstance().g3_1];
-  var base = $this.b1e_1[Companion_getInstance_7().d1h_1[0].g3_1];
+  var root = $this.t1d_1[PetJoint_ROOT_getInstance().g3_1];
+  var base = $this.t1d_1[Companion_getInstance_7().v1g_1[0].g3_1];
   var from = root[0] * base[12] + root[4] * base[13] + root[8] * base[14];
   var far = 0.0;
-  var indexedObject = Companion_getInstance_7().d1h_1;
+  var indexedObject = Companion_getInstance_7().v1g_1;
   var inductionVariable = 0;
   var last_0 = indexedObject.length;
   while (inductionVariable < last_0) {
     var joint = indexedObject[inductionVariable];
     inductionVariable = inductionVariable + 1 | 0;
-    var tip = joint.equals(last(Companion_getInstance_7().d1h_1)) ? $this.a1e_1.q1i(joint).o1i_1 - $this.a1e_1.q1i(Companion_getInstance_7().d1h_1[Companion_getInstance_7().d1h_1.length - 2 | 0]).o1i_1 : 0.0;
+    var tip = joint.equals(last(Companion_getInstance_7().v1g_1)) ? $this.s1d_1.i1i(joint).g1i_1 - $this.s1d_1.i1i(Companion_getInstance_7().v1g_1[Companion_getInstance_7().v1g_1.length - 2 | 0]).g1i_1 : 0.0;
     var x = acrossAt($this, joint, tip);
     // Inline function 'kotlin.math.abs' call
     var tmp = Math.abs(x);
@@ -12971,13 +13024,13 @@ function keepTailInside($this) {
   var x_2 = -over / 0.065;
   var to = side * (0.63 + 0.065 * (1.0 - Math.exp(x_2)));
   var less = (to - far) / (far - from) / (root[0] * root[0] + root[4] * root[4] + root[8] * root[8]);
-  var indexedObject_0 = Companion_getInstance_7().d1h_1;
+  var indexedObject_0 = Companion_getInstance_7().v1g_1;
   var inductionVariable_0 = 0;
   var last_1 = indexedObject_0.length;
   while (inductionVariable_0 < last_1) {
     var joint_0 = indexedObject_0[inductionVariable_0];
     inductionVariable_0 = inductionVariable_0 + 1 | 0;
-    var m = $this.b1e_1[joint_0.g3_1];
+    var m = $this.t1d_1[joint_0.g3_1];
     var inductionVariable_1 = 0;
     var last_2 = getProgressionLastElement(0, 12, 4);
     if (inductionVariable_1 <= last_2)
@@ -13000,44 +13053,44 @@ function keepTailInside($this) {
   }
 }
 function acrossAt($this, joint, up) {
-  var root = $this.b1e_1[PetJoint_ROOT_getInstance().g3_1];
-  var m = $this.b1e_1[joint.g3_1];
+  var root = $this.t1d_1[PetJoint_ROOT_getInstance().g3_1];
+  var m = $this.t1d_1[joint.g3_1];
   return root[0] * (m[12] + m[4] * up) + root[4] * (m[13] + m[5] * up) + root[8] * (m[14] + m[6] * up);
 }
 function poseFace($this, pose) {
-  poseEar($this, PetJoint_EAR_LEFT_getInstance(), pose.z1a(Bend_EARS_getInstance()), pose.z1a(Bend_EAR_LEFT_TURN_getInstance()), 1.0);
-  poseEar($this, PetJoint_EAR_RIGHT_getInstance(), pose.z1a(Bend_EARS_getInstance()), pose.z1a(Bend_EAR_RIGHT_TURN_getInstance()), -1.0);
-  var pupil = coerceIn(pose.z1a(Bend_PUPILS_getInstance()), 0.0, 1.1) * coerceIn(pose.z1a(Bend_EYES_getInstance()) * 1.6, 0.0, 1.0);
-  var gaze = pose.z1a(Bend_GAZE_getInstance()) * 0.017453292;
-  var gazeUp = -pose.z1a(Bend_GAZE_UP_getInstance()) * 0.017453292;
-  set($this, PetJoint_EYE_LEFT_getInstance(), gaze + $this.a1e_1.z1h_1 * 0.017453292, gazeUp);
-  set($this, PetJoint_EYE_RIGHT_getInstance(), gaze - $this.a1e_1.z1h_1 * 0.017453292, gazeUp);
-  var high = $this.a1e_1.d1i_1 ? 0.85 + 0.1 * pupil : 0.6 + 0.35 * pupil;
-  var wide = $this.a1e_1.d1i_1 ? 0.14 + 0.8 * pupil : high;
+  poseEar($this, PetJoint_EAR_LEFT_getInstance(), pose.r1a(Bend_EARS_getInstance()), pose.r1a(Bend_EAR_LEFT_TURN_getInstance()), 1.0);
+  poseEar($this, PetJoint_EAR_RIGHT_getInstance(), pose.r1a(Bend_EARS_getInstance()), pose.r1a(Bend_EAR_RIGHT_TURN_getInstance()), -1.0);
+  var pupil = coerceIn(pose.r1a(Bend_PUPILS_getInstance()), 0.0, 1.1) * coerceIn(pose.r1a(Bend_EYES_getInstance()) * 1.6, 0.0, 1.0);
+  var gaze = pose.r1a(Bend_GAZE_getInstance()) * 0.017453292;
+  var gazeUp = -pose.r1a(Bend_GAZE_UP_getInstance()) * 0.017453292;
+  set($this, PetJoint_EYE_LEFT_getInstance(), gaze + $this.s1d_1.r1h_1 * 0.017453292, gazeUp);
+  set($this, PetJoint_EYE_RIGHT_getInstance(), gaze - $this.s1d_1.r1h_1 * 0.017453292, gazeUp);
+  var high = $this.s1d_1.v1h_1 ? 0.85 + 0.1 * pupil : 0.6 + 0.35 * pupil;
+  var wide = $this.s1d_1.v1h_1 ? 0.14 + 0.8 * pupil : high;
   set($this, PetJoint_PUPIL_LEFT_getInstance(), VOID, VOID, VOID, VOID, VOID, wide, high);
   set($this, PetJoint_PUPIL_RIGHT_getInstance(), VOID, VOID, VOID, VOID, VOID, wide, high);
-  var open = coerceIn(pose.z1a(Bend_EYES_getInstance()), 0.0, 1.3);
-  var smile = pose.z1a(Bend_SMILE_getInstance());
+  var open = coerceIn(pose.r1a(Bend_EYES_getInstance()), 0.0, 1.3);
+  var smile = pose.r1a(Bend_SMILE_getInstance());
   var line = mix($this, -26.0, 22.0, smile);
   var extra = coerceAtLeast_1(open - 1.0, 0.0);
   var usual = coerceAtMost(open, 1.0);
-  var upper = mix($this, line, 54.0 * $this.a1e_1.c1i_1, usual) + extra * 60.0;
-  var lower = mix($this, line, (-44.0 + 26.0 * smile) * $this.a1e_1.c1i_1, usual) - extra * 45.0;
-  var brow = (pose.z1a(Bend_BROW_getInstance()) - 28.0 * (1.0 - usual)) * coerceAtMost(usual * 3, 1.0);
+  var upper = mix($this, line, 54.0 * $this.s1d_1.u1h_1, usual) + extra * 60.0;
+  var lower = mix($this, line, (-44.0 + 26.0 * smile) * $this.s1d_1.u1h_1, usual) - extra * 45.0;
+  var brow = (pose.r1a(Bend_BROW_getInstance()) - 28.0 * (1.0 - usual)) * coerceAtMost(usual * 3, 1.0);
   setLid($this, PetJoint_LID_LEFT_getInstance(), upper, 1.0, brow);
   setLid($this, PetJoint_LID_RIGHT_getInstance(), upper, -1.0, brow);
   setLid($this, PetJoint_LOWER_LID_LEFT_getInstance(), lower, 1.0, 0.0);
   setLid($this, PetJoint_LOWER_LID_RIGHT_getInstance(), lower, -1.0, 0.0);
-  var mouth = coerceAtLeast_1(pose.z1a(Bend_MOUTH_getInstance()), 0.001);
+  var mouth = coerceAtLeast_1(pose.r1a(Bend_MOUTH_getInstance()), 0.001);
   set($this, PetJoint_JAW_getInstance(), VOID, 20.0 * mouth * 0.017453292);
   set($this, PetJoint_MOUTH_getInstance(), VOID, VOID, VOID, VOID, VOID, 0.4 * mouth + 0.6 * mouth * mouth, mouth, mouth);
-  var tongue = coerceAtLeast_1(pose.z1a(Bend_TONGUE_getInstance()), 0.001);
-  set($this, PetJoint_TONGUE_getInstance(), VOID, $this.a1e_1.h1i_1 * 0.017453292, VOID, VOID, VOID, tongue, tongue, tongue);
+  var tongue = coerceAtLeast_1(pose.r1a(Bend_TONGUE_getInstance()), 0.001);
+  set($this, PetJoint_TONGUE_getInstance(), VOID, $this.s1d_1.z1h_1 * 0.017453292, VOID, VOID, VOID, tongue, tongue, tongue);
 }
 function poseEar($this, joint, flat, turn, side) {
   var ears = flat * 0.017453292;
-  var back = $this.a1e_1.e1i_1;
-  set($this, joint, (turn * $this.a1e_1.f1i_1 * 0.017453292 + ears * back.n1i_1) * side, ears * back.o1i_1, ears * back.p1i_1 * side);
+  var back = $this.s1d_1.w1h_1;
+  set($this, joint, (turn * $this.s1d_1.x1h_1 * 0.017453292 + ears * back.f1i_1) * side, ears * back.g1i_1, ears * back.h1i_1 * side);
 }
 function setLid($this, joint, up, side, brow) {
   // Inline function 'kotlin.math.sin' call
@@ -13047,26 +13100,26 @@ function setLid($this, joint, up, side, brow) {
   var x_0 = up * 0.017453292;
   var cp = Math.cos(x_0);
   // Inline function 'kotlin.math.sin' call
-  var x_1 = ($this.a1e_1.b1i_1 + brow) * side * 0.017453292;
+  var x_1 = ($this.s1d_1.t1h_1 + brow) * side * 0.017453292;
   var sr = Math.sin(x_1);
   // Inline function 'kotlin.math.cos' call
-  var x_2 = ($this.a1e_1.b1i_1 + brow) * 0.017453292;
+  var x_2 = ($this.s1d_1.t1h_1 + brow) * 0.017453292;
   var cr = Math.cos(x_2);
   // Inline function 'kotlin.math.sin' call
-  var x_3 = $this.a1e_1.a1i_1 * side * 0.017453292;
+  var x_3 = $this.s1d_1.s1h_1 * side * 0.017453292;
   var sy = Math.sin(x_3);
   // Inline function 'kotlin.math.cos' call
-  var x_4 = $this.a1e_1.a1i_1 * 0.017453292;
+  var x_4 = $this.s1d_1.s1h_1 * 0.017453292;
   var cy = Math.cos(x_4);
-  $this.j1e_1[0] = cy * cr;
-  $this.j1e_1[1] = sr;
-  $this.j1e_1[2] = -sy * cr;
-  $this.j1e_1[4] = sy * sp - cy * sr * cp;
-  $this.j1e_1[5] = cr * cp;
-  $this.j1e_1[6] = cy * sp + sy * sr * cp;
-  $this.j1e_1[8] = sy * cp + cy * sr * sp;
-  $this.j1e_1[9] = -cr * sp;
-  $this.j1e_1[10] = cy * cp - sy * sr * sp;
+  $this.b1e_1[0] = cy * cr;
+  $this.b1e_1[1] = sr;
+  $this.b1e_1[2] = -sy * cr;
+  $this.b1e_1[4] = sy * sp - cy * sr * cp;
+  $this.b1e_1[5] = cr * cp;
+  $this.b1e_1[6] = cy * sp + sy * sr * cp;
+  $this.b1e_1[8] = sy * cp + cy * sr * sp;
+  $this.b1e_1[9] = -cr * sp;
+  $this.b1e_1[10] = cy * cp - sy * sr * sp;
   attach($this, joint);
 }
 function mix($this, a, b, amount) {
@@ -13093,26 +13146,26 @@ function set($this, joint, yaw, pitch, roll, moveY, moveZ, scaleX, scaleY, scale
   var sr = Math.sin(roll);
   // Inline function 'kotlin.math.cos' call
   var cr = Math.cos(roll);
-  $this.j1e_1[0] = (cy * cr + sy * sp * sr) * scaleX;
-  $this.j1e_1[1] = cp * sr * scaleX;
-  $this.j1e_1[2] = (cy * sp * sr - sy * cr) * scaleX;
-  $this.j1e_1[4] = (sy * sp * cr - cy * sr) * scaleY;
-  $this.j1e_1[5] = cp * cr * scaleY;
-  $this.j1e_1[6] = (sy * sr + cy * sp * cr) * scaleY;
-  $this.j1e_1[8] = sy * cp * scaleZ;
-  $this.j1e_1[9] = -sp * scaleZ;
-  $this.j1e_1[10] = cy * cp * scaleZ;
+  $this.b1e_1[0] = (cy * cr + sy * sp * sr) * scaleX;
+  $this.b1e_1[1] = cp * sr * scaleX;
+  $this.b1e_1[2] = (cy * sp * sr - sy * cr) * scaleX;
+  $this.b1e_1[4] = (sy * sp * cr - cy * sr) * scaleY;
+  $this.b1e_1[5] = cp * cr * scaleY;
+  $this.b1e_1[6] = (sy * sr + cy * sp * cr) * scaleY;
+  $this.b1e_1[8] = sy * cp * scaleZ;
+  $this.b1e_1[9] = -sp * scaleZ;
+  $this.b1e_1[10] = cy * cp * scaleZ;
   attach($this, joint, moveY, moveZ);
 }
 function attach($this, joint, moveY, moveZ) {
   moveY = moveY === VOID ? 0.0 : moveY;
   moveZ = moveZ === VOID ? 0.0 : moveZ;
-  var place = $this.a1e_1.q1i(joint);
-  var parent = joint.t1i_1;
-  var m = $this.b1e_1[joint.g3_1];
+  var place = $this.s1d_1.i1i(joint);
+  var parent = joint.l1i_1;
+  var m = $this.t1d_1[joint.g3_1];
   if (parent == null || equals(parent, PetJoint_ROOT_getInstance())) {
     // Inline function 'kotlin.collections.copyInto' call
-    var this_0 = $this.j1e_1;
+    var this_0 = $this.b1e_1;
     var endIndex = this_0.length;
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
@@ -13120,16 +13173,16 @@ function attach($this, joint, moveY, moveZ) {
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
     arrayCopy(tmp, m, 0, 0, endIndex);
-    m[12] = place.n1i_1;
-    m[13] = place.o1i_1 + moveY;
-    m[14] = place.p1i_1 + moveZ;
+    m[12] = place.f1i_1;
+    m[13] = place.g1i_1 + moveY;
+    m[14] = place.h1i_1 + moveZ;
     return Unit_instance;
   }
-  var from = $this.a1e_1.q1i(parent);
-  $this.j1e_1[12] = place.n1i_1 - from.n1i_1;
-  $this.j1e_1[13] = place.o1i_1 - from.o1i_1 + moveY;
-  $this.j1e_1[14] = place.p1i_1 - from.p1i_1 + moveZ;
-  var p = $this.b1e_1[parent.g3_1];
+  var from = $this.s1d_1.i1i(parent);
+  $this.b1e_1[12] = place.f1i_1 - from.f1i_1;
+  $this.b1e_1[13] = place.g1i_1 - from.g1i_1 + moveY;
+  $this.b1e_1[14] = place.h1i_1 - from.h1i_1 + moveZ;
+  var p = $this.t1d_1[parent.g3_1];
   var inductionVariable = 0;
   var last = getProgressionLastElement(0, 12, 4);
   if (inductionVariable <= last)
@@ -13141,7 +13194,7 @@ function attach($this, joint, moveY, moveZ) {
         do {
           var row = inductionVariable_0;
           inductionVariable_0 = inductionVariable_0 + 1 | 0;
-          m[column + row | 0] = p[row] * $this.j1e_1[column] + p[4 + row | 0] * $this.j1e_1[column + 1 | 0] + p[8 + row | 0] * $this.j1e_1[column + 2 | 0];
+          m[column + row | 0] = p[row] * $this.b1e_1[column] + p[4 + row | 0] * $this.b1e_1[column + 1 | 0] + p[8 + row | 0] * $this.b1e_1[column + 2 | 0];
         }
          while (inductionVariable_0 <= 2);
     }
@@ -13193,9 +13246,9 @@ function addMood(_this__u8e3s4, time, number) {
       break;
     case 3:
       var meow = bump((within - 0.9) / 0.9);
-      _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.75 * meow);
+      _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.75 * meow);
       var _index_0__fvwizt = Bend_EYES_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 0.35 * meow);
+      _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 0.35 * meow);
       addMood$add(_this__u8e3s4, amount, Bend_EYES_getInstance(), 0.08);
       addMood$add(_this__u8e3s4, amount, Bend_PUPILS_getInstance(), 0.2);
       addMood$add(_this__u8e3s4, amount, Bend_HEAD_getInstance(), -9.0);
@@ -13221,15 +13274,15 @@ function addReflexes(_this__u8e3s4, time, action) {
   var glance = numberToInt(time / 1.4);
   var jump = ease(time % 1.4 / 0.12);
   var _index_0__fvwizt = Bend_GAZE_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 9.0 * (addReflexes$spot(glance - 1 | 0, 2) * (1 - jump) + addReflexes$spot(glance, 2) * jump));
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 9.0 * (addReflexes$spot(glance - 1 | 0, 2) * (1 - jump) + addReflexes$spot(glance, 2) * jump));
   var _index_0__fvwizt_0 = Bend_GAZE_UP_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + 4.0 * (addReflexes$spot(glance - 1 | 0, 3) * (1 - jump) + addReflexes$spot(glance, 3) * jump));
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + 4.0 * (addReflexes$spot(glance - 1 | 0, 3) * (1 - jump) + addReflexes$spot(glance, 3) * jump));
   var _index_0__fvwizt_1 = Bend_PUPILS_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) + 0.1 * wave(time, 5.3));
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) + 0.1 * wave(time, 5.3));
   var round = numberToInt(time / 2.3);
   var turn = 34.0 * bump((time % 2.3 - 1.4 * chance(round, 4)) / 0.7);
   var _index_0__fvwizt_2 = chance(round, 5) < 0.5 ? Bend_EAR_LEFT_TURN_getInstance() : Bend_EAR_RIGHT_TURN_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) + turn);
+  _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) + turn);
   var blink = numberToInt(time / 2.7);
   var start = 1.6 * chance(blink, 6);
   var length = chance(blink, 7) < 0.25 ? 0.8 : 0.24;
@@ -13237,57 +13290,57 @@ function addReflexes(_this__u8e3s4, time, action) {
   var x = (time % 2.7 - start) / length * 2 - 1.0;
   var closed = 1.0 - Math.abs(x);
   var _index_0__fvwizt_3 = Bend_EYES_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_3, _this__u8e3s4.z1a(_index_0__fvwizt_3) * (1.0 - ease(closed * 1.6)));
+  _this__u8e3s4.a1a(_index_0__fvwizt_3, _this__u8e3s4.r1a(_index_0__fvwizt_3) * (1.0 - ease(closed * 1.6)));
 }
 function addMood$add($this_addMood, amount, bend, value) {
-  $this_addMood.i1a(bend, $this_addMood.z1a(bend) + value * amount);
+  $this_addMood.a1a(bend, $this_addMood.r1a(bend) + value * amount);
 }
 function addReflexes$spot(round, salt) {
   return (chance(round, salt) - 0.5) * 2;
 }
 function add_2($this, bend, value) {
-  var _array__4zh2yp = $this.x1i_1;
-  _array__4zh2yp.i1a(bend, _array__4zh2yp.z1a(bend) + value * $this.y1i_1);
+  var _array__4zh2yp = $this.p1i_1;
+  _array__4zh2yp.a1a(bend, _array__4zh2yp.r1a(bend) + value * $this.q1i_1);
 }
 function notice($this, seconds) {
-  $this.g1f_1 = $this.g1f_1 - seconds;
-  var part = $this.y1e_1.e10_1;
-  $this.k1f_1.t1f(part.equals(Touched_HEAD_getInstance()) ? 1.0 : 0.0, seconds);
-  $this.l1f_1.t1f(part.equals(Touched_BACK_getInstance()) ? 1.0 : 0.0, seconds);
-  $this.m1f_1.t1f(part.equals(Touched_REAR_getInstance()) ? 1.0 : 0.0, seconds);
-  if ($this.y1e_1.c10_1 === $this.a1f_1)
+  $this.y1e_1 = $this.y1e_1 - seconds;
+  var part = $this.q1e_1.d10_1;
+  $this.c1f_1.l1f(part.equals(Touched_HEAD_getInstance()) ? 1.0 : 0.0, seconds);
+  $this.d1f_1.l1f(part.equals(Touched_BACK_getInstance()) ? 1.0 : 0.0, seconds);
+  $this.e1f_1.l1f(part.equals(Touched_REAR_getInstance()) ? 1.0 : 0.0, seconds);
+  if ($this.q1e_1.b10_1 === $this.s1e_1)
     return Unit_instance;
-  $this.a1f_1 = $this.y1e_1.c10_1;
-  $this.c1f_1.a1j(27.0);
-  $this.d1f_1.a1j(44.0);
-  $this.g1f_1 = 0.9;
+  $this.s1e_1 = $this.q1e_1.b10_1;
+  $this.u1e_1.s1i(27.0);
+  $this.v1e_1.s1i(44.0);
+  $this.y1e_1 = 0.9;
 }
 function flickEar($this, $receiver, flicked, on) {
   var _index_0__fvwizt = Bend_EARS_getInstance();
-  $receiver.i1a(_index_0__fvwizt, $receiver.z1a(_index_0__fvwizt) + 7.0 * flicked * $this.k1f_1.r1f_1);
+  $receiver.a1a(_index_0__fvwizt, $receiver.r1a(_index_0__fvwizt) + 7.0 * flicked * $this.c1f_1.j1f_1);
   var _index_0__fvwizt_0 = on > 0.0 ? Bend_EAR_LEFT_TURN_getInstance() : Bend_EAR_RIGHT_TURN_getInstance();
-  $receiver.i1a(_index_0__fvwizt_0, $receiver.z1a(_index_0__fvwizt_0) + 26.0 * flicked * $this.k1f_1.r1f_1);
+  $receiver.a1a(_index_0__fvwizt_0, $receiver.r1a(_index_0__fvwizt_0) + 26.0 * flicked * $this.c1f_1.j1f_1);
 }
 function show_1($this, $receiver, state, enjoyed, strained) {
   var calm = state.ys_1 == null ? 0.0 : coerceIn((0.7 - state.ys_1.iu_1) / 0.2, 0.0, 1.0);
   var _index_0__fvwizt = Bend_EYES_getInstance();
-  $receiver.i1a(_index_0__fvwizt, $receiver.z1a(_index_0__fvwizt) * (1.0 - 0.5 * enjoyed * calm));
+  $receiver.a1a(_index_0__fvwizt, $receiver.r1a(_index_0__fvwizt) * (1.0 - 0.5 * enjoyed * calm));
   var tmp = Bend_SMILE_getInstance();
-  var tmp0 = $receiver.z1a(Bend_SMILE_getInstance());
+  var tmp0 = $receiver.r1a(Bend_SMILE_getInstance());
   // Inline function 'kotlin.comparisons.maxOf' call
   var b = 0.9 * enjoyed * calm;
   var tmp$ret$0 = Math.max(tmp0, b);
-  $receiver.i1a(tmp, tmp$ret$0);
+  $receiver.a1a(tmp, tmp$ret$0);
   var _index_0__fvwizt_0 = Bend_EARS_getInstance();
-  $receiver.i1a(_index_0__fvwizt_0, $receiver.z1a(_index_0__fvwizt_0) + 4.0 * enjoyed * calm);
+  $receiver.a1a(_index_0__fvwizt_0, $receiver.r1a(_index_0__fvwizt_0) + 4.0 * enjoyed * calm);
   if (strained < 0.01)
     return Unit_instance;
   var _index_0__fvwizt_1 = Bend_EARS_getInstance();
-  $receiver.i1a(_index_0__fvwizt_1, $receiver.z1a(_index_0__fvwizt_1) + 15.0 * strained);
+  $receiver.a1a(_index_0__fvwizt_1, $receiver.r1a(_index_0__fvwizt_1) + 15.0 * strained);
   var _index_0__fvwizt_2 = Bend_TAIL_SWAY_getInstance();
-  $receiver.i1a(_index_0__fvwizt_2, $receiver.z1a(_index_0__fvwizt_2) + 9.0 * strained * wave($this.b1f_1, 0.7));
+  $receiver.a1a(_index_0__fvwizt_2, $receiver.r1a(_index_0__fvwizt_2) + 9.0 * strained * wave($this.t1e_1, 0.7));
   var _index_0__fvwizt_3 = Bend_SMILE_getInstance();
-  $receiver.i1a(_index_0__fvwizt_3, $receiver.z1a(_index_0__fvwizt_3) * (1.0 - 0.7 * strained));
+  $receiver.a1a(_index_0__fvwizt_3, $receiver.r1a(_index_0__fvwizt_3) * (1.0 - 0.7 * strained));
 }
 var Doing_STANDS_instance;
 var Doing_STEPS_instance;
@@ -13302,17 +13355,17 @@ function Doing_initEntries() {
   Doing_FOLLOWS_instance = new Doing('FOLLOWS', 2);
 }
 function aim($this, foot, wish, turn) {
-  var leg = foot.i1j_1;
-  var place = $this.v1f_1.q1i(leg.d1c_1);
-  var x = place.n1i_1 + wish.z1a(leg.g1c_1);
-  var z = place.p1i_1 + ($this.y1f_1 === 0.0 ? wish.z1a(leg.f1c_1) : 0.0);
-  var coil = wish.z1a(Bend_COIL_getInstance()) * 0.017453292;
-  if (leg.i1c() && (!(wish.z1a(Bend_CURL_getInstance()) === 0.0) || !(coil === 0.0))) {
+  var leg = foot.a1j_1;
+  var place = $this.n1f_1.i1i(leg.v1b_1);
+  var x = place.f1i_1 + wish.r1a(leg.y1b_1);
+  var z = place.h1i_1 + ($this.q1f_1 === 0.0 ? wish.r1a(leg.x1b_1) : 0.0);
+  var coil = wish.r1a(Bend_COIL_getInstance()) * 0.017453292;
+  if (leg.a1c() && (!(wish.r1a(Bend_CURL_getInstance()) === 0.0) || !(coil === 0.0))) {
     var hips = coil * -0.75;
-    var curl = 0.4 * wish.z1a(Bend_CURL_getInstance()) * 0.017453292 + coil + hips;
-    var middle = $this.v1f_1.q1i(PetJoint_CHEST_getInstance()).p1i_1;
-    var spine = middle - $this.v1f_1.q1i(PetJoint_SPINE_getInstance()).p1i_1;
-    var back = $this.v1f_1.q1i(PetJoint_SPINE_getInstance()).p1i_1 - $this.v1f_1.q1i(PetJoint_PELVIS_getInstance()).p1i_1;
+    var curl = 0.4 * wish.r1a(Bend_CURL_getInstance()) * 0.017453292 + coil + hips;
+    var middle = $this.n1f_1.i1i(PetJoint_CHEST_getInstance()).h1i_1;
+    var spine = middle - $this.n1f_1.i1i(PetJoint_SPINE_getInstance()).h1i_1;
+    var back = $this.n1f_1.i1i(PetJoint_SPINE_getInstance()).h1i_1 - $this.n1f_1.i1i(PetJoint_PELVIS_getInstance()).h1i_1;
     var ahead = z - middle;
     // Inline function 'kotlin.math.cos' call
     var tmp = middle + ahead * Math.cos(curl);
@@ -13336,7 +13389,7 @@ function aim($this, foot, wish, turn) {
     x = tmp_6 + spine * Math.sin(x_1);
   } else if (!(coil === 0.0)) {
     var hips_0 = coil * -0.75;
-    var middle_0 = $this.v1f_1.q1i(PetJoint_PELVIS_getInstance()).p1i_1;
+    var middle_0 = $this.n1f_1.i1i(PetJoint_PELVIS_getInstance()).h1i_1;
     var ahead_0 = z - middle_0;
     // Inline function 'kotlin.math.cos' call
     var tmp_7 = middle_0 + ahead_0 * Math.cos(hips_0);
@@ -13355,108 +13408,108 @@ function aim($this, foot, wish, turn) {
   // Inline function 'kotlin.math.cos' call
   var x_3 = turn * 0.017453292;
   var c = Math.cos(x_3);
-  $this.x1f_1.d1j_1 = x * c + z * s + $this.y1f_1 * wish.z1a(leg.f1c_1);
-  $this.x1f_1.f1j_1 = z * c - x * s;
+  $this.p1f_1.v1i_1 = x * c + z * s + $this.q1f_1 * wish.r1a(leg.x1b_1);
+  $this.p1f_1.x1i_1 = z * c - x * s;
 }
 function stand($this, foot, wish, turn) {
   aim($this, foot, wish, turn);
-  foot.k1j_1 = Doing_STANDS_getInstance();
-  foot.l1j_1 = $this.x1f_1.d1j_1;
-  foot.m1j_1 = $this.x1f_1.f1j_1;
-  foot.n1j_1 = turn;
-  foot.j1j_1.e1j_1 = wish.z1a(foot.i1j_1.e1c_1);
-  foot.j1j_1.g1j_1 = wish.z1a(foot.i1j_1.h1c_1);
-  foot.t1j_1 = 0.16;
-  foot.o1j_1 = 0.0;
-  foot.p1j_1 = 0.0;
+  foot.c1j_1 = Doing_STANDS_getInstance();
+  foot.d1j_1 = $this.p1f_1.v1i_1;
+  foot.e1j_1 = $this.p1f_1.x1i_1;
+  foot.f1j_1 = turn;
+  foot.b1j_1.w1i_1 = wish.r1a(foot.a1j_1.w1b_1);
+  foot.b1j_1.y1i_1 = wish.r1a(foot.a1j_1.z1b_1);
+  foot.l1j_1 = 0.16;
+  foot.g1j_1 = 0.0;
+  foot.h1j_1 = 0.0;
 }
 function follow($this, foot, wish, turn, up, seconds) {
   aim($this, foot, wish, turn);
-  var fold = wish.z1a(foot.i1j_1.h1c_1);
-  if (!foot.k1j_1.equals(Doing_FOLLOWS_getInstance())) {
-    foot.k1j_1 = Doing_FOLLOWS_getInstance();
-    foot.t1j_1 = 0.0;
-    foot.o1j_1 = foot.l1j_1 - $this.x1f_1.d1j_1;
-    foot.p1j_1 = foot.m1j_1 - $this.x1f_1.f1j_1;
-    foot.q1j_1 = foot.j1j_1.e1j_1 - up;
-    foot.r1j_1 = foot.j1j_1.g1j_1 - fold;
-    foot.s1j_1 = foot.n1j_1 - turn;
+  var fold = wish.r1a(foot.a1j_1.z1b_1);
+  if (!foot.c1j_1.equals(Doing_FOLLOWS_getInstance())) {
+    foot.c1j_1 = Doing_FOLLOWS_getInstance();
+    foot.l1j_1 = 0.0;
+    foot.g1j_1 = foot.d1j_1 - $this.p1f_1.v1i_1;
+    foot.h1j_1 = foot.e1j_1 - $this.p1f_1.x1i_1;
+    foot.i1j_1 = foot.b1j_1.w1i_1 - up;
+    foot.j1j_1 = foot.b1j_1.y1i_1 - fold;
+    foot.k1j_1 = foot.f1j_1 - turn;
   } else {
-    foot.t1j_1 = foot.t1j_1 + seconds;
+    foot.l1j_1 = foot.l1j_1 + seconds;
   }
-  var left = 1.0 - ease(foot.t1j_1 / 0.16);
-  foot.l1j_1 = $this.x1f_1.d1j_1 + foot.o1j_1 * left;
-  foot.m1j_1 = $this.x1f_1.f1j_1 + foot.p1j_1 * left;
-  var tmp0 = foot.o1j_1;
+  var left = 1.0 - ease(foot.l1j_1 / 0.16);
+  foot.d1j_1 = $this.p1f_1.v1i_1 + foot.g1j_1 * left;
+  foot.e1j_1 = $this.p1f_1.x1i_1 + foot.h1j_1 * left;
+  var tmp0 = foot.g1j_1;
   // Inline function 'kotlin.math.hypot' call
-  var y = foot.p1j_1;
+  var y = foot.h1j_1;
   // Inline function 'kotlin.math.min' call
   var b = 0.3 * hypot(tmp0, y);
   var far = Math.min(0.05, b);
-  foot.j1j_1.e1j_1 = up + foot.q1j_1 * left + far * arc($this, foot.t1j_1 / 0.16);
-  foot.j1j_1.g1j_1 = fold + foot.r1j_1 * left;
-  foot.n1j_1 = turn + foot.s1j_1 * left;
+  foot.b1j_1.w1i_1 = up + foot.i1j_1 * left + far * arc($this, foot.l1j_1 / 0.16);
+  foot.b1j_1.y1i_1 = fold + foot.j1j_1 * left;
+  foot.f1j_1 = turn + foot.k1j_1 * left;
 }
 function putDown($this, foot) {
-  if (foot.j1j_1.e1j_1 > 0.008 || foot.t1j_1 < 0.16 * 0.7) {
+  if (foot.b1j_1.w1i_1 > 0.008 || foot.l1j_1 < 0.16 * 0.7) {
     begin_0($this, foot);
   } else
-    foot.k1j_1 = Doing_STANDS_getInstance();
+    foot.c1j_1 = Doing_STANDS_getInstance();
 }
 function begin_0($this, foot) {
-  foot.k1j_1 = Doing_STEPS_getInstance();
-  foot.t1j_1 = 0.0;
-  foot.o1j_1 = foot.l1j_1;
-  foot.p1j_1 = foot.m1j_1;
-  foot.q1j_1 = foot.j1j_1.e1j_1;
-  foot.r1j_1 = foot.j1j_1.g1j_1;
-  foot.s1j_1 = foot.n1j_1;
-  foot.x1j_1 = false;
+  foot.c1j_1 = Doing_STEPS_getInstance();
+  foot.l1j_1 = 0.0;
+  foot.g1j_1 = foot.d1j_1;
+  foot.h1j_1 = foot.e1j_1;
+  foot.i1j_1 = foot.b1j_1.w1i_1;
+  foot.j1j_1 = foot.b1j_1.y1i_1;
+  foot.k1j_1 = foot.f1j_1;
+  foot.p1j_1 = false;
 }
 function step_0($this, foot, wish, turn, soon, seconds, quick) {
-  foot.t1j_1 = foot.t1j_1 + seconds / (quick ? 0.13 : 0.19);
+  foot.l1j_1 = foot.l1j_1 + seconds / (quick ? 0.13 : 0.19);
   var toTurn = mix_0(turn, soon, 0.85);
   aim($this, foot, wish, toTurn);
-  var tmp0 = $this.x1f_1.d1j_1 - foot.u1j_1;
+  var tmp0 = $this.p1f_1.v1i_1 - foot.m1j_1;
   // Inline function 'kotlin.math.hypot' call
-  var y = $this.x1f_1.f1j_1 - foot.v1j_1;
+  var y = $this.p1f_1.x1i_1 - foot.n1j_1;
   var changes = hypot(tmp0, y) > 0.035;
-  if (foot.t1j_1 > 0.25 && changes)
-    foot.x1j_1 = true;
-  if (!foot.x1j_1) {
-    foot.u1j_1 = $this.x1f_1.d1j_1;
-    foot.v1j_1 = $this.x1f_1.f1j_1;
-    foot.w1j_1 = toTurn;
+  if (foot.l1j_1 > 0.25 && changes)
+    foot.p1j_1 = true;
+  if (!foot.p1j_1) {
+    foot.m1j_1 = $this.p1f_1.v1i_1;
+    foot.n1j_1 = $this.p1f_1.x1i_1;
+    foot.o1j_1 = toTurn;
   }
-  var done = ease(foot.t1j_1);
-  var tmp0_0 = foot.u1j_1 - foot.o1j_1;
+  var done = ease(foot.l1j_1);
+  var tmp0_0 = foot.m1j_1 - foot.g1j_1;
   // Inline function 'kotlin.math.hypot' call
-  var y_0 = foot.v1j_1 - foot.p1j_1;
+  var y_0 = foot.n1j_1 - foot.h1j_1;
   var far = hypot(tmp0_0, y_0);
-  foot.l1j_1 = mix_0(foot.o1j_1, foot.u1j_1, done);
-  foot.m1j_1 = mix_0(foot.p1j_1, foot.v1j_1, done);
-  foot.n1j_1 = mix_0(foot.s1j_1, foot.w1j_1, done);
-  var tmp = foot.j1j_1;
-  var tmp_0 = foot.q1j_1 * (1.0 - done);
+  foot.d1j_1 = mix_0(foot.g1j_1, foot.m1j_1, done);
+  foot.e1j_1 = mix_0(foot.h1j_1, foot.n1j_1, done);
+  foot.f1j_1 = mix_0(foot.k1j_1, foot.o1j_1, done);
+  var tmp = foot.b1j_1;
+  var tmp_0 = foot.i1j_1 * (1.0 - done);
   // Inline function 'kotlin.math.min' call
   var b = 0.018 + 0.25 * far;
-  tmp.e1j_1 = tmp_0 + Math.min(0.055, b) * arc($this, foot.t1j_1);
-  var tmp_1 = foot.j1j_1;
-  var tmp_2 = foot.r1j_1 * (1.0 - done);
+  tmp.w1i_1 = tmp_0 + Math.min(0.055, b) * arc($this, foot.l1j_1);
+  var tmp_1 = foot.b1j_1;
+  var tmp_2 = foot.j1j_1 * (1.0 - done);
   // Inline function 'kotlin.math.min' call
   var b_0 = 260.0 * far;
-  tmp_1.g1j_1 = tmp_2 + Math.min(45.0, b_0) * arc($this, foot.t1j_1);
-  if (foot.t1j_1 < 1.0)
+  tmp_1.y1i_1 = tmp_2 + Math.min(45.0, b_0) * arc($this, foot.l1j_1);
+  if (foot.l1j_1 < 1.0)
     return Unit_instance;
-  foot.k1j_1 = Doing_STANDS_getInstance();
-  foot.j1j_1.e1j_1 = 0.0;
-  foot.j1j_1.g1j_1 = 0.0;
+  foot.c1j_1 = Doing_STANDS_getInstance();
+  foot.b1j_1.w1i_1 = 0.0;
+  foot.b1j_1.y1i_1 = 0.0;
 }
 function startSteps($this, wish, soon, least, quick) {
   var worst = null;
   var far = least;
   var moving = null;
-  var tmp0 = $this.w1f_1;
+  var tmp0 = $this.o1f_1;
   var tmp$ret$0;
   $l$block: {
     // Inline function 'kotlin.collections.all' call
@@ -13465,7 +13518,7 @@ function startSteps($this, wish, soon, least, quick) {
     while (inductionVariable < last) {
       var element = tmp0[inductionVariable];
       inductionVariable = inductionVariable + 1 | 0;
-      if (!(!element.i1j_1.i1c() || element.k1j_1.equals(Doing_FOLLOWS_getInstance()))) {
+      if (!(!element.a1j_1.a1c() || element.c1j_1.equals(Doing_FOLLOWS_getInstance()))) {
         tmp$ret$0 = false;
         break $l$block;
       }
@@ -13473,24 +13526,24 @@ function startSteps($this, wish, soon, least, quick) {
     tmp$ret$0 = true;
   }
   var rears = tmp$ret$0;
-  var indexedObject = $this.w1f_1;
+  var indexedObject = $this.o1f_1;
   var inductionVariable_0 = 0;
   var last_0 = indexedObject.length;
   $l$loop_1: while (inductionVariable_0 < last_0) {
     var foot = indexedObject[inductionVariable_0];
     inductionVariable_0 = inductionVariable_0 + 1 | 0;
-    if (rears && foot.i1j_1.i1c())
+    if (rears && foot.a1j_1.a1c())
       continue $l$loop_1;
-    if (!foot.k1j_1.equals(Doing_STANDS_getInstance())) {
+    if (!foot.c1j_1.equals(Doing_STANDS_getInstance())) {
       if (!(moving == null))
         return Unit_instance;
       moving = foot;
       continue $l$loop_1;
     }
     aim($this, foot, wish, soon);
-    var tmp0_0 = $this.x1f_1.d1j_1 - foot.l1j_1;
+    var tmp0_0 = $this.p1f_1.v1i_1 - foot.d1j_1;
     // Inline function 'kotlin.math.hypot' call
-    var y = $this.x1f_1.f1j_1 - foot.m1j_1;
+    var y = $this.p1f_1.x1i_1 - foot.e1j_1;
     var away = hypot(tmp0_0, y);
     if (away <= far)
       continue $l$loop_1;
@@ -13498,21 +13551,21 @@ function startSteps($this, wish, soon, least, quick) {
     worst = foot;
   }
   if (!(moving == null)) {
-    if (moving.k1j_1.equals(Doing_STEPS_getInstance()) && moving.t1j_1 < 0.55 && !quick)
+    if (moving.c1j_1.equals(Doing_STEPS_getInstance()) && moving.l1j_1 < 0.55 && !quick)
       return Unit_instance;
-    var tmp = moving.i1j_1.i1c();
+    var tmp = moving.a1j_1.a1c();
     var tmp0_safe_receiver = worst;
-    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.i1j_1;
-    if (tmp === (tmp1_safe_receiver == null ? null : tmp1_safe_receiver.i1c())) {
+    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.a1j_1;
+    if (tmp === (tmp1_safe_receiver == null ? null : tmp1_safe_receiver.a1c())) {
       // Inline function 'kotlin.takeIf' call
-      var this_0 = $this.w1f_1[moving.i1j_1.y1j().g3_1];
+      var this_0 = $this.o1f_1[moving.a1j_1.q1j().g3_1];
       var tmp_0;
       aim($this, this_0, wish, soon);
       var tmp_1;
-      if (this_0.k1j_1.equals(Doing_STANDS_getInstance())) {
-        var tmp0_1 = $this.x1f_1.d1j_1 - this_0.l1j_1;
+      if (this_0.c1j_1.equals(Doing_STANDS_getInstance())) {
+        var tmp0_1 = $this.p1f_1.v1i_1 - this_0.d1j_1;
         // Inline function 'kotlin.math.hypot' call
-        var y_0 = $this.x1f_1.f1j_1 - this_0.m1j_1;
+        var y_0 = $this.p1f_1.x1i_1 - this_0.e1j_1;
         tmp_1 = hypot(tmp0_1, y_0) > least;
       } else {
         tmp_1 = false;
@@ -13535,19 +13588,19 @@ function startSteps($this, wish, soon, least, quick) {
 }
 function show_2($this, foot, wish, shown) {
   // Inline function 'kotlin.math.sin' call
-  var x = shown.z1a(Bend_TURN_getInstance()) * 0.017453292;
+  var x = shown.r1a(Bend_TURN_getInstance()) * 0.017453292;
   var s = Math.sin(x);
   // Inline function 'kotlin.math.cos' call
-  var x_0 = shown.z1a(Bend_TURN_getInstance()) * 0.017453292;
+  var x_0 = shown.r1a(Bend_TURN_getInstance()) * 0.017453292;
   var c = Math.cos(x_0);
-  var size = 1.0 - shown.z1a(Bend_SQUASH_getInstance());
-  foot.j1j_1.d1j_1 = (foot.l1j_1 * c - foot.m1j_1 * s) * size;
-  foot.j1j_1.f1j_1 = (foot.m1j_1 * c + foot.l1j_1 * s) * size;
-  foot.j1j_1.h1j_1 = coerceIn(foot.n1j_1 - shown.z1a(Bend_TURN_getInstance()), -50.0, 50.0);
-  if (!foot.k1j_1.equals(Doing_STANDS_getInstance()))
+  var size = 1.0 - shown.r1a(Bend_SQUASH_getInstance());
+  foot.b1j_1.v1i_1 = (foot.d1j_1 * c - foot.e1j_1 * s) * size;
+  foot.b1j_1.x1i_1 = (foot.e1j_1 * c + foot.d1j_1 * s) * size;
+  foot.b1j_1.z1i_1 = coerceIn(foot.f1j_1 - shown.r1a(Bend_TURN_getInstance()), -50.0, 50.0);
+  if (!foot.c1j_1.equals(Doing_STANDS_getInstance()))
     return Unit_instance;
-  foot.j1j_1.e1j_1 = 0.0;
-  foot.j1j_1.g1j_1 = wish.z1a(foot.i1j_1.h1c_1);
+  foot.b1j_1.w1i_1 = 0.0;
+  foot.b1j_1.y1i_1 = wish.r1a(foot.a1j_1.z1b_1);
 }
 function arc($this, done) {
   var t = coerceIn(done, 0.0, 1.0);
@@ -13569,7 +13622,7 @@ function degrees($this, y, x) {
   var tmp = Math_instance_0;
   // Inline function 'kotlin.math.atan2' call
   var tmp$ret$0 = Math.atan2(y, x);
-  return tmp.g18(tmp$ret$0);
+  return tmp.x17(tmp$ret$0);
 }
 function get_FAT() {
   _init_properties_PetGround_kt__68mg7o();
@@ -13582,7 +13635,7 @@ function wideAt(_this__u8e3s4, joint, weight) {
 }
 function highAt(_this__u8e3s4, joint, weight) {
   _init_properties_PetGround_kt__68mg7o();
-  return 1.0 + fatAt(_this__u8e3s4, joint, weight) * (_this__u8e3s4.j1i_1 ? 0.25 : 0.6);
+  return 1.0 + fatAt(_this__u8e3s4, joint, weight) * (_this__u8e3s4.b1i_1 ? 0.25 : 0.6);
 }
 function fatAt(_this__u8e3s4, joint, weight) {
   _init_properties_PetGround_kt__68mg7o();
@@ -13594,9 +13647,9 @@ function fatAt(_this__u8e3s4, joint, weight) {
     tmp = tmp0_elvis_lhs;
   }
   var fat = tmp;
-  var less = _this__u8e3s4.j1i_1 && (joint.equals(PetJoint_NECK_getInstance()) || joint.equals(PetJoint_CHEST_getInstance())) ? 0.45 : 1.0;
+  var less = _this__u8e3s4.b1i_1 && (joint.equals(PetJoint_NECK_getInstance()) || joint.equals(PetJoint_CHEST_getInstance())) ? 0.45 : 1.0;
   // Inline function 'kotlin.math.abs' call
-  return less * Math.abs(weight) * (weight > 0 ? fat.m1k_1 : fat.n1k_1);
+  return less * Math.abs(weight) * (weight > 0 ? fat.e1k_1 : fat.f1k_1);
 }
 function FAT$fat($all, joint, round, slim) {
   $all[joint.g3_1] = new Fat(joint, round, slim);
@@ -13621,64 +13674,64 @@ function _init_properties_PetGround_kt__68mg7o() {
   }
 }
 function inAir($this, paw) {
-  return coerceIn(paw.e1j_1 * 20.0, 0.0, 1.0);
+  return coerceIn(paw.w1i_1 * 20.0, 0.0, 1.0);
 }
 function place($this, leg, pose, paw, lift) {
-  var build = $this.k1h_1[leg.g3_1];
-  var body = $this.j1h_1[(leg.i1c() ? PetJoint_CHEST_getInstance() : PetJoint_PELVIS_getInstance()).g3_1];
-  var loose = pose.z1a(Bend_LOOSE_getInstance());
-  var ahead = coerceIn((paw.f1j_1 - build.r1k_1.p1i_1) * 0.3, -0.05, 0.05);
-  var slide = leg.i1c() ? ahead * (1.0 - loose) : 0.0;
-  var rise = leg.i1c() ? 0.012 * (1.0 - loose) * (1.0 - inAir($this, paw)) : 0.0;
-  var fromX = build.o1k_1.n1i_1 - build.s1k_1.n1i_1;
-  var fromY = build.o1k_1.o1i_1 - build.s1k_1.o1i_1 + rise;
-  var fromZ = build.o1k_1.p1i_1 - build.s1k_1.p1i_1 + slide;
-  $this.m1h_1 = body[0] * fromX + body[4] * fromY + body[8] * fromZ + body[12];
-  $this.n1h_1 = body[1] * fromX + body[5] * fromY + body[9] * fromZ + body[13];
-  $this.o1h_1 = body[2] * fromX + body[6] * fromY + body[10] * fromZ + body[14];
-  var fold = paw.g1j_1 * 0.017453292;
+  var build = $this.c1h_1[leg.g3_1];
+  var body = $this.b1h_1[(leg.a1c() ? PetJoint_CHEST_getInstance() : PetJoint_PELVIS_getInstance()).g3_1];
+  var loose = pose.r1a(Bend_LOOSE_getInstance());
+  var ahead = coerceIn((paw.x1i_1 - build.j1k_1.h1i_1) * 0.3, -0.05, 0.05);
+  var slide = leg.a1c() ? ahead * (1.0 - loose) : 0.0;
+  var rise = leg.a1c() ? 0.012 * (1.0 - loose) * (1.0 - inAir($this, paw)) : 0.0;
+  var fromX = build.g1k_1.f1i_1 - build.k1k_1.f1i_1;
+  var fromY = build.g1k_1.g1i_1 - build.k1k_1.g1i_1 + rise;
+  var fromZ = build.g1k_1.h1i_1 - build.k1k_1.h1i_1 + slide;
+  $this.e1h_1 = body[0] * fromX + body[4] * fromY + body[8] * fromZ + body[12];
+  $this.f1h_1 = body[1] * fromX + body[5] * fromY + body[9] * fromZ + body[13];
+  $this.g1h_1 = body[2] * fromX + body[6] * fromY + body[10] * fromZ + body[14];
+  var fold = paw.y1i_1 * 0.017453292;
   // Inline function 'kotlin.math.sin' call
   var sf = Math.sin(fold);
   // Inline function 'kotlin.math.cos' call
   var cf = Math.cos(fold);
-  var standY = build.r1k_1.o1i_1 * cf + 0.045 * sf;
-  var standZ = build.r1k_1.o1i_1 * sf - 0.045 * cf + 0.045;
+  var standY = build.j1k_1.g1i_1 * cf + 0.045 * sf;
+  var standZ = build.j1k_1.g1i_1 * sf - 0.045 * cf + 0.045;
   // Inline function 'kotlin.math.sin' call
-  var x = paw.h1j_1 * 0.017453292;
+  var x = paw.z1i_1 * 0.017453292;
   var st = Math.sin(x);
   // Inline function 'kotlin.math.cos' call
-  var x_0 = paw.h1j_1 * 0.017453292;
+  var x_0 = paw.z1i_1 * 0.017453292;
   var ct = Math.cos(x_0);
-  var hang = pose.z1a(leg.i1c() ? Bend_FRONT_HANG_getInstance() : Bend_HIND_HANG_getInstance());
-  var reach = pose.z1a(leg.i1c() ? Bend_FRONT_REACH_getInstance() : Bend_HIND_REACH_getInstance());
-  var wide = pose.z1a(leg.i1c() ? Bend_ARMS_OUT_getInstance() : Bend_LEGS_OUT_getInstance()) * 0.017453292;
+  var hang = pose.r1a(leg.a1c() ? Bend_FRONT_HANG_getInstance() : Bend_HIND_HANG_getInstance());
+  var reach = pose.r1a(leg.a1c() ? Bend_FRONT_REACH_getInstance() : Bend_HIND_REACH_getInstance());
+  var wide = pose.r1a(leg.a1c() ? Bend_ARMS_OUT_getInstance() : Bend_LEGS_OUT_getInstance()) * 0.017453292;
   var tmp = $this;
-  var tmp_0 = paw.d1j_1 + standZ * st;
-  var tmp_1 = $this.m1h_1;
-  var tmp_2 = build.a1l_1 * hang;
+  var tmp_0 = paw.v1i_1 + standZ * st;
+  var tmp_1 = $this.e1h_1;
+  var tmp_2 = build.s1k_1 * hang;
   // Inline function 'kotlin.math.sin' call
   var tmp$ret$4 = Math.sin(wide);
-  tmp.p1h_1 = mix_0(tmp_0, tmp_1 - tmp_2 * tmp$ret$4, loose) - $this.m1h_1;
+  tmp.h1h_1 = mix_0(tmp_0, tmp_1 - tmp_2 * tmp$ret$4, loose) - $this.e1h_1;
   var tmp_3 = $this;
-  var tmp_4 = paw.e1j_1 + standY + lift * inAir($this, paw);
-  var tmp_5 = $this.n1h_1;
+  var tmp_4 = paw.w1i_1 + standY + lift * inAir($this, paw);
+  var tmp_5 = $this.f1h_1;
   // Inline function 'kotlin.math.cos' call
   var tmp$ret$5 = Math.cos(wide);
-  tmp_3.q1h_1 = mix_0(tmp_4, tmp_5 + hang * tmp$ret$5 + paw.e1j_1, loose) - $this.n1h_1;
-  $this.r1h_1 = mix_0(paw.f1j_1 + standZ * ct, $this.o1h_1 + reach + paw.f1j_1 - build.r1k_1.p1i_1, loose) - $this.o1h_1;
+  tmp_3.i1h_1 = mix_0(tmp_4, tmp_5 + hang * tmp$ret$5 + paw.w1i_1, loose) - $this.f1h_1;
+  $this.j1h_1 = mix_0(paw.x1i_1 + standZ * ct, $this.g1h_1 + reach + paw.x1i_1 - build.j1k_1.h1i_1, loose) - $this.g1h_1;
 }
 function layFlat($this, end, paw) {
   // Inline function 'kotlin.math.sin' call
-  var x = paw.g1j_1 * 0.017453292;
+  var x = paw.y1i_1 * 0.017453292;
   var sf = Math.sin(x);
   // Inline function 'kotlin.math.cos' call
-  var x_0 = paw.g1j_1 * 0.017453292;
+  var x_0 = paw.y1i_1 * 0.017453292;
   var cf = Math.cos(x_0);
   // Inline function 'kotlin.math.sin' call
-  var x_1 = paw.h1j_1 * 0.017453292;
+  var x_1 = paw.z1i_1 * 0.017453292;
   var st = Math.sin(x_1);
   // Inline function 'kotlin.math.cos' call
-  var x_2 = paw.h1j_1 * 0.017453292;
+  var x_2 = paw.z1i_1 * 0.017453292;
   var ct = Math.cos(x_2);
   end[0] = ct;
   end[1] = 0.0;
@@ -13700,9 +13753,9 @@ function turnOut($this, body, angle) {
     do {
       var i = inductionVariable;
       inductionVariable = inductionVariable + 1 | 0;
-      $this.l1h_1[i] = body[i] * c + body[4 + i | 0] * s;
-      $this.l1h_1[3 + i | 0] = body[4 + i | 0] * c - body[i] * s;
-      $this.l1h_1[6 + i | 0] = body[8 + i | 0];
+      $this.d1h_1[i] = body[i] * c + body[4 + i | 0] * s;
+      $this.d1h_1[3 + i | 0] = body[4 + i | 0] * c - body[i] * s;
+      $this.d1h_1[6 + i | 0] = body[8 + i | 0];
     }
      while (inductionVariable <= 2);
 }
@@ -13716,16 +13769,16 @@ function turn($this, joint, angle) {
     do {
       var i = inductionVariable;
       inductionVariable = inductionVariable + 1 | 0;
-      joint[i] = $this.l1h_1[i];
-      joint[4 + i | 0] = $this.l1h_1[3 + i | 0] * c + $this.l1h_1[6 + i | 0] * s;
-      joint[8 + i | 0] = $this.l1h_1[6 + i | 0] * c - $this.l1h_1[3 + i | 0] * s;
+      joint[i] = $this.d1h_1[i];
+      joint[4 + i | 0] = $this.d1h_1[3 + i | 0] * c + $this.d1h_1[6 + i | 0] * s;
+      joint[8 + i | 0] = $this.d1h_1[6 + i | 0] * c - $this.d1h_1[3 + i | 0] * s;
     }
      while (inductionVariable <= 2);
 }
 function follow_0($this, before, from, joint, to) {
-  var x = to.n1i_1 - from.n1i_1;
-  var y = to.o1i_1 - from.o1i_1;
-  var z = to.p1i_1 - from.p1i_1;
+  var x = to.f1i_1 - from.f1i_1;
+  var y = to.g1i_1 - from.g1i_1;
+  var z = to.h1i_1 - from.h1i_1;
   var inductionVariable = 0;
   if (inductionVariable <= 2)
     do {
@@ -14126,10 +14179,10 @@ function Bend_LEGS_OUT_getInstance() {
   return Bend_LEGS_OUT_instance;
 }
 function setAction(_this__u8e3s4, move, time) {
-  _this__u8e3s4.a1b();
-  var state = move.k1a_1;
+  _this__u8e3s4.s1a();
+  var state = move.c1a_1;
   if (!(state.zs_1 == null)) {
-    meet(_this__u8e3s4, move, time + state.zs_1.y12_1);
+    meet(_this__u8e3s4, move, time + state.zs_1.m12_1);
   } else if (!(state.ys_1 == null)) {
     react(_this__u8e3s4, state.ys_1, move, time);
   } else {
@@ -14137,7 +14190,7 @@ function setAction(_this__u8e3s4, move, time) {
   }
 }
 function act_0(_this__u8e3s4, move, time) {
-  switch (move.j1a_1.g3_1) {
+  switch (move.b1a_1.g3_1) {
     case 0:
       share(_this__u8e3s4, move, time);
       break;
@@ -14156,12 +14209,12 @@ function act_0(_this__u8e3s4, move, time) {
   }
 }
 function share(_this__u8e3s4, move, time) {
-  switch (move.k1a_1.ss_1.g3_1) {
+  switch (move.c1a_1.ss_1.g3_1) {
     case 0:
     case 25:
       sit(_this__u8e3s4);
       var _index_0__fvwizt = Bend_TAIL_SWAY_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 6.0 * wave(time, 1.1) * bump(time % 6.0 / 3.0));
+      _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 6.0 * wave(time, 1.1) * bump(time % 6.0 / 3.0));
       break;
     case 1:
       look(_this__u8e3s4, time);
@@ -14170,7 +14223,7 @@ function share(_this__u8e3s4, move, time) {
       groom(_this__u8e3s4, time);
       break;
     case 3:
-      stretch(_this__u8e3s4, time, move.t1a_1);
+      stretch(_this__u8e3s4, time, move.l1a_1);
       break;
     case 4:
       sleep(_this__u8e3s4, time);
@@ -14192,13 +14245,13 @@ function share(_this__u8e3s4, move, time) {
       travel(_this__u8e3s4, move, time);
       break;
     case 17:
-      crouch(_this__u8e3s4, time, move.o1a_1);
+      crouch(_this__u8e3s4, time, move.g1a_1);
       break;
     case 18:
-      leap_0(_this__u8e3s4, time, move.o1a_1);
+      leap_0(_this__u8e3s4, time, move.g1a_1);
       break;
     case 19:
-      fall(_this__u8e3s4, time, move.t1a_1);
+      fall(_this__u8e3s4, time, move.l1a_1);
       break;
     case 20:
       land(_this__u8e3s4, time, move);
@@ -14210,7 +14263,7 @@ function share(_this__u8e3s4, move, time) {
       peek(_this__u8e3s4, time);
       break;
     case 23:
-      climb(_this__u8e3s4, time, move.t1a_1);
+      climb(_this__u8e3s4, time, move.l1a_1);
       break;
     case 8:
       happy(_this__u8e3s4, time);
@@ -14257,11 +14310,11 @@ function mix_0(a, b, amount) {
 function pushes(_this__u8e3s4, time, seconds) {
   var rounds = time / seconds;
   // Inline function 'kotlin.math.sin' call
-  var x = rounds * 2.3 + (_this__u8e3s4.u1a_1 % 50 | 0);
+  var x = rounds * 2.3 + (_this__u8e3s4.m1a_1 % 50 | 0);
   var at = rounds + 0.16 * Math.sin(x);
   // Inline function 'kotlin.math.floor' call
   var round = Math.floor(at);
-  var strength = 0.5 + 0.5 * chance(numberToInt(round) + imul(_this__u8e3s4.u1a_1, 7) | 0, 12);
+  var strength = 0.5 + 0.5 * chance(numberToInt(round) + imul(_this__u8e3s4.m1a_1, 7) | 0, 12);
   // Inline function 'kotlin.math.pow' call
   var this_0 = at - round;
   var tmp$ret$2 = Math.pow(this_0, 0.8);
@@ -14269,7 +14322,7 @@ function pushes(_this__u8e3s4, time, seconds) {
 }
 function sways(_this__u8e3s4, time, seconds) {
   var round = time / seconds * 2 * 3.141592653589793;
-  var own = (_this__u8e3s4.u1a_1 % 50 | 0) * 1.7;
+  var own = (_this__u8e3s4.m1a_1 % 50 | 0) * 1.7;
   // Inline function 'kotlin.math.sin' call
   var x = round * 0.37 + own;
   // Inline function 'kotlin.math.sin' call
@@ -14584,123 +14637,123 @@ function PetLeg_HIND_RIGHT_getInstance() {
   return PetLeg_HIND_RIGHT_instance;
 }
 function PetShape$Companion$CAT$lambda($this$PetShape) {
-  $this$PetShape.g1l(PetJoint_ROOT_getInstance(), 0.0, 0.0);
-  $this$PetShape.g1l(PetJoint_SHADOW_getInstance(), 0.0, 0.0);
-  $this$PetShape.g1l(PetJoint_PELVIS_getInstance(), 0.35, -0.22);
-  $this$PetShape.g1l(PetJoint_SPINE_getInstance(), 0.375, -0.1);
-  $this$PetShape.g1l(PetJoint_CHEST_getInstance(), 0.38, 0.03);
-  $this$PetShape.g1l(PetJoint_NECK_getInstance(), 0.45, 0.17);
-  $this$PetShape.g1l(PetJoint_HEAD_getInstance(), 0.56, 0.26);
-  $this$PetShape.h1l(PetJoint_EAR_LEFT_getInstance(), PetJoint_EAR_RIGHT_getInstance(), 0.061, 0.702, 0.305);
-  $this$PetShape.i1l(0.052, 0.629, 0.361);
-  $this$PetShape.g1l(PetJoint_JAW_getInstance(), 0.59, 0.34);
-  $this$PetShape.g1l(PetJoint_MOUTH_getInstance(), 0.56, 0.434);
-  $this$PetShape.g1l(PetJoint_TONGUE_getInstance(), 0.566, 0.425);
-  $this$PetShape.h1l(PetJoint_FRONT_LEFT_UPPER_getInstance(), PetJoint_FRONT_RIGHT_UPPER_getInstance(), 0.07, 0.34, 0.16);
-  $this$PetShape.h1l(PetJoint_FRONT_LEFT_LOWER_getInstance(), PetJoint_FRONT_RIGHT_LOWER_getInstance(), 0.07, 0.2, 0.12);
-  $this$PetShape.h1l(PetJoint_FRONT_LEFT_PAW_getInstance(), PetJoint_FRONT_RIGHT_PAW_getInstance(), 0.066, 0.05, 0.15);
-  $this$PetShape.h1l(PetJoint_HIND_LEFT_UPPER_getInstance(), PetJoint_HIND_RIGHT_UPPER_getInstance(), 0.078, 0.345, -0.23);
-  $this$PetShape.h1l(PetJoint_HIND_LEFT_LOWER_getInstance(), PetJoint_HIND_RIGHT_LOWER_getInstance(), 0.086, 0.215, -0.165);
-  $this$PetShape.h1l(PetJoint_HIND_LEFT_HEEL_getInstance(), PetJoint_HIND_RIGHT_HEEL_getInstance(), 0.082, 0.135, -0.32);
-  $this$PetShape.h1l(PetJoint_HIND_LEFT_PAW_getInstance(), PetJoint_HIND_RIGHT_PAW_getInstance(), 0.08, 0.042, -0.285);
-  $this$PetShape.g1l(PetJoint_TAIL_1_getInstance(), 0.43, -0.36);
-  $this$PetShape.g1l(PetJoint_TAIL_2_getInstance(), 0.49, -0.45);
-  $this$PetShape.g1l(PetJoint_TAIL_3_getInstance(), 0.57, -0.51);
-  $this$PetShape.g1l(PetJoint_TAIL_4_getInstance(), 0.665, -0.54);
-  $this$PetShape.g1l(PetJoint_TAIL_5_getInstance(), 0.765, -0.54);
-  $this$PetShape.j1l(PetJoint_PELVIS_getInstance(), 0.203, 0.485, 0.108, -0.38, -0.1);
-  $this$PetShape.j1l(PetJoint_SPINE_getInstance(), 0.214, 0.488, 0.129, -0.22, 0.04);
-  $this$PetShape.j1l(PetJoint_CHEST_getInstance(), 0.215, 0.526, 0.13, -0.06, 0.24);
+  $this$PetShape.y1k(PetJoint_ROOT_getInstance(), 0.0, 0.0);
+  $this$PetShape.y1k(PetJoint_SHADOW_getInstance(), 0.0, 0.0);
+  $this$PetShape.y1k(PetJoint_PELVIS_getInstance(), 0.35, -0.22);
+  $this$PetShape.y1k(PetJoint_SPINE_getInstance(), 0.375, -0.1);
+  $this$PetShape.y1k(PetJoint_CHEST_getInstance(), 0.38, 0.03);
+  $this$PetShape.y1k(PetJoint_NECK_getInstance(), 0.45, 0.17);
+  $this$PetShape.y1k(PetJoint_HEAD_getInstance(), 0.56, 0.26);
+  $this$PetShape.z1k(PetJoint_EAR_LEFT_getInstance(), PetJoint_EAR_RIGHT_getInstance(), 0.061, 0.702, 0.305);
+  $this$PetShape.a1l(0.052, 0.629, 0.361);
+  $this$PetShape.y1k(PetJoint_JAW_getInstance(), 0.59, 0.34);
+  $this$PetShape.y1k(PetJoint_MOUTH_getInstance(), 0.56, 0.434);
+  $this$PetShape.y1k(PetJoint_TONGUE_getInstance(), 0.566, 0.425);
+  $this$PetShape.z1k(PetJoint_FRONT_LEFT_UPPER_getInstance(), PetJoint_FRONT_RIGHT_UPPER_getInstance(), 0.07, 0.34, 0.16);
+  $this$PetShape.z1k(PetJoint_FRONT_LEFT_LOWER_getInstance(), PetJoint_FRONT_RIGHT_LOWER_getInstance(), 0.07, 0.2, 0.12);
+  $this$PetShape.z1k(PetJoint_FRONT_LEFT_PAW_getInstance(), PetJoint_FRONT_RIGHT_PAW_getInstance(), 0.066, 0.05, 0.15);
+  $this$PetShape.z1k(PetJoint_HIND_LEFT_UPPER_getInstance(), PetJoint_HIND_RIGHT_UPPER_getInstance(), 0.078, 0.345, -0.23);
+  $this$PetShape.z1k(PetJoint_HIND_LEFT_LOWER_getInstance(), PetJoint_HIND_RIGHT_LOWER_getInstance(), 0.086, 0.215, -0.165);
+  $this$PetShape.z1k(PetJoint_HIND_LEFT_HEEL_getInstance(), PetJoint_HIND_RIGHT_HEEL_getInstance(), 0.082, 0.135, -0.32);
+  $this$PetShape.z1k(PetJoint_HIND_LEFT_PAW_getInstance(), PetJoint_HIND_RIGHT_PAW_getInstance(), 0.08, 0.042, -0.285);
+  $this$PetShape.y1k(PetJoint_TAIL_1_getInstance(), 0.43, -0.36);
+  $this$PetShape.y1k(PetJoint_TAIL_2_getInstance(), 0.49, -0.45);
+  $this$PetShape.y1k(PetJoint_TAIL_3_getInstance(), 0.57, -0.51);
+  $this$PetShape.y1k(PetJoint_TAIL_4_getInstance(), 0.665, -0.54);
+  $this$PetShape.y1k(PetJoint_TAIL_5_getInstance(), 0.765, -0.54);
+  $this$PetShape.b1l(PetJoint_PELVIS_getInstance(), 0.203, 0.485, 0.108, -0.38, -0.1);
+  $this$PetShape.b1l(PetJoint_SPINE_getInstance(), 0.214, 0.488, 0.129, -0.22, 0.04);
+  $this$PetShape.b1l(PetJoint_CHEST_getInstance(), 0.215, 0.526, 0.13, -0.06, 0.24);
   return Unit_instance;
 }
 function PetShape$Companion$DOG$lambda($this$PetShape) {
-  $this$PetShape.g1l(PetJoint_ROOT_getInstance(), 0.0, 0.0);
-  $this$PetShape.g1l(PetJoint_SHADOW_getInstance(), 0.0, 0.0);
-  $this$PetShape.g1l(PetJoint_PELVIS_getInstance(), 0.37, -0.21);
-  $this$PetShape.g1l(PetJoint_SPINE_getInstance(), 0.395, -0.095);
-  $this$PetShape.g1l(PetJoint_CHEST_getInstance(), 0.395, 0.03);
-  $this$PetShape.g1l(PetJoint_NECK_getInstance(), 0.47, 0.16);
-  $this$PetShape.g1l(PetJoint_HEAD_getInstance(), 0.6, 0.235);
-  $this$PetShape.h1l(PetJoint_EAR_LEFT_getInstance(), PetJoint_EAR_RIGHT_getInstance(), 0.061, 0.716, 0.24);
-  $this$PetShape.i1l(0.042, 0.672, 0.342);
-  $this$PetShape.g1l(PetJoint_JAW_getInstance(), 0.615, 0.3);
-  $this$PetShape.g1l(PetJoint_MOUTH_getInstance(), 0.587, 0.425);
-  $this$PetShape.g1l(PetJoint_TONGUE_getInstance(), 0.59, 0.41);
-  $this$PetShape.h1l(PetJoint_FRONT_LEFT_UPPER_getInstance(), PetJoint_FRONT_RIGHT_UPPER_getInstance(), 0.072, 0.35, 0.155);
-  $this$PetShape.h1l(PetJoint_FRONT_LEFT_LOWER_getInstance(), PetJoint_FRONT_RIGHT_LOWER_getInstance(), 0.072, 0.215, 0.112);
-  $this$PetShape.h1l(PetJoint_FRONT_LEFT_PAW_getInstance(), PetJoint_FRONT_RIGHT_PAW_getInstance(), 0.068, 0.05, 0.145);
-  $this$PetShape.h1l(PetJoint_HIND_LEFT_UPPER_getInstance(), PetJoint_HIND_RIGHT_UPPER_getInstance(), 0.074, 0.365, -0.225);
-  $this$PetShape.h1l(PetJoint_HIND_LEFT_LOWER_getInstance(), PetJoint_HIND_RIGHT_LOWER_getInstance(), 0.082, 0.23, -0.155);
-  $this$PetShape.h1l(PetJoint_HIND_LEFT_HEEL_getInstance(), PetJoint_HIND_RIGHT_HEEL_getInstance(), 0.078, 0.145, -0.325);
-  $this$PetShape.h1l(PetJoint_HIND_LEFT_PAW_getInstance(), PetJoint_HIND_RIGHT_PAW_getInstance(), 0.077, 0.042, -0.295);
-  $this$PetShape.g1l(PetJoint_TAIL_1_getInstance(), 0.45, -0.35);
-  $this$PetShape.g1l(PetJoint_TAIL_2_getInstance(), 0.494, -0.415);
-  $this$PetShape.g1l(PetJoint_TAIL_3_getInstance(), 0.551, -0.459);
-  $this$PetShape.g1l(PetJoint_TAIL_4_getInstance(), 0.619, -0.48);
-  $this$PetShape.g1l(PetJoint_TAIL_5_getInstance(), 0.691, -0.48);
-  $this$PetShape.j1l(PetJoint_PELVIS_getInstance(), 0.253, 0.502, 0.095, -0.365, -0.1);
-  $this$PetShape.j1l(PetJoint_SPINE_getInstance(), 0.261, 0.513, 0.12, -0.22, 0.04);
-  $this$PetShape.j1l(PetJoint_CHEST_getInstance(), 0.217, 0.537, 0.134, -0.07, 0.235);
+  $this$PetShape.y1k(PetJoint_ROOT_getInstance(), 0.0, 0.0);
+  $this$PetShape.y1k(PetJoint_SHADOW_getInstance(), 0.0, 0.0);
+  $this$PetShape.y1k(PetJoint_PELVIS_getInstance(), 0.37, -0.21);
+  $this$PetShape.y1k(PetJoint_SPINE_getInstance(), 0.395, -0.095);
+  $this$PetShape.y1k(PetJoint_CHEST_getInstance(), 0.395, 0.03);
+  $this$PetShape.y1k(PetJoint_NECK_getInstance(), 0.47, 0.16);
+  $this$PetShape.y1k(PetJoint_HEAD_getInstance(), 0.6, 0.235);
+  $this$PetShape.z1k(PetJoint_EAR_LEFT_getInstance(), PetJoint_EAR_RIGHT_getInstance(), 0.061, 0.716, 0.24);
+  $this$PetShape.a1l(0.042, 0.672, 0.342);
+  $this$PetShape.y1k(PetJoint_JAW_getInstance(), 0.615, 0.3);
+  $this$PetShape.y1k(PetJoint_MOUTH_getInstance(), 0.587, 0.425);
+  $this$PetShape.y1k(PetJoint_TONGUE_getInstance(), 0.59, 0.41);
+  $this$PetShape.z1k(PetJoint_FRONT_LEFT_UPPER_getInstance(), PetJoint_FRONT_RIGHT_UPPER_getInstance(), 0.072, 0.35, 0.155);
+  $this$PetShape.z1k(PetJoint_FRONT_LEFT_LOWER_getInstance(), PetJoint_FRONT_RIGHT_LOWER_getInstance(), 0.072, 0.215, 0.112);
+  $this$PetShape.z1k(PetJoint_FRONT_LEFT_PAW_getInstance(), PetJoint_FRONT_RIGHT_PAW_getInstance(), 0.068, 0.05, 0.145);
+  $this$PetShape.z1k(PetJoint_HIND_LEFT_UPPER_getInstance(), PetJoint_HIND_RIGHT_UPPER_getInstance(), 0.074, 0.365, -0.225);
+  $this$PetShape.z1k(PetJoint_HIND_LEFT_LOWER_getInstance(), PetJoint_HIND_RIGHT_LOWER_getInstance(), 0.082, 0.23, -0.155);
+  $this$PetShape.z1k(PetJoint_HIND_LEFT_HEEL_getInstance(), PetJoint_HIND_RIGHT_HEEL_getInstance(), 0.078, 0.145, -0.325);
+  $this$PetShape.z1k(PetJoint_HIND_LEFT_PAW_getInstance(), PetJoint_HIND_RIGHT_PAW_getInstance(), 0.077, 0.042, -0.295);
+  $this$PetShape.y1k(PetJoint_TAIL_1_getInstance(), 0.45, -0.35);
+  $this$PetShape.y1k(PetJoint_TAIL_2_getInstance(), 0.494, -0.415);
+  $this$PetShape.y1k(PetJoint_TAIL_3_getInstance(), 0.551, -0.459);
+  $this$PetShape.y1k(PetJoint_TAIL_4_getInstance(), 0.619, -0.48);
+  $this$PetShape.y1k(PetJoint_TAIL_5_getInstance(), 0.691, -0.48);
+  $this$PetShape.b1l(PetJoint_PELVIS_getInstance(), 0.253, 0.502, 0.095, -0.365, -0.1);
+  $this$PetShape.b1l(PetJoint_SPINE_getInstance(), 0.261, 0.513, 0.12, -0.22, 0.04);
+  $this$PetShape.b1l(PetJoint_CHEST_getInstance(), 0.217, 0.537, 0.134, -0.07, 0.235);
   return Unit_instance;
 }
 function PetShape$Companion$RABBIT$lambda($this$PetShape) {
-  $this$PetShape.g1l(PetJoint_ROOT_getInstance(), 0.0, 0.0);
-  $this$PetShape.g1l(PetJoint_SHADOW_getInstance(), 0.0, 0.0);
-  $this$PetShape.g1l(PetJoint_PELVIS_getInstance(), 0.23, -0.17);
-  $this$PetShape.g1l(PetJoint_SPINE_getInstance(), 0.245, -0.08);
-  $this$PetShape.g1l(PetJoint_CHEST_getInstance(), 0.24, 0.015);
-  $this$PetShape.g1l(PetJoint_NECK_getInstance(), 0.285, 0.12);
-  $this$PetShape.g1l(PetJoint_HEAD_getInstance(), 0.355, 0.17);
-  $this$PetShape.h1l(PetJoint_EAR_LEFT_getInstance(), PetJoint_EAR_RIGHT_getInstance(), 0.034, 0.482, 0.16);
-  $this$PetShape.i1l(0.0535, 0.418, 0.235);
-  $this$PetShape.g1l(PetJoint_JAW_getInstance(), 0.37, 0.25);
-  $this$PetShape.g1l(PetJoint_MOUTH_getInstance(), 0.343, 0.315);
-  $this$PetShape.g1l(PetJoint_TONGUE_getInstance(), 0.348, 0.305);
-  $this$PetShape.h1l(PetJoint_FRONT_LEFT_UPPER_getInstance(), PetJoint_FRONT_RIGHT_UPPER_getInstance(), 0.055, 0.21, 0.1);
-  $this$PetShape.h1l(PetJoint_FRONT_LEFT_LOWER_getInstance(), PetJoint_FRONT_RIGHT_LOWER_getInstance(), 0.055, 0.12, 0.085);
-  $this$PetShape.h1l(PetJoint_FRONT_LEFT_PAW_getInstance(), PetJoint_FRONT_RIGHT_PAW_getInstance(), 0.05, 0.035, 0.115);
-  $this$PetShape.h1l(PetJoint_HIND_LEFT_UPPER_getInstance(), PetJoint_HIND_RIGHT_UPPER_getInstance(), 0.08, 0.2, -0.17);
-  $this$PetShape.h1l(PetJoint_HIND_LEFT_LOWER_getInstance(), PetJoint_HIND_RIGHT_LOWER_getInstance(), 0.1, 0.14, -0.04);
-  $this$PetShape.h1l(PetJoint_HIND_LEFT_HEEL_getInstance(), PetJoint_HIND_RIGHT_HEEL_getInstance(), 0.092, 0.035, -0.18);
-  $this$PetShape.h1l(PetJoint_HIND_LEFT_PAW_getInstance(), PetJoint_HIND_RIGHT_PAW_getInstance(), 0.092, 0.026, -0.075);
-  $this$PetShape.g1l(PetJoint_TAIL_1_getInstance(), 0.215, -0.31);
-  $this$PetShape.g1l(PetJoint_TAIL_2_getInstance(), 0.223, -0.322);
-  $this$PetShape.g1l(PetJoint_TAIL_3_getInstance(), 0.232, -0.331);
-  $this$PetShape.g1l(PetJoint_TAIL_4_getInstance(), 0.242, -0.336);
-  $this$PetShape.g1l(PetJoint_TAIL_5_getInstance(), 0.252, -0.338);
-  $this$PetShape.j1l(PetJoint_PELVIS_getInstance(), 0.048, 0.348, 0.155, -0.315, -0.05);
-  $this$PetShape.j1l(PetJoint_SPINE_getInstance(), 0.056, 0.347, 0.129, -0.2, 0.06);
-  $this$PetShape.j1l(PetJoint_CHEST_getInstance(), 0.067, 0.314, 0.115, -0.08, 0.17);
+  $this$PetShape.y1k(PetJoint_ROOT_getInstance(), 0.0, 0.0);
+  $this$PetShape.y1k(PetJoint_SHADOW_getInstance(), 0.0, 0.0);
+  $this$PetShape.y1k(PetJoint_PELVIS_getInstance(), 0.23, -0.17);
+  $this$PetShape.y1k(PetJoint_SPINE_getInstance(), 0.245, -0.08);
+  $this$PetShape.y1k(PetJoint_CHEST_getInstance(), 0.24, 0.015);
+  $this$PetShape.y1k(PetJoint_NECK_getInstance(), 0.285, 0.12);
+  $this$PetShape.y1k(PetJoint_HEAD_getInstance(), 0.355, 0.17);
+  $this$PetShape.z1k(PetJoint_EAR_LEFT_getInstance(), PetJoint_EAR_RIGHT_getInstance(), 0.034, 0.482, 0.16);
+  $this$PetShape.a1l(0.0535, 0.418, 0.235);
+  $this$PetShape.y1k(PetJoint_JAW_getInstance(), 0.37, 0.25);
+  $this$PetShape.y1k(PetJoint_MOUTH_getInstance(), 0.343, 0.315);
+  $this$PetShape.y1k(PetJoint_TONGUE_getInstance(), 0.348, 0.305);
+  $this$PetShape.z1k(PetJoint_FRONT_LEFT_UPPER_getInstance(), PetJoint_FRONT_RIGHT_UPPER_getInstance(), 0.055, 0.21, 0.1);
+  $this$PetShape.z1k(PetJoint_FRONT_LEFT_LOWER_getInstance(), PetJoint_FRONT_RIGHT_LOWER_getInstance(), 0.055, 0.12, 0.085);
+  $this$PetShape.z1k(PetJoint_FRONT_LEFT_PAW_getInstance(), PetJoint_FRONT_RIGHT_PAW_getInstance(), 0.05, 0.035, 0.115);
+  $this$PetShape.z1k(PetJoint_HIND_LEFT_UPPER_getInstance(), PetJoint_HIND_RIGHT_UPPER_getInstance(), 0.08, 0.2, -0.17);
+  $this$PetShape.z1k(PetJoint_HIND_LEFT_LOWER_getInstance(), PetJoint_HIND_RIGHT_LOWER_getInstance(), 0.1, 0.14, -0.04);
+  $this$PetShape.z1k(PetJoint_HIND_LEFT_HEEL_getInstance(), PetJoint_HIND_RIGHT_HEEL_getInstance(), 0.092, 0.035, -0.18);
+  $this$PetShape.z1k(PetJoint_HIND_LEFT_PAW_getInstance(), PetJoint_HIND_RIGHT_PAW_getInstance(), 0.092, 0.026, -0.075);
+  $this$PetShape.y1k(PetJoint_TAIL_1_getInstance(), 0.215, -0.31);
+  $this$PetShape.y1k(PetJoint_TAIL_2_getInstance(), 0.223, -0.322);
+  $this$PetShape.y1k(PetJoint_TAIL_3_getInstance(), 0.232, -0.331);
+  $this$PetShape.y1k(PetJoint_TAIL_4_getInstance(), 0.242, -0.336);
+  $this$PetShape.y1k(PetJoint_TAIL_5_getInstance(), 0.252, -0.338);
+  $this$PetShape.b1l(PetJoint_PELVIS_getInstance(), 0.048, 0.348, 0.155, -0.315, -0.05);
+  $this$PetShape.b1l(PetJoint_SPINE_getInstance(), 0.056, 0.347, 0.129, -0.2, 0.06);
+  $this$PetShape.b1l(PetJoint_CHEST_getInstance(), 0.067, 0.314, 0.115, -0.08, 0.17);
   return Unit_instance;
 }
 function PetShape$Companion$GUINEA_PIG$lambda($this$PetShape) {
-  $this$PetShape.g1l(PetJoint_ROOT_getInstance(), 0.0, 0.0);
-  $this$PetShape.g1l(PetJoint_SHADOW_getInstance(), 0.0, 0.0);
-  $this$PetShape.g1l(PetJoint_PELVIS_getInstance(), 0.19, -0.17);
-  $this$PetShape.g1l(PetJoint_SPINE_getInstance(), 0.2, -0.08);
-  $this$PetShape.g1l(PetJoint_CHEST_getInstance(), 0.195, 0.015);
-  $this$PetShape.g1l(PetJoint_NECK_getInstance(), 0.21, 0.09);
-  $this$PetShape.g1l(PetJoint_HEAD_getInstance(), 0.225, 0.13);
-  $this$PetShape.h1l(PetJoint_EAR_LEFT_getInstance(), PetJoint_EAR_RIGHT_getInstance(), 0.058, 0.303, 0.165);
-  $this$PetShape.i1l(0.0625, 0.262, 0.226);
-  $this$PetShape.g1l(PetJoint_JAW_getInstance(), 0.186, 0.235);
-  $this$PetShape.g1l(PetJoint_MOUTH_getInstance(), 0.168, 0.309);
-  $this$PetShape.g1l(PetJoint_TONGUE_getInstance(), 0.172, 0.299);
-  $this$PetShape.h1l(PetJoint_FRONT_LEFT_UPPER_getInstance(), PetJoint_FRONT_RIGHT_UPPER_getInstance(), 0.06, 0.183, 0.108);
-  $this$PetShape.h1l(PetJoint_FRONT_LEFT_LOWER_getInstance(), PetJoint_FRONT_RIGHT_LOWER_getInstance(), 0.066, 0.098, 0.036);
-  $this$PetShape.h1l(PetJoint_FRONT_LEFT_PAW_getInstance(), PetJoint_FRONT_RIGHT_PAW_getInstance(), 0.06, 0.024, 0.105);
-  $this$PetShape.h1l(PetJoint_HIND_LEFT_UPPER_getInstance(), PetJoint_HIND_RIGHT_UPPER_getInstance(), 0.075, 0.17, -0.17);
-  $this$PetShape.h1l(PetJoint_HIND_LEFT_LOWER_getInstance(), PetJoint_HIND_RIGHT_LOWER_getInstance(), 0.095, 0.115, -0.05);
-  $this$PetShape.h1l(PetJoint_HIND_LEFT_HEEL_getInstance(), PetJoint_HIND_RIGHT_HEEL_getInstance(), 0.088, 0.03, -0.18);
-  $this$PetShape.h1l(PetJoint_HIND_LEFT_PAW_getInstance(), PetJoint_HIND_RIGHT_PAW_getInstance(), 0.088, 0.022, -0.085);
-  var _iterator__ex2g4s = Companion_getInstance_11().v1i_1.i1();
+  $this$PetShape.y1k(PetJoint_ROOT_getInstance(), 0.0, 0.0);
+  $this$PetShape.y1k(PetJoint_SHADOW_getInstance(), 0.0, 0.0);
+  $this$PetShape.y1k(PetJoint_PELVIS_getInstance(), 0.19, -0.17);
+  $this$PetShape.y1k(PetJoint_SPINE_getInstance(), 0.2, -0.08);
+  $this$PetShape.y1k(PetJoint_CHEST_getInstance(), 0.195, 0.015);
+  $this$PetShape.y1k(PetJoint_NECK_getInstance(), 0.21, 0.09);
+  $this$PetShape.y1k(PetJoint_HEAD_getInstance(), 0.225, 0.13);
+  $this$PetShape.z1k(PetJoint_EAR_LEFT_getInstance(), PetJoint_EAR_RIGHT_getInstance(), 0.058, 0.303, 0.165);
+  $this$PetShape.a1l(0.0625, 0.262, 0.226);
+  $this$PetShape.y1k(PetJoint_JAW_getInstance(), 0.186, 0.235);
+  $this$PetShape.y1k(PetJoint_MOUTH_getInstance(), 0.168, 0.309);
+  $this$PetShape.y1k(PetJoint_TONGUE_getInstance(), 0.172, 0.299);
+  $this$PetShape.z1k(PetJoint_FRONT_LEFT_UPPER_getInstance(), PetJoint_FRONT_RIGHT_UPPER_getInstance(), 0.06, 0.183, 0.108);
+  $this$PetShape.z1k(PetJoint_FRONT_LEFT_LOWER_getInstance(), PetJoint_FRONT_RIGHT_LOWER_getInstance(), 0.066, 0.098, 0.036);
+  $this$PetShape.z1k(PetJoint_FRONT_LEFT_PAW_getInstance(), PetJoint_FRONT_RIGHT_PAW_getInstance(), 0.06, 0.024, 0.105);
+  $this$PetShape.z1k(PetJoint_HIND_LEFT_UPPER_getInstance(), PetJoint_HIND_RIGHT_UPPER_getInstance(), 0.075, 0.17, -0.17);
+  $this$PetShape.z1k(PetJoint_HIND_LEFT_LOWER_getInstance(), PetJoint_HIND_RIGHT_LOWER_getInstance(), 0.095, 0.115, -0.05);
+  $this$PetShape.z1k(PetJoint_HIND_LEFT_HEEL_getInstance(), PetJoint_HIND_RIGHT_HEEL_getInstance(), 0.088, 0.03, -0.18);
+  $this$PetShape.z1k(PetJoint_HIND_LEFT_PAW_getInstance(), PetJoint_HIND_RIGHT_PAW_getInstance(), 0.088, 0.022, -0.085);
+  var _iterator__ex2g4s = Companion_getInstance_11().n1i_1.i1();
   while (_iterator__ex2g4s.j1()) {
     var joint = _iterator__ex2g4s.k1();
-    $this$PetShape.g1l(joint, 0.2, -0.28);
+    $this$PetShape.y1k(joint, 0.2, -0.28);
   }
-  $this$PetShape.j1l(PetJoint_PELVIS_getInstance(), 0.042, 0.336, 0.155, -0.315, -0.05);
-  $this$PetShape.j1l(PetJoint_SPINE_getInstance(), 0.044, 0.342, 0.149, -0.2, 0.06);
-  $this$PetShape.j1l(PetJoint_CHEST_getInstance(), 0.047, 0.343, 0.14, -0.08, 0.16);
+  $this$PetShape.b1l(PetJoint_PELVIS_getInstance(), 0.042, 0.336, 0.155, -0.315, -0.05);
+  $this$PetShape.b1l(PetJoint_SPINE_getInstance(), 0.044, 0.342, 0.149, -0.2, 0.06);
+  $this$PetShape.b1l(PetJoint_CHEST_getInstance(), 0.047, 0.343, 0.14, -0.08, 0.16);
   return Unit_instance;
 }
 var Companion_instance_14;
@@ -14825,13 +14878,13 @@ function react(_this__u8e3s4, reaction, move, time) {
       noWhenBranchMatchedException();
       break;
   }
-  if (move.j1a_1.equals(PetKind_DOG_getInstance())) {
+  if (move.b1a_1.equals(PetKind_DOG_getInstance())) {
     restTail(_this__u8e3s4);
   }
 }
 function speak(_this__u8e3s4, move, time) {
   var tmp;
-  switch (move.j1a_1.g3_1) {
+  switch (move.b1a_1.g3_1) {
     case 1:
       bark(_this__u8e3s4, move, time);
       tmp = Unit_instance;
@@ -14849,11 +14902,11 @@ function speak(_this__u8e3s4, move, time) {
 }
 function settle_0(_this__u8e3s4, move, time, wag) {
   wag = wag === VOID ? 0.5 : wag;
-  switch (move.j1a_1.g3_1) {
+  switch (move.b1a_1.g3_1) {
     case 0:
       sit(_this__u8e3s4);
       var _index_0__fvwizt = Bend_TAIL_SWAY_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 4.0 * wave(time, 1.6));
+      _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 4.0 * wave(time, 1.6));
       break;
     case 1:
       sit(_this__u8e3s4);
@@ -14870,18 +14923,18 @@ function settle_0(_this__u8e3s4, move, time, wag) {
 }
 function standHappily(_this__u8e3s4, move, time, amount) {
   stand_0(_this__u8e3s4, time);
-  switch (move.j1a_1.g3_1) {
+  switch (move.b1a_1.g3_1) {
     case 0:
-      _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), mix_0(4.0, 27.0, amount));
-      _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 9.0 * wave(time, 1.1));
+      _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), mix_0(4.0, 27.0, amount));
+      _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 9.0 * wave(time, 1.1));
       break;
     case 1:
-      _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), 8.0 * amount);
-      _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 15.0 * wave(time, 0.28));
+      _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), 8.0 * amount);
+      _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 15.0 * wave(time, 0.28));
       break;
     case 2:
     case 3:
-      _this__u8e3s4.i1a(Bend_EARS_getInstance(), 4.0);
+      _this__u8e3s4.a1a(Bend_EARS_getInstance(), 4.0);
       break;
     default:
       noWhenBranchMatchedException();
@@ -14890,28 +14943,28 @@ function standHappily(_this__u8e3s4, move, time, amount) {
 }
 function faceUser(_this__u8e3s4, move, amount) {
   amount = amount === VOID ? 1.0 : amount;
-  if (!(move.k1a_1.zs_1 == null))
+  if (!(move.c1a_1.zs_1 == null))
     return watchFriend(_this__u8e3s4, move, amount);
   var _index_0__fvwizt = Bend_HEAD_TURN_getInstance();
-  var tmp = _this__u8e3s4.z1a(_index_0__fvwizt);
+  var tmp = _this__u8e3s4.r1a(_index_0__fvwizt);
   var tmp_0 = -0.85;
   // Inline function 'kotlin.math.abs' call
-  var x = move.k1a_1.i19();
+  var x = move.c1a_1.z18();
   var tmp$ret$0 = Math.abs(x);
-  _this__u8e3s4.i1a(_index_0__fvwizt, tmp + tmp_0 * tmp$ret$0 * amount);
+  _this__u8e3s4.a1a(_index_0__fvwizt, tmp + tmp_0 * tmp$ret$0 * amount);
 }
 function enjoyIt(_this__u8e3s4, amount, open) {
   open = open === VOID ? 0.0 : open;
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_EYES_getInstance()), open, amount));
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), amount);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_EYES_getInstance()), open, amount));
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), amount);
 }
 function play(_this__u8e3s4, move, time) {
   var round = time / 1.3;
   var part = round % 1.0;
-  var attacks = (numberToInt(round) % 2 | 0) === 0 === move.s1a_1.t12_1;
-  var waiting = move.r1a_1;
-  waiting.a1b();
-  switch (move.j1a_1.g3_1) {
+  var attacks = (numberToInt(round) % 2 | 0) === 0 === move.k1a_1.h12_1;
+  var waiting = move.j1a_1;
+  waiting.s1a();
+  switch (move.b1a_1.g3_1) {
     case 0:
       rear(_this__u8e3s4, time);
       lurk(waiting, move, time);
@@ -14933,205 +14986,205 @@ function play(_this__u8e3s4, move, time) {
       break;
   }
   var amount = attacks ? ease(part / 0.18) * ease((1.0 - part) / 0.18) : 0.0;
-  _this__u8e3s4.b1b(waiting, _this__u8e3s4, amount);
+  _this__u8e3s4.t1a(waiting, _this__u8e3s4, amount);
 }
 function rear(_this__u8e3s4, time) {
   var beat = wave(time, 0.34);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.05);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.03);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -40.0);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), -4.0);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 12.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 6.0);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 7.0 * wave(time, 0.9));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 12.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.15);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.15);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.15);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.31 + 0.08 * beat);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.31 - 0.08 * beat);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.11 + 0.05 * beat);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.11 - 0.05 * beat);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.05);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_FORWARD_getInstance(), -0.01);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), -14.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 14.0 * wave(time, 0.5));
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.05);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.03);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -40.0);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), -4.0);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 12.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 6.0);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 7.0 * wave(time, 0.9));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 12.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.15);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.15);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.15);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.31 + 0.08 * beat);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.31 - 0.08 * beat);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.11 + 0.05 * beat);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.11 - 0.05 * beat);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.05);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_FORWARD_getInstance(), -0.01);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), -14.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 14.0 * wave(time, 0.5));
 }
 function lurk(_this__u8e3s4, move, time) {
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), move.q1a_1 ? 0.06 : 0.13);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.03);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 6.0);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 6.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -6.0);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 3.5 * wave(time, 0.32));
-  _this__u8e3s4.i1a(Bend_SWAY_getInstance(), 5.0 * wave(time, 0.32));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 16.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.18);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.2);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), -30.0);
-  _this__u8e3s4.i1a(Bend_TAIL_CURL_getInstance(), 4.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 18.0 * wave(time, 0.6));
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), move.i1a_1 ? 0.06 : 0.13);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.03);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 6.0);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 6.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -6.0);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 3.5 * wave(time, 0.32));
+  _this__u8e3s4.a1a(Bend_SWAY_getInstance(), 5.0 * wave(time, 0.32));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 16.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.18);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.2);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), -30.0);
+  _this__u8e3s4.a1a(Bend_TAIL_CURL_getInstance(), 4.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 18.0 * wave(time, 0.6));
 }
 function bounce(_this__u8e3s4, part) {
   var up = bump(part * 2.0 % 1.0);
-  _this__u8e3s4.i1a(Bend_LIFT_getInstance(), 0.05 * up);
-  _this__u8e3s4.i1a(Bend_SHADOW_getInstance(), 1.0 - 0.2 * up);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 * (1.0 - up));
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -15.0 * up);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -6.0 - 6.0 * up);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.15 * up);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.12 * up);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.07 * up);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.04 * up);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 6.0 - 20.0 * up);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.7 * bump((part * 2.0 % 1.0 - 0.2) / 0.5));
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.4);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), 10.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 16.0 * wave(part * 1.3, 0.26));
+  _this__u8e3s4.a1a(Bend_LIFT_getInstance(), 0.05 * up);
+  _this__u8e3s4.a1a(Bend_SHADOW_getInstance(), 1.0 - 0.2 * up);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 * (1.0 - up));
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -15.0 * up);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -6.0 - 6.0 * up);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.15 * up);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.12 * up);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.07 * up);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.04 * up);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 6.0 - 20.0 * up);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.7 * bump((part * 2.0 % 1.0 - 0.2) / 0.5));
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.4);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), 10.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 16.0 * wave(part * 1.3, 0.26));
 }
 function watchOut(_this__u8e3s4, time) {
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.015);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -12.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -4.0 + 2.0 * wave(time, 0.21));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -6.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.12);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.015);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -12.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -4.0 + 2.0 * wave(time, 0.21));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -6.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.12);
 }
 function patPaws(_this__u8e3s4, move, time) {
-  var on = move.y1a(time, 0.45, 0.45);
-  var beat = wave(time, 0.66 * move.w1a_1);
-  var touch = move.s1a_1.v12_1;
-  var up = coerceIn((touch.ov_1 / move.j1a_1.fv_1.ov_1 - 0.5) / 0.45, 0.35, 1.0);
-  if (move.q1a_1) {
+  var on = move.q1a(time, 0.45, 0.45);
+  var beat = wave(time, 0.66 * move.o1a_1);
+  var touch = move.k1a_1.j12_1;
+  var up = coerceIn((touch.ov_1 / move.b1a_1.fv_1.ov_1 - 0.5) / 0.45, 0.35, 1.0);
+  if (move.i1a_1) {
     standUp(_this__u8e3s4, 0.4 * on);
     var _index_0__fvwizt = Bend_BODY_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 14.0 * on);
+    _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 14.0 * on);
     var _index_0__fvwizt_0 = Bend_SHIFT_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + 0.09 * on);
-    _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 0.0);
-    _this__u8e3s4.i1a(Bend_GAZE_getInstance(), 0.0);
+    _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + 0.09 * on);
+    _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 0.0);
+    _this__u8e3s4.a1a(Bend_GAZE_getInstance(), 0.0);
     twitch(_this__u8e3s4, time);
   } else {
     rise(_this__u8e3s4, move, time, on * up);
   }
   var far = touch.nv_1 - 0.24;
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), (touch.ov_1 - 0.04 + 0.05 * beat) * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), (touch.ov_1 - 0.04 - 0.05 * beat) * on);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), (far + 0.06 * beat) * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), (far - 0.06 * beat) * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -3.0 - 0.5 * move.x1a_1);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 8.0 * wave(time, 1.32 * move.w1a_1) * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.15);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.12);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.5 * on);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), (touch.ov_1 - 0.04 + 0.05 * beat) * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), (touch.ov_1 - 0.04 - 0.05 * beat) * on);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), (far + 0.06 * beat) * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), (far - 0.06 * beat) * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -3.0 - 0.5 * move.p1a_1);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 8.0 * wave(time, 1.32 * move.o1a_1) * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.15);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.12);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.5 * on);
 }
 function wrestle(_this__u8e3s4, move, time) {
-  if (move.s1a_1.t12_1)
+  if (move.k1a_1.h12_1)
     return rollAbout(_this__u8e3s4, move, time);
-  var on = move.y1a(time, 0.6, 0.45);
-  var beat = wave(time, 0.56 * move.w1a_1) * on;
-  var size = move.q1a_1 ? 0.5 : 1.0;
+  var on = move.q1a(time, 0.6, 0.45);
+  var beat = wave(time, 0.56 * move.o1a_1) * on;
+  var size = move.i1a_1 ? 0.5 : 1.0;
   attend_0(_this__u8e3s4, move, time, 0.6);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 + 0.07 * size * on);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.05 * on + 0.015 * beat);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 9.0 * size * on + 3.0 * beat);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 18.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 16.0 * on + 7.0 * beat);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 13.0 * wave(time, 1.12 * move.w1a_1) * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), (0.17 + 0.07 * beat) * size * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), (0.19 + 0.05 * beat) * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 8.0 * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.12);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.15);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), (0.3 + 0.2 * beat) * on);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.5 * on);
-  if (!move.q1a_1) {
-    _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 18.0 * wave(time, 0.3));
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 + 0.07 * size * on);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.05 * on + 0.015 * beat);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 9.0 * size * on + 3.0 * beat);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 18.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 16.0 * on + 7.0 * beat);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 13.0 * wave(time, 1.12 * move.o1a_1) * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), (0.17 + 0.07 * beat) * size * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), (0.19 + 0.05 * beat) * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 8.0 * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.12);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.15);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), (0.3 + 0.2 * beat) * on);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.5 * on);
+  if (!move.i1a_1) {
+    _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 18.0 * wave(time, 0.3));
   }
 }
 function pounceOn(_this__u8e3s4, move, time) {
-  var after = time - move.s1a_1.a13_1;
-  if (move.s1a_1.t12_1) {
+  var after = time - move.k1a_1.o12_1;
+  if (move.k1a_1.h12_1) {
     if (after < 0.0)
       return lurk(_this__u8e3s4, move, time);
-    var proud = during(after, 0.35, move.t1a_1 - move.s1a_1.a13_1 + 0.3);
+    var proud = during(after, 0.35, move.l1a_1 - move.k1a_1.o12_1 + 0.3);
     attend_0(_this__u8e3s4, move, time, 1.0);
-    _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 12.0 * move.v1a_1 * proud);
+    _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 12.0 * move.n1a_1 * proud);
     return enjoyIt(_this__u8e3s4, proud, 0.5);
   }
   if (after > -0.05)
     return startle(_this__u8e3s4, move, after + 0.05);
   var bored = ease(time / 0.4);
   attend_0(_this__u8e3s4, move, time, 0.3);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), (-46.0 + 10.0 * wave(time, 2.6)) * bored);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -6.0 * bored);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.0 - 0.25 * bored);
-  _this__u8e3s4.i1a(Bend_EAR_LEFT_TURN_getInstance(), 40.0 * bump((time - 1.2) / 0.6));
-  _this__u8e3s4.i1a(Bend_GAZE_getInstance(), 10.0 * bump((time - 1.3) / 0.7));
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), (-46.0 + 10.0 * wave(time, 2.6)) * bored);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -6.0 * bored);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.0 - 0.25 * bored);
+  _this__u8e3s4.a1a(Bend_EAR_LEFT_TURN_getInstance(), 40.0 * bump((time - 1.2) / 0.6));
+  _this__u8e3s4.a1a(Bend_GAZE_getInstance(), 10.0 * bump((time - 1.3) / 0.7));
 }
 function faceOff(_this__u8e3s4, move, time) {
-  var after = time - move.s1a_1.a13_1;
+  var after = time - move.k1a_1.o12_1;
   if (after < 0.0) {
     lurk(_this__u8e3s4, move, time);
     var _index_0__fvwizt = Bend_HEAD_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 0.6 * move.x1a_1);
+    _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 0.6 * move.p1a_1);
     return Unit_instance;
   }
   startle(_this__u8e3s4, move, after);
 }
 function hiss(_this__u8e3s4, move, time) {
-  var big = ease(time / 0.25) * ease((move.t1a_1 - time) / 0.5);
+  var big = ease(time / 0.25) * ease((move.l1a_1 - time) / 0.5);
   var shiver = wave(time, 0.09) * big;
   stand_0(_this__u8e3s4, time);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 52.0 * big);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.0 - 0.25 * big);
-  _this__u8e3s4.i1a(Bend_BROW_getInstance(), 24.0 * big);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.75 * big * ease((time - 0.2) / 0.15) * ease((move.t1a_1 - 0.7 - time) / 0.2));
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 0.5 * shiver);
-  switch (move.j1a_1.g3_1) {
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 52.0 * big);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.0 - 0.25 * big);
+  _this__u8e3s4.a1a(Bend_BROW_getInstance(), 24.0 * big);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.75 * big * ease((time - 0.2) / 0.15) * ease((move.l1a_1 - 0.7 - time) / 0.2));
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 0.5 * shiver);
+  switch (move.b1a_1.g3_1) {
     case 0:
-      _this__u8e3s4.i1a(Bend_SINK_getInstance(), -0.035 * big);
-      _this__u8e3s4.i1a(Bend_BODY_getInstance(), -20.0 * big);
-      _this__u8e3s4.i1a(Bend_BACK_getInstance(), 44.0 * big);
-      _this__u8e3s4.i1a(Bend_NECK_getInstance(), -4.0 * big);
-      _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 8.0 * big);
-      _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.03 * big);
-      _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), -0.05 * big);
-      _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), -0.03 * big);
-      _this__u8e3s4.i1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.07 * big);
-      _this__u8e3s4.i1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.05 * big);
-      _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.1);
-      _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), 34.0 * big);
-      _this__u8e3s4.i1a(Bend_TAIL_CURL_getInstance(), 5.0 * big);
-      _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 6.0 * wave(time, 0.5));
+      _this__u8e3s4.a1a(Bend_SINK_getInstance(), -0.035 * big);
+      _this__u8e3s4.a1a(Bend_BODY_getInstance(), -20.0 * big);
+      _this__u8e3s4.a1a(Bend_BACK_getInstance(), 44.0 * big);
+      _this__u8e3s4.a1a(Bend_NECK_getInstance(), -4.0 * big);
+      _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 8.0 * big);
+      _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.03 * big);
+      _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), -0.05 * big);
+      _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), -0.03 * big);
+      _this__u8e3s4.a1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.07 * big);
+      _this__u8e3s4.a1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.05 * big);
+      _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.1);
+      _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), 34.0 * big);
+      _this__u8e3s4.a1a(Bend_TAIL_CURL_getInstance(), 5.0 * big);
+      _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 6.0 * wave(time, 0.5));
       break;
     case 1:
-      _this__u8e3s4.i1a(Bend_SINK_getInstance(), -0.01 * big);
-      _this__u8e3s4.i1a(Bend_BODY_getInstance(), 9.0 * big);
-      _this__u8e3s4.i1a(Bend_NECK_getInstance(), 26.0 * big);
-      _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 4.0 * big);
-      _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), (0.2 + 0.05 * wave(time, 0.12)) * big);
-      _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), 16.0 * big);
-      _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 2.0 * shiver);
+      _this__u8e3s4.a1a(Bend_SINK_getInstance(), -0.01 * big);
+      _this__u8e3s4.a1a(Bend_BODY_getInstance(), 9.0 * big);
+      _this__u8e3s4.a1a(Bend_NECK_getInstance(), 26.0 * big);
+      _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 4.0 * big);
+      _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), (0.2 + 0.05 * wave(time, 0.12)) * big);
+      _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), 16.0 * big);
+      _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 2.0 * shiver);
       break;
     case 2:
       var box = bump(time / 0.5 % 1.0) * big;
-      _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.0);
-      _this__u8e3s4.i1a(Bend_BODY_getInstance(), -30.0 * big);
-      _this__u8e3s4.i1a(Bend_NECK_getInstance(), 14.0 * big);
-      _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), (0.14 + 0.05 * box) * big);
-      _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), (0.14 - 0.05 * box) * big);
-      _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), (0.02 + 0.09 * box) * big);
-      _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), (0.09 - 0.07 * box) * big);
-      _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.0);
+      _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.0);
+      _this__u8e3s4.a1a(Bend_BODY_getInstance(), -30.0 * big);
+      _this__u8e3s4.a1a(Bend_NECK_getInstance(), 14.0 * big);
+      _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), (0.14 + 0.05 * box) * big);
+      _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), (0.14 - 0.05 * box) * big);
+      _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), (0.02 + 0.09 * box) * big);
+      _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), (0.09 - 0.07 * box) * big);
+      _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.0);
       break;
     case 3:
-      _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 - 0.045 * big);
-      _this__u8e3s4.i1a(Bend_BODY_getInstance(), -8.0 * big);
-      _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -12.0 * big);
-      _this__u8e3s4.i1a(Bend_ROLL_getInstance(), (5.0 * wave(time, 0.8) + shiver) * big);
-      _this__u8e3s4.i1a(Bend_SWAY_getInstance(), 9.0 * wave(time, 0.8) * big);
-      _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), (0.24 + 0.12 * wave(time, 0.09)) * big);
+      _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 - 0.045 * big);
+      _this__u8e3s4.a1a(Bend_BODY_getInstance(), -8.0 * big);
+      _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -12.0 * big);
+      _this__u8e3s4.a1a(Bend_ROLL_getInstance(), (5.0 * wave(time, 0.8) + shiver) * big);
+      _this__u8e3s4.a1a(Bend_SWAY_getInstance(), 9.0 * wave(time, 0.8) * big);
+      _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), (0.24 + 0.12 * wave(time, 0.09)) * big);
       break;
     default:
       noWhenBranchMatchedException();
@@ -15141,112 +15194,112 @@ function hiss(_this__u8e3s4, move, time) {
 function flinch(_this__u8e3s4, move, time) {
   var on = ease((time - 0.12) / 0.18);
   attend_0(_this__u8e3s4, move, time, 0.0);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.055 * on);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 + 0.35 * get_lowest(move) * on);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -3.0 * on);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.055 * on);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 + 0.35 * get_lowest(move) * on);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -3.0 * on);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 4.0 * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 36.0 * on);
-  _this__u8e3s4.i1a(Bend_BROW_getInstance(), -14.0 * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.2);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), -34.0 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 4.0 * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 36.0 * on);
+  _this__u8e3s4.a1a(Bend_BROW_getInstance(), -14.0 * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.2);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), -34.0 * on);
 }
 function swat(_this__u8e3s4, move, time) {
   var seconds = 0.3;
   var part = time - 0.3;
   var hit = part > 0.0 && part < 3 * seconds ? bump(part / seconds % 1.0) : 0.0;
-  if (!move.s1a_1.t12_1) {
+  if (!move.k1a_1.h12_1) {
     var back = ease(part / 0.12);
     flinch(_this__u8e3s4, move, time);
     var _index_0__fvwizt = Bend_SHIFT_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 0.02 * hit);
+    _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 0.02 * hit);
     var _index_0__fvwizt_0 = Bend_HEAD_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) - 9.0 * hit * back);
-    _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.2 - 0.9 * hit);
+    _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) - 9.0 * hit * back);
+    _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.2 - 0.9 * hit);
     return Unit_instance;
   }
-  var on = move.y1a(time, 0.22, 0.4);
-  var size = move.q1a_1 ? 0.6 : 1.0;
+  var on = move.q1a(time, 0.22, 0.4);
+  var size = move.i1a_1 ? 0.6 : 1.0;
   attend_0(_this__u8e3s4, move, time, 0.0);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.04 * size);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.02 * on);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -14.0 * size * on);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 5.0 * on);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.04 * size);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.02 * on);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -14.0 * size * on);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 5.0 * on);
   var _index_0__fvwizt_1 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) + 4.0 * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), (0.36 - 0.06 * hit) * size * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), (0.08 + 0.2 * hit) * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 46.0 * on);
-  _this__u8e3s4.i1a(Bend_BROW_getInstance(), 22.0 * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.85);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 0.6);
-  if (move.j1a_1.equals(PetKind_CAT_getInstance())) {
-    _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 20.0 * wave(time, 0.36));
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) + 4.0 * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), (0.36 - 0.06 * hit) * size * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), (0.08 + 0.2 * hit) * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 46.0 * on);
+  _this__u8e3s4.a1a(Bend_BROW_getInstance(), 22.0 * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.85);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 0.6);
+  if (move.b1a_1.equals(PetKind_CAT_getInstance())) {
+    _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 20.0 * wave(time, 0.36));
   }
 }
 function stare(_this__u8e3s4, move, time) {
-  var ends = move.t1a_1 - 1.1;
+  var ends = move.l1a_1 - 1.1;
   var on = ease(time / 0.5) * ease((ends - time) / 0.14);
   var closer = coerceIn(time / ends, 0.0, 1.0) * on;
-  var after = during(time, ends, move.t1a_1 + 0.2, 0.18);
+  var after = during(time, ends, move.l1a_1 + 0.2, 0.18);
   attend_0(_this__u8e3s4, move, time, after);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.055 * closer);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 + 0.25 * get_lowest(move) * on);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 13.0 * on);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.055 * closer);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 + 0.25 * get_lowest(move) * on);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 13.0 * on);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 5.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 0.0);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 0.5 * wave(time, 0.1) * closer);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 8.0 * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.0 - 0.45 * closer);
-  _this__u8e3s4.i1a(Bend_BROW_getInstance(), 17.0 * on);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 0.75);
-  if (move.s1a_1.t12_1) {
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 5.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 0.5 * wave(time, 0.1) * closer);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 8.0 * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.0 - 0.45 * closer);
+  _this__u8e3s4.a1a(Bend_BROW_getInstance(), 17.0 * on);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 0.75);
+  if (move.k1a_1.h12_1) {
     var _index_0__fvwizt_0 = Bend_HEAD_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) - 10.0 * after);
-    _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 10.0 * move.v1a_1 * after);
+    _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) - 10.0 * after);
+    _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 10.0 * move.n1a_1 * after);
     return enjoyIt(_this__u8e3s4, after, 0.3);
   }
   var blinks = bump((time - ends + 0.12) / 0.22) + bump((time - ends - 0.16) / 0.22);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1 * after + _this__u8e3s4.z1a(Bend_EYES_getInstance()) * (1.0 - after));
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1 * after + _this__u8e3s4.r1a(Bend_EYES_getInstance()) * (1.0 - after));
   var _index_0__fvwizt_1 = Bend_EYES_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) * (1.0 - coerceAtMost(blinks, 1.0)));
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), -26.0 * after);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 17.0 * wave(time, 0.2) * bump((time - ends - 0.1) / 0.5));
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) * (1.0 - coerceAtMost(blinks, 1.0)));
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), -26.0 * after);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 17.0 * wave(time, 0.2) * bump((time - ends - 0.1) / 0.5));
 }
 function sulk(_this__u8e3s4, move, time) {
-  var peeks = during(time, 0.36 * move.t1a_1, 0.55 * move.t1a_1, 0.3);
-  var softens = ease((time - 0.76 * move.t1a_1) / 0.4);
-  if (move.s1a_1.t12_1) {
+  var peeks = during(time, 0.36 * move.l1a_1, 0.55 * move.l1a_1, 0.3);
+  var softens = ease((time - 0.76 * move.l1a_1) / 0.4);
+  if (move.k1a_1.h12_1) {
     // Inline function 'kotlin.comparisons.maxOf' call
     var look = Math.max(peeks, softens);
     settle_0(_this__u8e3s4, move, time, 1.2);
-    _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -15.0 * (1.0 - look));
-    _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 60.0 * look);
-    _this__u8e3s4.i1a(Bend_CURL_getInstance(), 18.0 * look);
-    _this__u8e3s4.i1a(Bend_EARS_getInstance(), 34.0 * (1.0 - softens));
-    _this__u8e3s4.i1a(Bend_BROW_getInstance(), 15.0 * (1.0 - softens));
-    _this__u8e3s4.i1a(Bend_EYES_getInstance(), mix_0(0.05, 0.85, look));
-    _this__u8e3s4.i1a(Bend_SMILE_getInstance(), softens);
+    _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -15.0 * (1.0 - look));
+    _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 60.0 * look);
+    _this__u8e3s4.a1a(Bend_CURL_getInstance(), 18.0 * look);
+    _this__u8e3s4.a1a(Bend_EARS_getInstance(), 34.0 * (1.0 - softens));
+    _this__u8e3s4.a1a(Bend_BROW_getInstance(), 15.0 * (1.0 - softens));
+    _this__u8e3s4.a1a(Bend_EYES_getInstance(), mix_0(0.05, 0.85, look));
+    _this__u8e3s4.a1a(Bend_SMILE_getInstance(), softens);
     return Unit_instance;
   }
-  var beg = during(time, 0.2 * move.t1a_1, 0.78 * move.t1a_1, 0.3);
-  var push = bump((time - 0.24 * move.t1a_1) / 0.5) + bump((time - 0.6 * move.t1a_1) / 0.5);
+  var beg = during(time, 0.2 * move.l1a_1, 0.78 * move.l1a_1, 0.3);
+  var push = bump((time - 0.24 * move.l1a_1) / 0.5) + bump((time - 0.6 * move.l1a_1) / 0.5);
   attend_0(_this__u8e3s4, move, time, softens);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.03 * beg + 0.03 * push);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 + 0.4 * get_lowest(move) * beg);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 15.0 * beg);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.03 * beg + 0.03 * push);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 + 0.4 * get_lowest(move) * beg);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 15.0 * beg);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + (5.0 * beg - 9.0 * push));
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 19.0 * move.v1a_1 * beg);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 16.0 * beg);
-  _this__u8e3s4.i1a(Bend_BROW_getInstance(), -15.0 * beg);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.18);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.2);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), softens);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + (5.0 * beg - 9.0 * push));
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 19.0 * move.n1a_1 * beg);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 16.0 * beg);
+  _this__u8e3s4.a1a(Bend_BROW_getInstance(), -15.0 * beg);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.18);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.2);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), softens);
 }
 function moveLikeARabbit(_this__u8e3s4, move, time) {
-  switch (move.k1a_1.ss_1.g3_1) {
+  switch (move.c1a_1.ss_1.g3_1) {
     case 0:
     case 25:
       loaf(_this__u8e3s4, time);
@@ -15258,7 +15311,7 @@ function moveLikeARabbit(_this__u8e3s4, move, time) {
       washFace(_this__u8e3s4, time);
       break;
     case 3:
-      stretchOut(_this__u8e3s4, time, move.t1a_1);
+      stretchOut(_this__u8e3s4, time, move.l1a_1);
       break;
     case 4:
       sleepLikeARabbit(_this__u8e3s4, time);
@@ -15277,7 +15330,7 @@ function moveLikeARabbit(_this__u8e3s4, move, time) {
       travel(_this__u8e3s4, move, time);
       break;
     case 17:
-      gather(_this__u8e3s4, time, move.o1a_1);
+      gather(_this__u8e3s4, time, move.g1a_1);
       break;
     case 8:
       binky(_this__u8e3s4, time);
@@ -15293,251 +15346,251 @@ function moveLikeARabbit(_this__u8e3s4, move, time) {
     case 20:
       share(_this__u8e3s4, move, time);
       var _index_0__fvwizt = Bend_SINK_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) * 0.35);
-      _this__u8e3s4.i1a(Bend_EARS_getInstance(), 34.0);
+      _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) * 0.35);
+      _this__u8e3s4.a1a(Bend_EARS_getInstance(), 34.0);
       break;
     case 22:
       share(_this__u8e3s4, move, time);
-      _this__u8e3s4.i1a(Bend_LIFT_getInstance(), 0.12);
+      _this__u8e3s4.a1a(Bend_LIFT_getInstance(), 0.12);
       break;
     case 23:
       share(_this__u8e3s4, move, time);
-      var up = ease(time / move.t1a_1);
-      _this__u8e3s4.i1a(Bend_LIFT_getInstance(), 0.12 * (1.0 - up));
-      _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.02 * up);
+      var up = ease(time / move.l1a_1);
+      _this__u8e3s4.a1a(Bend_LIFT_getInstance(), 0.12 * (1.0 - up));
+      _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.02 * up);
       break;
     default:
       share(_this__u8e3s4, move, time);
-      _this__u8e3s4.i1a(Bend_EARS_getInstance(), 26.0);
+      _this__u8e3s4.a1a(Bend_EARS_getInstance(), 26.0);
       break;
   }
 }
 function twitch(_this__u8e3s4, time) {
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 1.6 * wave(time, 0.21) * bump(time / 1.7 % 1.0));
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 1.6 * wave(time, 0.21) * bump(time / 1.7 % 1.0));
 }
 function loaf(_this__u8e3s4, time) {
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.034);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -8.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -2.0);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 4.0 + 3.0 * wave(time, 3.7));
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.034);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -8.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -2.0);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 4.0 + 3.0 * wave(time, 3.7));
   twitch(_this__u8e3s4, time);
 }
 function standUp(_this__u8e3s4, time) {
   var up = ease(time / 0.4);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), -0.05 * up);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.03 * up);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -66.0 * up);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), -4.0 * up);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 22.0 * up);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -3.0);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 30.0 * wave(time, 3.4));
-  _this__u8e3s4.i1a(Bend_GAZE_getInstance(), 8.0 * wave(time + 0.3, 3.4));
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.12);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -4.0);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), -0.05 * up);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.03 * up);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -66.0 * up);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), -4.0 * up);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 22.0 * up);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -3.0);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 30.0 * wave(time, 3.4));
+  _this__u8e3s4.a1a(Bend_GAZE_getInstance(), 8.0 * wave(time + 0.3, 3.4));
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.12);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -4.0);
   chestPaws(_this__u8e3s4, up, 0.255, -0.045);
   twitch(_this__u8e3s4, time);
 }
 function chestPaws(_this__u8e3s4, amount, high, forward) {
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), high * amount);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), high * amount);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), forward * amount);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), forward * amount);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), high * amount);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), high * amount);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), forward * amount);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), forward * amount);
 }
 function washFace(_this__u8e3s4, time) {
   var rub = wave(time, 0.55);
   standUp(_this__u8e3s4, 1.0);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -52.0);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), -0.03);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 0.0);
-  _this__u8e3s4.i1a(Bend_GAZE_getInstance(), 0.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 20.0 + 5.0 * rub);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.0);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.5);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 30.0);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -52.0);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), -0.03);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_GAZE_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 20.0 + 5.0 * rub);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.5);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 30.0);
   chestPaws(_this__u8e3s4, 1.0, 0.31 + 0.025 * rub, 0.06);
 }
 function stretchOut(_this__u8e3s4, time, length) {
   var amount = bump(time / coerceAtLeast_1(length, 0.1));
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.0);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.04 * amount);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 16.0 * amount);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -16.0 * amount);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.1 * amount);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.1 * amount);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.0 - amount);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 50.0 * amount);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), amount * amount);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.04 * amount);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 16.0 * amount);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -16.0 * amount);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.1 * amount);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.1 * amount);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.0 - amount);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 50.0 * amount);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), amount * amount);
 }
 function nap(_this__u8e3s4, time, deep) {
   deep = deep === VOID ? 0.0 : deep;
   var breath = wave(time, 2.6);
-  _this__u8e3s4.i1a(Bend_SQUASH_getInstance(), 0.02 * breath);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.06 + 0.01 * deep);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.02 * deep);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 2.0 + 3.0 * deep);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), 4.0 * deep);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), -12.0 * deep);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 20.0 + 42.0 * deep);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 9.0 + 5.0 * deep + breath);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.03 * deep);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.03 * deep);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 52.0 - 9.0 * deep);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_SQUASH_getInstance(), 0.02 * breath);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.06 + 0.01 * deep);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.02 * deep);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 2.0 + 3.0 * deep);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), 4.0 * deep);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), -12.0 * deep);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 20.0 + 42.0 * deep);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 9.0 + 5.0 * deep + breath);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.03 * deep);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.03 * deep);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 52.0 - 9.0 * deep);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.0);
 }
 function chinOnPaws(_this__u8e3s4, time) {
   nap(_this__u8e3s4, time);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.08);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.02);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 11.0);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), 9.0);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), -12.0);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 113.0);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.08);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.02);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 11.0);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), 9.0);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), -12.0);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 113.0);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 1.0);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.05);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.05);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 27.0);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 1.0);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.05);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.05);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 27.0);
 }
 function sleepLikeARabbit(_this__u8e3s4, time) {
   var dream = bump((time % 9.0 - 5.0) / 1.2);
   chinOnPaws(_this__u8e3s4, time);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 1.3 * wave(time, 0.2) * dream);
-  _this__u8e3s4.i1a(Bend_EAR_LEFT_TURN_getInstance(), 16.0 * wave(time, 0.5) * dream);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.006 * wave(time, 0.24) * dream);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 1.3 * wave(time, 0.2) * dream);
+  _this__u8e3s4.a1a(Bend_EAR_LEFT_TURN_getInstance(), 16.0 * wave(time, 0.5) * dream);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.006 * wave(time, 0.24) * dream);
 }
 function layDown(_this__u8e3s4, time) {
-  _this__u8e3s4.i1a(Bend_SQUASH_getInstance(), 0.012 * wave(time, 2.4));
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.07);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 2.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 2.0 + 3.0 * wave(time, 3.1));
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 14.0 * wave(time, 4.6));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 22.0);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), -0.05);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), -0.05);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.09 + 0.02 * wave(time, 1.3));
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.09 - 0.02 * wave(time, 1.3));
+  _this__u8e3s4.a1a(Bend_SQUASH_getInstance(), 0.012 * wave(time, 2.4));
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.07);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 2.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 2.0 + 3.0 * wave(time, 3.1));
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 14.0 * wave(time, 4.6));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 22.0);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), -0.05);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), -0.05);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.09 + 0.02 * wave(time, 1.3));
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.09 - 0.02 * wave(time, 1.3));
   twitch(_this__u8e3s4, time);
 }
 function dig(_this__u8e3s4, time) {
   var beat = wave(time, 0.24);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -10.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 20.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 6.0);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.05 + 0.05 * beat);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.05 - 0.05 * beat);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.05 + 0.05 * beat);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.05 - 0.05 * beat);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -10.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 20.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 6.0);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.05 + 0.05 * beat);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.05 - 0.05 * beat);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.05 + 0.05 * beat);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.05 - 0.05 * beat);
 }
 function thump(_this__u8e3s4, time) {
   var hit = bump(time % 0.9 / 0.24);
   loaf(_this__u8e3s4, time);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), -24.0);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 46.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.62);
-  _this__u8e3s4.i1a(Bend_BROW_getInstance(), 16.0);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_UP_getInstance(), 0.055 * hit);
-  _this__u8e3s4.i1a(Bend_LIFT_getInstance(), 0.012 * hit);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), -24.0);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 46.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.62);
+  _this__u8e3s4.a1a(Bend_BROW_getInstance(), 16.0);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_UP_getInstance(), 0.055 * hit);
+  _this__u8e3s4.a1a(Bend_LIFT_getInstance(), 0.012 * hit);
 }
 function gather(_this__u8e3s4, time, jump) {
   var wiggle = wave(time, 0.2) * ease(time / 0.2) * ease((0.56 - time) / 0.1);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.045);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.02);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 2.0);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 3.0 * wiggle);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -jump.e18(0.0) * 0.3);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.05);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -4.0);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.045);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.02);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 2.0);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 3.0 * wiggle);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -jump.v17(0.0) * 0.3);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.05);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -4.0);
 }
 function binky(_this__u8e3s4, time) {
   var up = bump(time / 0.75 % 1.0);
   var side = (numberToInt(time / 0.75) % 2 | 0) === 0 ? 1.0 : -1.0;
-  _this__u8e3s4.i1a(Bend_LIFT_getInstance(), 0.24 * up);
-  _this__u8e3s4.i1a(Bend_SHADOW_getInstance(), 1.0 - 0.45 * up);
-  _this__u8e3s4.i1a(Bend_LOOSE_getInstance(), ease(up * 2.0));
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -16.0 * up);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 13.0 * up * side);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), 34.0 * up * side);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), -12.0 * up * side);
-  _this__u8e3s4.i1a(Bend_FRONT_HANG_getInstance(), -0.13);
-  _this__u8e3s4.i1a(Bend_FRONT_REACH_getInstance(), 0.05);
-  _this__u8e3s4.i1a(Bend_HIND_HANG_getInstance(), -0.16);
-  _this__u8e3s4.i1a(Bend_HIND_REACH_getInstance(), -0.14);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 20.0 - 26.0 * up);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.05);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.5);
+  _this__u8e3s4.a1a(Bend_LIFT_getInstance(), 0.24 * up);
+  _this__u8e3s4.a1a(Bend_SHADOW_getInstance(), 1.0 - 0.45 * up);
+  _this__u8e3s4.a1a(Bend_LOOSE_getInstance(), ease(up * 2.0));
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -16.0 * up);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 13.0 * up * side);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), 34.0 * up * side);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), -12.0 * up * side);
+  _this__u8e3s4.a1a(Bend_FRONT_HANG_getInstance(), -0.13);
+  _this__u8e3s4.a1a(Bend_FRONT_REACH_getInstance(), 0.05);
+  _this__u8e3s4.a1a(Bend_HIND_HANG_getInstance(), -0.16);
+  _this__u8e3s4.a1a(Bend_HIND_REACH_getInstance(), -0.14);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 20.0 - 26.0 * up);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.05);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.5);
 }
 function melt_0(_this__u8e3s4, move, time) {
   nap(_this__u8e3s4, time);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.045);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.45 * pushes(move, time, 2.6));
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 1.0);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 10.0 * sways(move, time, 2.8) * move.v1a_1);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.045);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.45 * pushes(move, time, 2.6));
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 1.0);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 10.0 * sways(move, time, 2.8) * move.n1a_1);
 }
 function stand_0(_this__u8e3s4, time) {
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -2.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.08);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -6.0);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), 4.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 6.0 * wave(time, 1.9));
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -2.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.08);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -6.0);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), 4.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 6.0 * wave(time, 1.9));
 }
 function sit(_this__u8e3s4) {
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.21);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.03);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -30.0);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), -6.0);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 8.0);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.17);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.17);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), -0.05);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), -0.05);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), -32.0);
-  _this__u8e3s4.i1a(Bend_TAIL_CURL_getInstance(), -20.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 44.0);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.21);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.03);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -30.0);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), -6.0);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 8.0);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.17);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.17);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), -0.05);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), -0.05);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), -32.0);
+  _this__u8e3s4.a1a(Bend_TAIL_CURL_getInstance(), -20.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 44.0);
 }
 function look(_this__u8e3s4, time) {
   sit(_this__u8e3s4);
-  _this__u8e3s4.i1a(Bend_GAZE_getInstance(), 16.0 * wave(time + 0.35, 4.0));
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 0.9);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 34.0 * wave(time, 4.0));
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 7.0 * wave(time, 2.7));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -8.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 44.0 + 4.0 * wave(time, 1.6));
+  _this__u8e3s4.a1a(Bend_GAZE_getInstance(), 16.0 * wave(time + 0.35, 4.0));
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 0.9);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 34.0 * wave(time, 4.0));
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 7.0 * wave(time, 2.7));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -8.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 44.0 + 4.0 * wave(time, 1.6));
 }
 function groom(_this__u8e3s4, time) {
   sit(_this__u8e3s4);
   var beat = time % 0.8 / 0.8;
   var lick = ease(beat / 0.6) - ease((beat - 0.6) / 0.4);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), -10.0);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 40.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 36.0 - 13.0 * lick);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 20.0);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), -10.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.0);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.4);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.3);
-  _this__u8e3s4.i1a(Bend_TONGUE_getInstance(), ease(beat / 0.15) * ease((0.75 - beat) / 0.15));
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.359 + 0.015 * lick);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.182);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), -10.0);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 40.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 36.0 - 13.0 * lick);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 20.0);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), -10.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.4);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.3);
+  _this__u8e3s4.a1a(Bend_TONGUE_getInstance(), ease(beat / 0.15) * ease((0.75 - beat) / 0.15));
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.359 + 0.015 * lick);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.182);
 }
 function stretch(_this__u8e3s4, time, length) {
   var amount = bump(time / coerceAtLeast_1(length, 0.1));
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.01 * amount);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.07 * amount);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 30.0 * amount);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), -8.0 * amount);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -14.0 * amount);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.14 * amount);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.14 * amount);
-  _this__u8e3s4.i1a(Bend_TAIL_CURL_getInstance(), 8.0 * amount);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.0 - amount);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 14.0 * amount);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), amount * amount);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.01 * amount);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.07 * amount);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 30.0 * amount);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), -8.0 * amount);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -14.0 * amount);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.14 * amount);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.14 * amount);
+  _this__u8e3s4.a1a(Bend_TAIL_CURL_getInstance(), 8.0 * amount);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.0 - amount);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 14.0 * amount);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), amount * amount);
 }
 function sleep(_this__u8e3s4, time) {
   var breath = wave(time, 3.6);
@@ -15545,88 +15598,88 @@ function sleep(_this__u8e3s4, time) {
   var twitch = wave(time, 0.19) * bump(dream / 1.1);
   var sigh = bump((dream - 2.2) / 1.9);
   rollUp(_this__u8e3s4);
-  _this__u8e3s4.i1a(Bend_SQUASH_getInstance(), 0.02 * breath - 0.02 * sigh);
+  _this__u8e3s4.a1a(Bend_SQUASH_getInstance(), 0.02 * breath - 0.02 * sigh);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + (1.2 * breath + 1.6 * sigh));
-  _this__u8e3s4.i1a(Bend_EAR_LEFT_TURN_getInstance(), 13.0 * twitch);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 14.0 + 5.0 * twitch);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + (1.2 * breath + 1.6 * sigh));
+  _this__u8e3s4.a1a(Bend_EAR_LEFT_TURN_getInstance(), 13.0 * twitch);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 14.0 + 5.0 * twitch);
   var _index_0__fvwizt_0 = Bend_FRONT_RIGHT_FORWARD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + 0.006 * twitch);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + 0.006 * twitch);
   var _index_0__fvwizt_1 = Bend_TAIL_SWAY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) + 3.0 * bump((dream - 0.7) / 0.9));
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.0);
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) + 3.0 * bump((dream - 0.7) / 0.9));
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.0);
 }
 function rollUp(_this__u8e3s4) {
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.28);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), 0.04);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -8.0);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), 14.0);
-  _this__u8e3s4.i1a(Bend_COIL_getInstance(), -70.0);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), -95.0);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 80.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 20.0);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), -15.0);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.05);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_SIDE_getInstance(), -0.17);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.02);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_SIDE_getInstance(), -0.09);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.18);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_SIDE_getInstance(), -0.17);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.18);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_SIDE_getInstance(), -0.07);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), -84.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 51.0);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.28);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), 0.04);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -8.0);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), 14.0);
+  _this__u8e3s4.a1a(Bend_COIL_getInstance(), -70.0);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), -95.0);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 80.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 20.0);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), -15.0);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.05);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_SIDE_getInstance(), -0.17);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.02);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_SIDE_getInstance(), -0.09);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.18);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_SIDE_getInstance(), -0.17);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.18);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_SIDE_getInstance(), -0.07);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), -84.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 51.0);
 }
 function lie(_this__u8e3s4) {
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.205);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.04);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 2.0);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), 4.0);
-  _this__u8e3s4.i1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.12);
-  _this__u8e3s4.i1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.12);
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), -92.0);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.205);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.04);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 2.0);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), 4.0);
+  _this__u8e3s4.a1a(Bend_HIND_LEFT_FORWARD_getInstance(), 0.12);
+  _this__u8e3s4.a1a(Bend_HIND_RIGHT_FORWARD_getInstance(), 0.12);
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), -92.0);
 }
 function dangle(_this__u8e3s4, time) {
   lie(_this__u8e3s4);
-  _this__u8e3s4.i1a(Bend_SQUASH_getInstance(), 0.012 * wave(time, 2.8));
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 10.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 8.0 + 5.0 * wave(time, 3.1));
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 9.0 * wave(time, 4.3));
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 16.0 * wave(time, 5.2));
-  _this__u8e3s4.i1a(Bend_GAZE_getInstance(), 12.0 * wave(time + 0.4, 5.2));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -6.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.08);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 0.9);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), -0.1 + 0.015 * wave(time, 1.3));
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), -0.1 - 0.015 * wave(time, 1.3));
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.15 + 0.05 * wave(time, 1.3));
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.15 - 0.05 * wave(time, 1.3));
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 42.0 + 5.0 * wave(time, 2.9));
+  _this__u8e3s4.a1a(Bend_SQUASH_getInstance(), 0.012 * wave(time, 2.8));
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 10.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 8.0 + 5.0 * wave(time, 3.1));
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 9.0 * wave(time, 4.3));
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 16.0 * wave(time, 5.2));
+  _this__u8e3s4.a1a(Bend_GAZE_getInstance(), 12.0 * wave(time + 0.4, 5.2));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -6.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.08);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 0.9);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), -0.1 + 0.015 * wave(time, 1.3));
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), -0.1 - 0.015 * wave(time, 1.3));
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.15 + 0.05 * wave(time, 1.3));
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.15 - 0.05 * wave(time, 1.3));
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 42.0 + 5.0 * wave(time, 2.9));
 }
 function bat(_this__u8e3s4, time) {
   sit(_this__u8e3s4);
   var hit = bump(time / 0.42 % 1.0);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -25.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 11.0);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 8.0 * wave(time, 1.7));
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -10.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.15);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_GAZE_UP_getInstance(), -10.0);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.24 - 0.16 * hit);
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.1 + 0.14 * hit);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 47.0 + 5.0 * wave(time, 0.8));
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -25.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 11.0);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 8.0 * wave(time, 1.7));
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -10.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.15);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_GAZE_UP_getInstance(), -10.0);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.24 - 0.16 * hit);
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.1 + 0.14 * hit);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 47.0 + 5.0 * wave(time, 0.8));
 }
 function grumpy(_this__u8e3s4, time) {
   sit(_this__u8e3s4);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), 6.0);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), -34.0);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 44.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.6);
-  _this__u8e3s4.i1a(Bend_BROW_getInstance(), 21.0);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 0.1);
-  _this__u8e3s4.i1a(Bend_GAZE_getInstance(), 16.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 47.0 + 6.0 * wave(time, 0.6));
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), 6.0);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), -34.0);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 44.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.6);
+  _this__u8e3s4.a1a(Bend_BROW_getInstance(), 21.0);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 0.1);
+  _this__u8e3s4.a1a(Bend_GAZE_getInstance(), 16.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 47.0 + 6.0 * wave(time, 0.6));
 }
 function happy(_this__u8e3s4, time) {
   // Inline function 'kotlin.math.abs' call
@@ -15635,29 +15688,29 @@ function happy(_this__u8e3s4, time) {
   // Inline function 'kotlin.comparisons.minOf' call
   var b = numberToInt(time / 0.4);
   var hop = tmp * (1.0 - 0.16 * Math.min(2, b));
-  _this__u8e3s4.i1a(Bend_LIFT_getInstance(), 0.12 * hop);
-  _this__u8e3s4.i1a(Bend_SHADOW_getInstance(), 1.0 - 0.35 * hop);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.06 * (1.0 - hop));
-  _this__u8e3s4.i1a(Bend_SQUASH_getInstance(), 0.06 * (1.0 - hop));
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -8.0);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 9.0 * wave(time, 1.6));
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.0);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 1.0);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.8 * bump((time - 0.25) / 0.7));
-  _this__u8e3s4.i1a(Bend_TAIL_LIFT_getInstance(), 30.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 12.0 * wave(time, 0.4));
+  _this__u8e3s4.a1a(Bend_LIFT_getInstance(), 0.12 * hop);
+  _this__u8e3s4.a1a(Bend_SHADOW_getInstance(), 1.0 - 0.35 * hop);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.06 * (1.0 - hop));
+  _this__u8e3s4.a1a(Bend_SQUASH_getInstance(), 0.06 * (1.0 - hop));
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -8.0);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 9.0 * wave(time, 1.6));
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.0);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 1.0);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.8 * bump((time - 0.25) / 0.7));
+  _this__u8e3s4.a1a(Bend_TAIL_LIFT_getInstance(), 30.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 12.0 * wave(time, 0.4));
 }
 function purr(_this__u8e3s4, move, time) {
-  var rub = sways(move, time, 2.5) * move.v1a_1;
+  var rub = sways(move, time, 2.5) * move.n1a_1;
   sit(_this__u8e3s4);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.5 * pushes(move, time, 2.6));
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 1.0);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -7.0 - 9.0 * pushes(move, time, 1.5));
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 17.0 * rub);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 12.0 * sways(move, time - 0.12, 2.5) * move.v1a_1);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 1.6 * rub);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 8.0);
-  _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 44.0 + 4.0 * sways(move, time, 1.5));
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.5 * pushes(move, time, 2.6));
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 1.0);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -7.0 - 9.0 * pushes(move, time, 1.5));
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 17.0 * rub);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 12.0 * sways(move, time - 0.12, 2.5) * move.n1a_1);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 1.6 * rub);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 8.0);
+  _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 44.0 + 4.0 * sways(move, time, 1.5));
 }
 function startle(_this__u8e3s4, move, time) {
   var up = bump((time - 0.02) / 0.34);
@@ -15665,18 +15718,18 @@ function startle(_this__u8e3s4, move, time) {
   var scared = ease(time / 0.1) * (1.0 - calm);
   standHappily(_this__u8e3s4, move, time, calm);
   faceUser(_this__u8e3s4, move);
-  _this__u8e3s4.i1a(Bend_LIFT_getInstance(), 0.1 * up);
-  _this__u8e3s4.i1a(Bend_SHADOW_getInstance(), 1.0 - 0.25 * up);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.045 * scared);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 + 0.06 * scared * (1.0 - up));
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -7.0 * up + 3.0 * scared);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -4.0 * calm);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 11.0 * move.v1a_1 * calm);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 26.0 * scared);
-  _this__u8e3s4.i1a(Bend_BROW_getInstance(), -14.0 * scared);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), mix_0(1.28, 0.8, calm));
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.1);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), calm);
+  _this__u8e3s4.a1a(Bend_LIFT_getInstance(), 0.1 * up);
+  _this__u8e3s4.a1a(Bend_SHADOW_getInstance(), 1.0 - 0.25 * up);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.045 * scared);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 + 0.06 * scared * (1.0 - up));
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -7.0 * up + 3.0 * scared);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -4.0 * calm);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 11.0 * move.n1a_1 * calm);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 26.0 * scared);
+  _this__u8e3s4.a1a(Bend_BROW_getInstance(), -14.0 * scared);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), mix_0(1.28, 0.8, calm));
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.1);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), calm);
 }
 function sneeze(_this__u8e3s4, move, time) {
   var before = (sneeze$gasp(time, 0.15) + sneeze$gasp(time, 0.42) + sneeze$gasp(time, 0.68)) / 3.0 * (1.0 - ease((time - 0.89) / 0.12));
@@ -15686,101 +15739,101 @@ function sneeze(_this__u8e3s4, move, time) {
   settle_0(_this__u8e3s4, move, time);
   faceUser(_this__u8e3s4, move, 0.8);
   var _index_0__fvwizt = Bend_SHIFT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 0.03 * before);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 0.03 * before);
   var _index_0__fvwizt_0 = Bend_BODY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + (15.0 * out - 7.0 * before));
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + (15.0 * out - 7.0 * before));
   var _index_0__fvwizt_1 = Bend_SINK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) + (move.q1a_1 ? 0.0 : 0.02) * out);
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) + (move.i1a_1 ? 0.0 : 0.02) * out);
   var _index_0__fvwizt_2 = Bend_NECK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) + (14.0 * out - 8.0 * before));
+  _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) + (14.0 * out - 8.0 * before));
   var _index_0__fvwizt_3 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_3, _this__u8e3s4.z1a(_index_0__fvwizt_3) + (26.0 * out - 19.0 * before));
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 17.0 * shiver);
-  _this__u8e3s4.i1a(Bend_SQUASH_getInstance(), 0.035 * out - 0.02 * before);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 34.0 * out + 9.0 * before + 14.0 * shiver);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.6 * out + 0.25 * before);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), (1.0 - 0.75 * before) * (1.0 - ease(out * 3.0)) + 0.2 * after);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 0.88 + 0.2 * after);
+  _this__u8e3s4.a1a(_index_0__fvwizt_3, _this__u8e3s4.r1a(_index_0__fvwizt_3) + (26.0 * out - 19.0 * before));
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 17.0 * shiver);
+  _this__u8e3s4.a1a(Bend_SQUASH_getInstance(), 0.035 * out - 0.02 * before);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 34.0 * out + 9.0 * before + 14.0 * shiver);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.6 * out + 0.25 * before);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), (1.0 - 0.75 * before) * (1.0 - ease(out * 3.0)) + 0.2 * after);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 0.88 + 0.2 * after);
 }
 function lookUpSleepily(_this__u8e3s4, move, time) {
-  var on = ease((time - 0.15) / 0.5) * ease((move.t1a_1 - 0.1 - time) / 0.7);
-  var isRabbit = move.j1a_1.equals(PetKind_RABBIT_getInstance());
+  var on = ease((time - 0.15) / 0.5) * ease((move.l1a_1 - 0.1 - time) / 0.7);
+  var isRabbit = move.b1a_1.equals(PetKind_RABBIT_getInstance());
   if (isRabbit) {
     chinOnPaws(_this__u8e3s4, time);
-  } else if (move.q1a_1) {
+  } else if (move.i1a_1) {
     nap(_this__u8e3s4, time, 1.0);
   } else {
     sleep(_this__u8e3s4, time);
   }
   var _index_0__fvwizt = Bend_NECK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - (isRabbit ? 104.0 : move.q1a_1 ? 58.0 : 52.0) * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - (isRabbit ? 104.0 : move.i1a_1 ? 58.0 : 52.0) * on);
   var _index_0__fvwizt_0 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) - (move.q1a_1 ? 18.0 : 17.0) * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) - (move.i1a_1 ? 18.0 : 17.0) * on);
   var _index_0__fvwizt_1 = Bend_HEAD_TILT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) + 6.0 * wave(time, 2.0) * on);
-  _this__u8e3s4.i1a(Bend_EAR_LEFT_TURN_getInstance(), 30.0 * bump((time - 0.5) / 0.5));
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) + 6.0 * wave(time, 2.0) * on);
+  _this__u8e3s4.a1a(Bend_EAR_LEFT_TURN_getInstance(), 30.0 * bump((time - 0.5) / 0.5));
   var _index_0__fvwizt_2 = Bend_EARS_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) - 9.0 * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.45 * on * (1.0 - 0.8 * bump((time - 1.1) / 0.7)));
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.9 * on);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 0.6);
+  _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) - 9.0 * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.45 * on * (1.0 - 0.8 * bump((time - 1.1) / 0.7)));
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.9 * on);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 0.6);
 }
 function turnAway(_this__u8e3s4, move, time) {
-  var peeks = bump((time - 0.5 * move.t1a_1) / (0.42 * move.t1a_1));
+  var peeks = bump((time - 0.5 * move.l1a_1) / (0.42 * move.l1a_1));
   settle_0(_this__u8e3s4, move, time, 1.4);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), -5.0 + 6.0 * (1.0 - peeks));
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), -58.0 * peeks);
-  _this__u8e3s4.i1a(Bend_CURL_getInstance(), -20.0 * peeks);
-  _this__u8e3s4.i1a(Bend_GAZE_getInstance(), -12.0 * peeks);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 38.0);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.65);
-  _this__u8e3s4.i1a(Bend_BROW_getInstance(), 14.0);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 0.5);
-  if (move.j1a_1.equals(PetKind_CAT_getInstance())) {
-    _this__u8e3s4.i1a(Bend_TAIL_SWAY_getInstance(), 47.0 + 7.0 * wave(time, 0.55));
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), -5.0 + 6.0 * (1.0 - peeks));
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), -58.0 * peeks);
+  _this__u8e3s4.a1a(Bend_CURL_getInstance(), -20.0 * peeks);
+  _this__u8e3s4.a1a(Bend_GAZE_getInstance(), -12.0 * peeks);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 38.0);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.65);
+  _this__u8e3s4.a1a(Bend_BROW_getInstance(), 14.0);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 0.5);
+  if (move.b1a_1.equals(PetKind_CAT_getInstance())) {
+    _this__u8e3s4.a1a(Bend_TAIL_SWAY_getInstance(), 47.0 + 7.0 * wave(time, 0.55));
   }
 }
 function sneeze$gasp($time, at) {
   return ease(($time - at) / 0.12);
 }
 function yawnTogether(_this__u8e3s4, move, time) {
-  var start = move.s1a_1.t12_1 ? 0.15 : 1.3;
+  var start = move.k1a_1.h12_1 ? 0.15 : 1.3;
   var long = 2.1;
   if (start <= time ? time <= start + long : false)
     return yawn(_this__u8e3s4, move, time - start, long);
-  var other = move.s1a_1.t12_1 ? 1.3 : 0.15;
+  var other = move.k1a_1.h12_1 ? 1.3 : 0.15;
   var sees = during(time, other + 0.4, other + 1.6);
   attend_0(_this__u8e3s4, move, time, 0.3);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 7.0 * move.v1a_1 * sees);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 0.95 - 0.3 * sees);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 0.8);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.7 * ease((time - start - long) / 0.3));
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 7.0 * move.n1a_1 * sees);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 0.95 - 0.3 * sees);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 0.8);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.7 * ease((time - start - long) / 0.3));
 }
 function stretchTogether(_this__u8e3s4, move, time) {
-  var start = move.s1a_1.t12_1 ? 0.1 : 0.55;
+  var start = move.k1a_1.h12_1 ? 0.1 : 0.55;
   var long = 1.75;
   var part = (time - start) / long;
   var on = during(part, 0.0, 1.0, 0.32);
-  var size = move.q1a_1 ? 0.6 : 1.0;
+  var size = move.i1a_1 ? 0.6 : 1.0;
   var stiff = wave(time, 0.13) * during(part, 0.4, 0.75, 0.1);
   attend_0(_this__u8e3s4, move, time, 0.4);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 * (1.0 - on));
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.07 * size * on);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 29.0 * size * on);
-  _this__u8e3s4.i1a(Bend_BACK_getInstance(), -9.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_HEAD_getInstance()), -16.0, on));
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.14 * size * on);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.11 * size * on);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 0.6 * stiff);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 * (1.0 - on));
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.07 * size * on);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 29.0 * size * on);
+  _this__u8e3s4.a1a(Bend_BACK_getInstance(), -9.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_HEAD_getInstance()), -16.0, on));
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_FORWARD_getInstance(), 0.14 * size * on);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), 0.11 * size * on);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 0.6 * stiff);
   var _index_0__fvwizt = Bend_TAIL_LIFT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 12.0 * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 14.0 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 12.0 * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 14.0 * on);
   enjoyIt(_this__u8e3s4, on);
 }
 function sneezeAt(_this__u8e3s4, move, time) {
   var start = 0.2;
-  if (move.s1a_1.t12_1) {
-    var after = during(time, start + 1.75, move.t1a_1 + 0.2);
+  if (move.k1a_1.h12_1) {
+    var after = during(time, start + 1.75, move.l1a_1 + 0.2);
     sneeze(_this__u8e3s4, move, time - start);
     var tmp4 = time - start;
     $l$block: {
@@ -15788,18 +15841,18 @@ function sneezeAt(_this__u8e3s4, move, time) {
       if (tmp4 >= 0.3) {
         break $l$block;
       }
-      var old = move.r1a_1;
-      old.a1b();
+      var old = move.j1a_1;
+      old.s1a();
       sitWith(old, move, time);
-      _this__u8e3s4.b1b(old, _this__u8e3s4, ease(tmp4 / 0.3));
+      _this__u8e3s4.t1a(old, _this__u8e3s4, ease(tmp4 / 0.3));
     }
     var _index_0__fvwizt = Bend_EARS_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 14.0 * after);
+    _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 14.0 * after);
     var tmp = Bend_SMILE_getInstance();
     // Inline function 'kotlin.comparisons.maxOf' call
-    var a = _this__u8e3s4.z1a(Bend_SMILE_getInstance());
+    var a = _this__u8e3s4.r1a(Bend_SMILE_getInstance());
     var tmp$ret$2 = Math.max(a, after);
-    _this__u8e3s4.i1a(tmp, tmp$ret$2);
+    _this__u8e3s4.a1a(tmp, tmp$ret$2);
     return Unit_instance;
   }
   var sneezed = start + 0.95;
@@ -15812,39 +15865,39 @@ function sneezeAt(_this__u8e3s4, move, time) {
     if (tmp4_0 >= 0.12) {
       break $l$block_0;
     }
-    var old_0 = move.r1a_1;
-    old_0.a1b();
+    var old_0 = move.j1a_1;
+    old_0.s1a();
     wonder(old_0, move, sneezed);
-    _this__u8e3s4.b1b(old_0, _this__u8e3s4, ease(tmp4_0 / 0.12));
+    _this__u8e3s4.t1a(old_0, _this__u8e3s4, ease(tmp4_0 / 0.12));
   }
 }
 function wonder(_this__u8e3s4, move, time) {
   var on = ease((time - 0.3) / 0.3);
   attend_0(_this__u8e3s4, move, time);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 18.0 * move.v1a_1 * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.15);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -13.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 18.0 * move.n1a_1 * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.15);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -13.0 * on);
 }
 function shakeAt(_this__u8e3s4, move, time) {
-  if (move.s1a_1.t12_1)
+  if (move.k1a_1.h12_1)
     return shake(_this__u8e3s4, move, time);
-  var wet = during(time, 0.12, move.t1a_1 - 0.75, 0.14);
-  var after = during(time, move.t1a_1 - 0.75, move.t1a_1 - 0.05, 0.12);
+  var wet = during(time, 0.12, move.l1a_1 - 0.75, 0.14);
+  var after = during(time, move.l1a_1 - 0.75, move.l1a_1 - 0.05, 0.12);
   attend_0(_this__u8e3s4, move, time);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 + 0.3 * get_lowest(move) * wet);
-  _this__u8e3s4.i1a(Bend_SHIFT_getInstance(), -0.05 * wet);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), -38.0 * wet);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 + 0.3 * get_lowest(move) * wet);
+  _this__u8e3s4.a1a(Bend_SHIFT_getInstance(), -0.05 * wet);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), -38.0 * wet);
   var _index_0__fvwizt = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 9.0 * wet);
-  _this__u8e3s4.i1a(Bend_NECK_getInstance(), 8.0 * wet);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), -12.0 * wet + 19.0 * wave(time, 0.17) * after);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 34.0 * wet + 14.0 * wave(time - 0.03, 0.17) * after);
-  _this__u8e3s4.i1a(Bend_BROW_getInstance(), -10.0 * wet);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 9.0 * wet);
+  _this__u8e3s4.a1a(Bend_NECK_getInstance(), 8.0 * wet);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), -12.0 * wet + 19.0 * wave(time, 0.17) * after);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 34.0 * wet + 14.0 * wave(time - 0.03, 0.17) * after);
+  _this__u8e3s4.a1a(Bend_BROW_getInstance(), -10.0 * wet);
   var tmp = Bend_EYES_getInstance();
   // Inline function 'kotlin.comparisons.maxOf' call
   var b = 0.7 * after;
   var tmp$ret$0 = Math.max(wet, b);
-  _this__u8e3s4.i1a(tmp, 1.05 - 0.95 * tmp$ret$0);
+  _this__u8e3s4.a1a(tmp, 1.05 - 0.95 * tmp$ret$0);
 }
 function butterflyAcross(time) {
   // Inline function 'kotlin.math.sin' call
@@ -15863,125 +15916,125 @@ function butterflyUp(time) {
   return tmp + 0.07 * Math.sin(x_0);
 }
 function followButterfly(_this__u8e3s4, move, time) {
-  var snaps = move.t1a_1 - 1.05;
+  var snaps = move.l1a_1 - 1.05;
   var on = ease(time / 0.4) * ease((snaps + 0.3 - time) / 0.3);
   var snap = bump((time - snaps) / 0.34);
-  var after = during(time, snaps + 0.4, move.t1a_1 + 0.3);
-  var middle = coerceIn(move.s1a_1.w12_1.nv_1, 0.6, 1.6) * 0.5 + 0.25;
-  var across = coerceAtLeast_1(middle - get_passes(move) * move.v1a_1 * butterflyAcross(time) * 1.2, 0.2);
-  var high = butterflyUp(time) * (move.s1a_1.x12_1 > 1.0 ? move.s1a_1.x12_1 : 1.0) - move.j1a_1.fv_1.ov_1;
+  var after = during(time, snaps + 0.4, move.l1a_1 + 0.3);
+  var middle = coerceIn(move.k1a_1.k12_1.nv_1, 0.6, 1.6) * 0.5 + 0.25;
+  var across = coerceAtLeast_1(middle - get_passes(move) * move.n1a_1 * butterflyAcross(time) * 1.2, 0.2);
+  var high = butterflyUp(time) * (move.k1a_1.l12_1 > 1.0 ? move.k1a_1.l12_1 : 1.0) - move.b1a_1.fv_1.ov_1;
   // Inline function 'kotlin.math.atan2' call
   var tmp$ret$0 = Math.atan2(high, across);
   var lift = coerceIn(tmp$ret$0 * 180.0 / 3.141592653589793, -10.0, 58.0);
   attend_0(_this__u8e3s4, move, time, 0.5);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_HEAD_getInstance()), -lift, on));
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_HEAD_getInstance()), -lift, on));
   var _index_0__fvwizt = Bend_HEAD_TURN_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) * (1.0 - 0.6 * on));
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) * (1.0 - 0.6 * on));
   var _index_0__fvwizt_0 = Bend_NECK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) - 7.0 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) - 7.0 * on);
   var tmp = Bend_HEAD_TILT_getInstance();
   // Inline function 'kotlin.math.sin' call
   var x = time * 1.9;
   var tmp$ret$1 = Math.sin(x);
-  _this__u8e3s4.i1a(tmp, 9.0 * tmp$ret$1 * on);
-  _this__u8e3s4.i1a(Bend_GAZE_UP_getInstance(), 6.0 * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.17);
-  _this__u8e3s4.i1a(Bend_PUPILS_getInstance(), 1.15);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), -12.0 * on);
-  _this__u8e3s4.i1a(Bend_SINK_getInstance(), 0.03 - 0.05 * snap);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), -16.0 * snap);
+  _this__u8e3s4.a1a(tmp, 9.0 * tmp$ret$1 * on);
+  _this__u8e3s4.a1a(Bend_GAZE_UP_getInstance(), 6.0 * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.17);
+  _this__u8e3s4.a1a(Bend_PUPILS_getInstance(), 1.15);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), -12.0 * on);
+  _this__u8e3s4.a1a(Bend_SINK_getInstance(), 0.03 - 0.05 * snap);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), -16.0 * snap);
   var _index_0__fvwizt_1 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) - 12.0 * snap);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.8 * bump((time - snaps - 0.04) / 0.26));
-  _this__u8e3s4.i1a(Bend_FRONT_LEFT_UP_getInstance(), 0.09 * snap);
-  _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.11 * snap);
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) - 12.0 * snap);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.8 * bump((time - snaps - 0.04) / 0.26));
+  _this__u8e3s4.a1a(Bend_FRONT_LEFT_UP_getInstance(), 0.09 * snap);
+  _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), 0.11 * snap);
   var _index_0__fvwizt_2 = Bend_HEAD_TILT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) + 13.0 * get_passes(move) * after);
-  _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.5 * after);
+  _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) + 13.0 * get_passes(move) * after);
+  _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.5 * after);
 }
 function sing(_this__u8e3s4, move, time) {
-  var start = move.s1a_1.t12_1 ? 0.25 : 0.95;
-  var on = during(time, start, move.t1a_1 - 0.35, 0.4);
-  var sway = wave(time, 1.9 * move.w1a_1);
-  var high = 0.5 + 0.5 * wave(time - start, 1.25 * move.w1a_1);
+  var start = move.k1a_1.h12_1 ? 0.25 : 0.95;
+  var on = during(time, start, move.l1a_1 - 0.35, 0.4);
+  var sway = wave(time, 1.9 * move.o1a_1);
+  var high = 0.5 + 0.5 * wave(time - start, 1.25 * move.o1a_1);
   sitWith(_this__u8e3s4, move, time, 1.0);
   var _index_0__fvwizt = Bend_BODY_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - 5.0 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - 5.0 * on);
   var _index_0__fvwizt_0 = Bend_NECK_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) - 12.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_getInstance(), mix_0(_this__u8e3s4.z1a(Bend_HEAD_getInstance()), -34.0 - 7.0 * high, on));
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) - 12.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_getInstance(), mix_0(_this__u8e3s4.r1a(Bend_HEAD_getInstance()), -34.0 - 7.0 * high, on));
   var _index_0__fvwizt_1 = Bend_HEAD_TURN_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) * (1.0 - 0.5 * on));
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 7.0 * sway * on);
-  _this__u8e3s4.i1a(Bend_ROLL_getInstance(), 2.5 * sway * on);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), (0.42 + 0.38 * high) * on);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 13.0 * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) * (1.0 - 0.5 * on));
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 7.0 * sway * on);
+  _this__u8e3s4.a1a(Bend_ROLL_getInstance(), 2.5 * sway * on);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), (0.42 + 0.38 * high) * on);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 13.0 * on);
   enjoyIt(_this__u8e3s4, on, 0.0);
 }
 function chat(_this__u8e3s4, move, time) {
-  var seconds = 1.05 * move.w1a_1;
+  var seconds = 1.05 * move.o1a_1;
   var turn = numberToInt(time / seconds);
   var part = time % seconds;
-  var talks = (turn % 2 | 0) === 0 === move.s1a_1.t12_1 && time < move.t1a_1 - 0.3;
+  var talks = (turn % 2 | 0) === 0 === move.k1a_1.h12_1 && time < move.l1a_1 - 0.3;
   var on = during(part, 0.05, seconds - 0.05, 0.18);
-  var word = 0.5 + 0.5 * wave(part, 0.24 + 0.09 * chance(turn + move.u1a_1 | 0, 4));
-  var side = chance(turn + move.u1a_1 | 0, 5) < 0.5 ? -1.0 : 1.0;
+  var word = 0.5 + 0.5 * wave(part, 0.24 + 0.09 * chance(turn + move.m1a_1 | 0, 4));
+  var side = chance(turn + move.m1a_1 | 0, 5) < 0.5 ? -1.0 : 1.0;
   sitWith(_this__u8e3s4, move, time, talks ? 0.6 : 1.2);
   if (talks) {
-    _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), (0.12 + 0.42 * word) * on);
+    _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), (0.12 + 0.42 * word) * on);
     var _index_0__fvwizt = Bend_HEAD_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) - (3.0 + 6.0 * word) * on);
-    _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 6.0 * side * on);
+    _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) - (3.0 + 6.0 * word) * on);
+    _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 6.0 * side * on);
     var _index_0__fvwizt_0 = Bend_EARS_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + 5.0 * word * on);
-    if (chance(turn + move.u1a_1 | 0, 6) < 0.5 && !move.q1a_1) {
-      _this__u8e3s4.i1a(Bend_FRONT_RIGHT_UP_getInstance(), (0.12 + 0.04 * word) * on);
-      _this__u8e3s4.i1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), -0.05 + 0.12 * on);
+    _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + 5.0 * word * on);
+    if (chance(turn + move.m1a_1 | 0, 6) < 0.5 && !move.i1a_1) {
+      _this__u8e3s4.a1a(Bend_FRONT_RIGHT_UP_getInstance(), (0.12 + 0.04 * word) * on);
+      _this__u8e3s4.a1a(Bend_FRONT_RIGHT_FORWARD_getInstance(), -0.05 + 0.12 * on);
     }
   } else {
-    var nod = chance(turn + move.u1a_1 | 0, 7) < 0.5;
-    _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), (nod ? 5.0 : 21.0) * side * on);
+    var nod = chance(turn + move.m1a_1 | 0, 7) < 0.5;
+    _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), (nod ? 5.0 : 21.0) * side * on);
     if (nod) {
       var _index_0__fvwizt_1 = Bend_HEAD_getInstance();
-      _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) + 8.0 * bump(part / 0.4 % 1.0) * on);
+      _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) + 8.0 * bump(part / 0.4 % 1.0) * on);
     }
-    _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.14);
-    _this__u8e3s4.i1a(Bend_EARS_getInstance(), -13.0 * on);
-    _this__u8e3s4.i1a(Bend_SMILE_getInstance(), 0.4 * on);
+    _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.14);
+    _this__u8e3s4.a1a(Bend_EARS_getInstance(), -13.0 * on);
+    _this__u8e3s4.a1a(Bend_SMILE_getInstance(), 0.4 * on);
   }
 }
 function whisper(_this__u8e3s4, move, time) {
-  var told = move.t1a_1 - 1.15;
-  var laugh = during(time, told, move.t1a_1, 0.2);
+  var told = move.l1a_1 - 1.15;
+  var laugh = during(time, told, move.l1a_1, 0.2);
   attend_0(_this__u8e3s4, move, time);
-  if (move.s1a_1.t12_1) {
+  if (move.k1a_1.h12_1) {
     var near = ease(time / 0.5) * ease((told + 0.1 - time) / 0.3);
-    var touch = move.s1a_1.v12_1;
+    var touch = move.k1a_1.j12_1;
     reach(_this__u8e3s4, move, near, touch.rv(VOID, touch.ov_1 + 0.06));
     var _index_0__fvwizt = Bend_SHIFT_getInstance();
-    _this__u8e3s4.i1a(_index_0__fvwizt, _this__u8e3s4.z1a(_index_0__fvwizt) + 0.06 * near);
-    _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), 13.0 * near);
-    _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), 10.0 * near);
-    _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), (0.1 + 0.11 * wave(time, 0.23)) * near);
-    _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.0 - 0.45 * near);
+    _this__u8e3s4.a1a(_index_0__fvwizt, _this__u8e3s4.r1a(_index_0__fvwizt) + 0.06 * near);
+    _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), 13.0 * near);
+    _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), 10.0 * near);
+    _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), (0.1 + 0.11 * wave(time, 0.23)) * near);
+    _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.0 - 0.45 * near);
     return enjoyIt(_this__u8e3s4, laugh, 0.4);
   }
   var on = ease((time - 0.25) / 0.35) * ease((told - time) / 0.2);
-  _this__u8e3s4.i1a(Bend_HEAD_TURN_getInstance(), -25.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TURN_getInstance(), -25.0 * on);
   var _index_0__fvwizt_0 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_0, _this__u8e3s4.z1a(_index_0__fvwizt_0) + 3.0 * on);
-  _this__u8e3s4.i1a(Bend_HEAD_TILT_getInstance(), -9.0 * on);
-  _this__u8e3s4.i1a(Bend_GAZE_getInstance(), 13.0 * on);
-  _this__u8e3s4.i1a(Bend_EAR_RIGHT_TURN_getInstance(), 14.0 * wave(time, 0.6) * on);
-  _this__u8e3s4.i1a(Bend_EYES_getInstance(), 1.0 + 0.2 * ease((time - 0.6 * told) / 0.3) * on);
+  _this__u8e3s4.a1a(_index_0__fvwizt_0, _this__u8e3s4.r1a(_index_0__fvwizt_0) + 3.0 * on);
+  _this__u8e3s4.a1a(Bend_HEAD_TILT_getInstance(), -9.0 * on);
+  _this__u8e3s4.a1a(Bend_GAZE_getInstance(), 13.0 * on);
+  _this__u8e3s4.a1a(Bend_EAR_RIGHT_TURN_getInstance(), 14.0 * wave(time, 0.6) * on);
+  _this__u8e3s4.a1a(Bend_EYES_getInstance(), 1.0 + 0.2 * ease((time - 0.6 * told) / 0.3) * on);
   var shake = wave(time, 0.16) * laugh;
   var _index_0__fvwizt_1 = Bend_HEAD_TILT_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_1, _this__u8e3s4.z1a(_index_0__fvwizt_1) + 7.0 * shake);
-  _this__u8e3s4.i1a(Bend_BODY_getInstance(), 2.0 * shake);
-  _this__u8e3s4.i1a(Bend_EARS_getInstance(), 18.0 * laugh);
+  _this__u8e3s4.a1a(_index_0__fvwizt_1, _this__u8e3s4.r1a(_index_0__fvwizt_1) + 7.0 * shake);
+  _this__u8e3s4.a1a(Bend_BODY_getInstance(), 2.0 * shake);
+  _this__u8e3s4.a1a(Bend_EARS_getInstance(), 18.0 * laugh);
   var _index_0__fvwizt_2 = Bend_HEAD_getInstance();
-  _this__u8e3s4.i1a(_index_0__fvwizt_2, _this__u8e3s4.z1a(_index_0__fvwizt_2) - 6.0 * laugh);
-  _this__u8e3s4.i1a(Bend_MOUTH_getInstance(), 0.4 * laugh);
+  _this__u8e3s4.a1a(_index_0__fvwizt_2, _this__u8e3s4.r1a(_index_0__fvwizt_2) - 6.0 * laugh);
+  _this__u8e3s4.a1a(Bend_MOUTH_getInstance(), 0.4 * laugh);
   if (laugh > 0.0) {
     enjoyIt(_this__u8e3s4, laugh);
   }
@@ -15995,12 +16048,12 @@ function *rest_0($this, $completion) {
   // Inline function 'kotlin.collections.random' call
   var this_0 = listOf([PetAction_DANGLE_getInstance(), PetAction_DANGLE_getInstance(), PetAction_GROOM_getInstance(), PetAction_SIT_getInstance()]);
   var action = random_0(this_0, Default_getInstance());
-  yield* $this.s1l_1.xt(action, Default_getInstance().qe(3500n, 7000n), $this.m1l_1 * 0.4, $completion);
+  yield* $this.k1l_1.xt(action, Default_getInstance().qe(3500n, 7000n), $this.e1l_1 * 0.4, $completion);
   return Unit_instance;
 }
 function *explore($this, $completion) {
   yield* wander($this, PetAction_WALK_getInstance(), $completion);
-  yield* $this.s1l_1.yt(PetAction_LOOK_getInstance(), Default_getInstance().qe(1400n, 2800n), VOID, $completion);
+  yield* $this.k1l_1.yt(PetAction_LOOK_getInstance(), Default_getInstance().qe(1400n, 2800n), VOID, $completion);
   return Unit_instance;
 }
 function *play_0($this, $completion) {
@@ -16011,19 +16064,19 @@ function *play_0($this, $completion) {
   var _iterator__ex2g4s = tmp0.i1();
   while (_iterator__ex2g4s.j1()) {
     var element = _iterator__ex2g4s.k1();
-    if (element.h19($this.n1l_1)) {
+    if (element.y18($this.f1l_1)) {
       destination.e1(element);
     }
   }
   // Inline function 'kotlin.collections.random' call
   var game = random_0(destination, Default_getInstance());
-  yield* $this.s1l_1.wt($this.s1l_1.zt(new PetAnswer(game, Default_getInstance().qe(fromInt(game.gu_1.n2_1), add(numberToLong(game.gu_1.o2_1), 1n)))), $completion);
+  yield* $this.k1l_1.wt($this.k1l_1.zt(new PetAnswer(game, Default_getInstance().qe(fromInt(game.gu_1.n2_1), add(numberToLong(game.gu_1.o2_1), 1n)))), $completion);
   if (Default_getInstance().b2(3) === 0)
     yield* wander($this, PetAction_RUN_getInstance(), $completion);
   return Unit_instance;
 }
 function *wander($this, action, $completion) {
-  var tmp0_elvis_lhs = $this.r1l_1.bt();
+  var tmp0_elvis_lhs = $this.j1l_1.bt();
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return Unit_instance;
@@ -16033,7 +16086,7 @@ function *wander($this, action, $completion) {
   var at = tmp;
   var unit = $this.size / 1.45;
   var room = roundToInt(unit * 0.6);
-  if ($this.l1l_1 <= imul(2, room))
+  if ($this.d1l_1 <= imul(2, room))
     return Unit_instance;
   // Inline function 'kotlin.collections.List' call
   // Inline function 'kotlin.collections.MutableList' call
@@ -16044,7 +16097,7 @@ function *wander($this, action, $completion) {
     do {
       var index = inductionVariable;
       inductionVariable = inductionVariable + 1 | 0;
-      var tmp$ret$4 = Default_getInstance().oe(room, $this.l1l_1 - room | 0);
+      var tmp$ret$4 = Default_getInstance().oe(room, $this.d1l_1 - room | 0);
       list.e1(tmp$ret$4);
     }
      while (inductionVariable < 6);
@@ -16073,12 +16126,12 @@ function *wander($this, action, $completion) {
     tmp$ret$5 = maxElem;
   }
   var to = tmp$ret$5;
-  yield* $this.s1l_1.lv(new PetSpot(at.pt_1, to), action, VOID, $completion);
+  yield* $this.k1l_1.lv(new PetSpot(at.pt_1, to), action, VOID, $completion);
   return Unit_instance;
 }
 function DayPet$live$slambda_0($slept, this$0, $next) {
   var i = new DayPet$live$slambda($slept, this$0, $next);
-  var l = ($this$launch, $completion) => i.wz($this$launch, $completion);
+  var l = ($this$launch, $completion) => i.vz($this$launch, $completion);
   l.$arity = 1;
   return l;
 }
@@ -16113,18 +16166,18 @@ function putBone($this, m, joint) {
       do {
         var i = inductionVariable;
         inductionVariable = inductionVariable + 1 | 0;
-        $this.j1n_1[at + i | 0] = (i % 5 | 0) === 0 ? 1.0 : 0.0;
+        $this.z1m_1[at + i | 0] = (i % 5 | 0) === 0 ? 1.0 : 0.0;
       }
        while (inductionVariable <= 15);
     return Unit_instance;
   }
-  var place = $this.g1n_1.q1i(joint);
+  var place = $this.w1m_1.i1i(joint);
   var inductionVariable_0 = 0;
   if (inductionVariable_0 <= 11)
     do {
       var i_0 = inductionVariable_0;
       inductionVariable_0 = inductionVariable_0 + 1 | 0;
-      $this.j1n_1[at + i_0 | 0] = m[i_0];
+      $this.z1m_1[at + i_0 | 0] = m[i_0];
     }
      while (inductionVariable_0 <= 11);
   var inductionVariable_1 = 0;
@@ -16132,10 +16185,10 @@ function putBone($this, m, joint) {
     do {
       var row = inductionVariable_1;
       inductionVariable_1 = inductionVariable_1 + 1 | 0;
-      $this.j1n_1[(at + 12 | 0) + row | 0] = m[12 + row | 0] - m[row] * place.n1i_1 - m[4 + row | 0] * place.o1i_1 - m[8 + row | 0] * place.p1i_1;
+      $this.z1m_1[(at + 12 | 0) + row | 0] = m[12 + row | 0] - m[row] * place.f1i_1 - m[4 + row | 0] * place.g1i_1 - m[8 + row | 0] * place.h1i_1;
     }
      while (inductionVariable_1 <= 2);
-  $this.j1n_1[at + 15 | 0] = 1.0;
+  $this.z1m_1[at + 15 | 0] = 1.0;
 }
 function turned($this, turn, tilt, m) {
   var a = turn * 3.141592653589793 / 180;
@@ -16158,10 +16211,10 @@ function turned($this, turn, tilt, m) {
       var y = m[column + 1 | 0];
       var z = m[column + 2 | 0];
       var w = m[column + 3 | 0];
-      $this.k1n_1[column] = cosA * x + sinA * z;
-      $this.k1n_1[column + 1 | 0] = sinB * sinA * x + cosB * y - sinB * cosA * z + (0.4 - cosB * 0.4) * w;
-      $this.k1n_1[column + 2 | 0] = -cosB * sinA * x + sinB * y + cosB * cosA * z - sinB * 0.4 * w;
-      $this.k1n_1[column + 3 | 0] = w;
+      $this.a1n_1[column] = cosA * x + sinA * z;
+      $this.a1n_1[column + 1 | 0] = sinB * sinA * x + cosB * y - sinB * cosA * z + (0.4 - cosB * 0.4) * w;
+      $this.a1n_1[column + 2 | 0] = -cosB * sinA * x + sinB * y + cosB * cosA * z - sinB * 0.4 * w;
+      $this.a1n_1[column + 3 | 0] = w;
     }
      while (!(column === last));
 }
@@ -16179,6 +16232,156 @@ function _init_properties_Figure_kt__f9ax18() {
     var this_0 = get_entries_4();
     JOINTS = copyToArray(this_0);
   }
+}
+function canReact_0($this, action) {
+  return !listOf([PetAction_AWAY_getInstance(), PetAction_HELD_getInstance(), PetAction_LEAP_getInstance(), PetAction_FALL_getInstance(), PetAction_CLIMB_getInstance(), PetAction_PEEK_getInstance()]).y1(action);
+}
+function interrupt_0($this, first) {
+  var tmp0_safe_receiver = $this.n1n_1;
+  if (tmp0_safe_receiver == null)
+    null;
+  else {
+    tmp0_safe_receiver.th();
+  }
+  $this.o1n_1 = false;
+  var tmp = $this;
+  tmp.n1n_1 = launch($this.h1n_1, VOID, VOID, PageBrain$interrupt$slambda_0(first, $this));
+}
+function *live_0($this, $completion) {
+  var steps = 0;
+  while (!$this.k1n_1.st().equals(PetAction_AWAY_getInstance())) {
+    steps = steps + 1 | 0;
+    if ((steps % 12 | 0) === 0) {
+      $this.j1n_1.hz($this.i1n_1.jt());
+    }
+    yield* act_1($this, $completion);
+  }
+  return Unit_instance;
+}
+function *act_1($this, $completion) {
+  var tmp0_elvis_lhs = $this.i1n_1.bt();
+  var tmp;
+  if (tmp0_elvis_lhs == null) {
+    return yield* drop_0($this, $completion);
+  } else {
+    tmp = tmp0_elvis_lhs;
+  }
+  var spot = tmp;
+  var step = $this.j1n_1.mx_1.my(spot, $this.i1n_1.jt());
+  if (step instanceof Rest)
+    yield* $this.k1n_1.yt(step.oy_1, step.py_1, VOID, $completion);
+  else {
+    if (step instanceof Beg)
+      yield* $this.k1n_1.wt($this.k1n_1.zt(step.ny_1), $completion);
+    else {
+      if (step instanceof Meet)
+        yield* $this.l1n_1.fz(step, $completion);
+      else {
+        if (step instanceof Call)
+          yield* $this.l1n_1.ez(step.yy_1, $completion);
+        else {
+          if (step instanceof Go) {
+            if (!step.wy_1.equals(PetAction_LEAP_getInstance()))
+              yield* $this.k1n_1.lv(step.xy_1, step.wy_1, VOID, $completion);
+            else if (!(yield* $this.k1n_1.tv(step.xy_1, VOID, $completion))) {
+              vanish_0($this);
+            }
+          } else {
+            if (equals(step, Duck_instance))
+              if (spot.pt_1.oz_1.equals(LedgeKind_FLOOR_getInstance()))
+                yield* $this.k1n_1.yt(PetAction_CROUCH_getInstance(), 1200n, VOID, $completion);
+              else
+                yield* duck($this, $completion);
+            else {
+              noWhenBranchMatchedException();
+            }
+          }
+        }
+      }
+    }
+  }
+  return Unit_instance;
+}
+function *duck($this, $completion) {
+  $this.k1n_1.ut(PetAction_PEEK_getInstance());
+  yield* $this.i1n_1.hw(0.55, 450n, $completion);
+  yield* $this.k1n_1.wt(1500n, $completion);
+  yield* climbOver_0($this, $completion);
+  return Unit_instance;
+}
+function *climbOver_0($this, $completion) {
+  $this.k1n_1.ut(PetAction_CLIMB_getInstance(), VOID, 750n);
+  yield* $this.i1n_1.hw(0.0, 750n, $completion);
+  if (!(yield* $this.k1n_1.aw(0.0, VOID, $completion))) {
+    vanish_0($this);
+  }
+  return Unit_instance;
+}
+function *drop_0($this, $completion) {
+  if (!(yield* $this.k1n_1.yv(VOID, $completion))) {
+    vanish_0($this);
+  }
+  return Unit_instance;
+}
+function vanish_0($this) {
+  $this.i1n_1.gw(false);
+  $this.k1n_1.ut(PetAction_AWAY_getInstance());
+}
+function PageBrain$come$slambda_0($to, $from, this$0) {
+  var i = new PageBrain$come$slambda($to, $from, this$0);
+  var l = ($completion) => i.xz($completion);
+  l.$arity = 0;
+  return l;
+}
+function PageBrain$climbOver$ref_0(p0) {
+  var i = new PageBrain$climbOver$ref(p0);
+  var l = ($completion) => i.xz($completion);
+  l.callableName = 'climbOver';
+  l.$arity = 0;
+  return l;
+}
+function PageBrain$tapped$slambda_0(this$0) {
+  var i = new PageBrain$tapped$slambda(this$0);
+  var l = ($completion) => i.xz($completion);
+  l.$arity = 0;
+  return l;
+}
+function PageBrain$stroked$slambda_0(this$0, $at) {
+  var i = new PageBrain$stroked$slambda(this$0, $at);
+  var l = ($completion) => i.xz($completion);
+  l.$arity = 0;
+  return l;
+}
+function PageBrain$dropped$slambda_0(this$0) {
+  var i = new PageBrain$dropped$slambda(this$0);
+  var l = ($completion) => i.xz($completion);
+  l.$arity = 0;
+  return l;
+}
+function PageBrain$drop$ref_0(p0) {
+  var i = new PageBrain$drop$ref(p0);
+  var l = ($completion) => i.xz($completion);
+  l.callableName = 'drop';
+  l.$arity = 0;
+  return l;
+}
+function PageBrain$greeted$slambda_0(this$0, $plan, $by) {
+  var i = new PageBrain$greeted$slambda(this$0, $plan, $by);
+  var l = ($completion) => i.xz($completion);
+  l.$arity = 0;
+  return l;
+}
+function PageBrain$leftBy$slambda_0(this$0) {
+  var i = new PageBrain$leftBy$slambda(this$0);
+  var l = ($completion) => i.xz($completion);
+  l.$arity = 0;
+  return l;
+}
+function PageBrain$interrupt$slambda_0($first, this$0) {
+  var i = new PageBrain$interrupt$slambda($first, this$0);
+  var l = ($this$launch, $completion) => i.vz($this$launch, $completion);
+  l.$arity = 1;
+  return l;
 }
 function PagePack$onGreet$lambda(_unused_var__etf5q3, _unused_var__etf5q3_0) {
   return null;
@@ -16199,15 +16402,15 @@ function Anchor_initEntries() {
   Anchor_TOP_instance = new Anchor('TOP', 2);
 }
 function _set_feetY__eedni2($this, value) {
-  $this.h1m_1 = value - base($this, $this.f1m_1);
+  $this.z1l_1 = value - base($this, $this.x1l_1);
 }
 function _get_feetY__hmqsze($this) {
-  return base($this, $this.f1m_1) + $this.h1m_1;
+  return base($this, $this.x1l_1) + $this.z1l_1;
 }
 function lookAt($this, across, up) {
   // Inline function 'kotlin.math.hypot' call
   if (hypot(across, up) < 7.0) {
-    $this.a1m_1.c1k(across, up, $this.vt());
+    $this.s1l_1.u1j(across, up, $this.vt());
   }
 }
 function endOfFall($this, to) {
@@ -16216,14 +16419,14 @@ function endOfFall($this, to) {
     tmp = null;
   } else {
     // Inline function 'kotlin.let' call
-    tmp = fresh($this, to).pt_1.sz_1;
+    tmp = fresh($this, to).pt_1.rz_1;
   }
   var tmp1_elvis_lhs = tmp;
-  return tmp1_elvis_lhs == null ? $this.b1m_1.q1m_1 + $this.y1l_1 : tmp1_elvis_lhs;
+  return tmp1_elvis_lhs == null ? $this.t1l_1.i1m_1 + $this.q1l_1 : tmp1_elvis_lhs;
 }
 function attach_0($this, to) {
   var at = _get_feetY__hmqsze($this);
-  $this.f1m_1 = to;
+  $this.x1l_1 = to;
   _set_feetY__eedni2($this, at);
 }
 function base($this, of) {
@@ -16233,10 +16436,10 @@ function base($this, of) {
       tmp = 0.0;
       break;
     case 1:
-      tmp = $this.b1m_1.q1m_1;
+      tmp = $this.t1l_1.i1m_1;
       break;
     case 2:
-      tmp = $this.b1m_1.p1m_1;
+      tmp = $this.t1l_1.h1m_1;
       break;
     default:
       noWhenBranchMatchedException();
@@ -16245,20 +16448,20 @@ function base($this, of) {
   return tmp;
 }
 function anchorOf($this, ledge) {
-  return ledge.pz_1.equals(LedgeKind_FLOOR_getInstance()) ? Anchor_FLOOR_getInstance() : Anchor_PAGE_getInstance();
+  return ledge.oz_1.equals(LedgeKind_FLOOR_getInstance()) ? Anchor_FLOOR_getInstance() : Anchor_PAGE_getInstance();
 }
 function fresh($this, spot) {
-  return spot.pt_1.pz_1.equals(LedgeKind_FLOOR_getInstance()) ? new PetSpot($this.b1m_1.a1n(), spot.qt_1) : spot;
+  return spot.pt_1.oz_1.equals(LedgeKind_FLOOR_getInstance()) ? new PetSpot($this.t1l_1.q1m(), spot.qt_1) : spot;
 }
 function ledges($this) {
   // Inline function 'kotlin.collections.filter' call
-  var tmp0 = $this.b1m_1.n1m_1;
+  var tmp0 = $this.t1l_1.f1m_1;
   // Inline function 'kotlin.collections.filterTo' call
   var destination = ArrayList.x1();
   var _iterator__ex2g4s = tmp0.i1();
   while (_iterator__ex2g4s.j1()) {
     var element = _iterator__ex2g4s.k1();
-    if (element.u1n_1 >= $this.c1m_1 * 0.72 && element.t1n_1 > $this.b1m_1.p1m_1 + $this.c1m_1 * 0.9 && element.t1n_1 < $this.b1m_1.q1m_1 - $this.c1m_1 * 0.3) {
+    if (element.t1o_1 >= $this.u1l_1 * 0.72 && element.s1o_1 > $this.t1l_1.h1m_1 + $this.u1l_1 * 0.9 && element.s1o_1 < $this.t1l_1.i1m_1 - $this.u1l_1 * 0.3) {
       destination.e1(element);
     }
   }
@@ -16272,10 +16475,10 @@ function ledges($this) {
     var tmp$ret$5 = asLedge($this, item);
     destination_0.e1(tmp$ret$5);
   }
-  return plus_2(destination_0, $this.b1m_1.a1n());
+  return plus_2(destination_0, $this.t1l_1.q1m());
 }
 function asLedge($this, $receiver) {
-  return new Ledge(($receiver.s1n_1 - $receiver.r1n_1 | 0) > $this.c1m_1 * 1.5 ? LedgeKind_BAR_getInstance() : LedgeKind_ICON_getInstance(), $receiver.r1n_1, $receiver.s1n_1, $receiver.t1n_1);
+  return new Ledge(($receiver.r1o_1 - $receiver.q1o_1 | 0) > $this.u1l_1 * 1.5 ? LedgeKind_BAR_getInstance() : LedgeKind_ICON_getInstance(), $receiver.q1o_1, $receiver.r1o_1, $receiver.s1o_1);
 }
 function *animate($this, millis, step, $completion) {
   if (millis <= 0n)
@@ -16287,7 +16490,7 @@ function *animate($this, millis, step, $completion) {
     var cancellable = new CancellableContinuationImpl(intercepted(uCont), 1);
     cancellable.uj();
     var own = new Motion($this.vt(), millis, step, cancellable);
-    $this.d1m_1 = own;
+    $this.v1l_1 = own;
     cancellable.jk(PageWalker$animate$lambda($this, own));
     return cancellable.ek();
   });
@@ -16298,40 +16501,40 @@ function smooth($this, progress) {
 }
 function PageWalker$go$lambda($jump, $millis, this$0, $startX, $side, $startY, $off) {
   return (done) => {
-    var now = $jump.d18(done * toNumber($millis) / 1000.0);
-    this$0.g1m_1 = $startX + $side * now.nv_1;
-    this$0.h1m_1 = $startY - this$0.c1m_1 * now.ov_1 + $off * done;
+    var now = $jump.u17(done * toNumber($millis) / 1000.0);
+    this$0.y1l_1 = $startX + $side * now.nv_1;
+    this$0.z1l_1 = $startY - this$0.u1l_1 * now.ov_1 + $off * done;
     return Unit_instance;
   };
 }
 function PageWalker$go$lambda_0(this$0, $stride, $startX, $to, $side, $millis) {
   return (done) => {
-    this$0.g1m_1 = $stride == null ? $startX + ($to.qt_1 - $startX) * creptAt(done) : $startX + $side * $stride.z17($stride.y17(done * toNumber($millis) / 1000.0));
+    this$0.y1l_1 = $stride == null ? $startX + ($to.qt_1 - $startX) * creptAt(done) : $startX + $side * $stride.q17($stride.p17(done * toNumber($millis) / 1000.0));
     var tmp = this$0;
-    var tmp0_safe_receiver = this$0.e1m_1;
+    var tmp0_safe_receiver = this$0.w1l_1;
     var tmp_0;
     if (tmp0_safe_receiver == null) {
       tmp_0 = null;
     } else {
       // Inline function 'kotlin.let' call
       // Inline function 'kotlin.math.roundToInt' call
-      var this_0 = this$0.g1m_1;
+      var this_0 = this$0.y1l_1;
       var tmp$ret$2 = roundToInt(this_0);
       tmp_0 = new PetSpot(tmp0_safe_receiver.pt_1, tmp$ret$2);
     }
-    tmp.e1m_1 = tmp_0;
+    tmp.w1l_1 = tmp_0;
     return Unit_instance;
   };
 }
 function PageWalker$sink$lambda(this$0, $start, $to) {
   return (done) => {
-    this$0.i1m_1 = $start + ($to - $start) * smooth(this$0, done);
+    this$0.a1m_1 = $start + ($to - $start) * smooth(this$0, done);
     return Unit_instance;
   };
 }
 function PageWalker$hang$lambda(this$0, $start, $end) {
   return (done) => {
-    this$0.h1m_1 = $start + ($end - $start) * smooth(this$0, done);
+    this$0.z1l_1 = $start + ($end - $start) * smooth(this$0, done);
     return Unit_instance;
   };
 }
@@ -16341,16 +16544,16 @@ function PageWalker$fall$lambda(this$0, $startX, $to, $startY, $endY) {
     var tmp0_safe_receiver = $to;
     var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.qt_1;
     var tmp2_elvis_lhs = tmp1_safe_receiver == null ? null : tmp1_safe_receiver;
-    tmp.g1m_1 = $startX + ((tmp2_elvis_lhs == null ? $startX : tmp2_elvis_lhs) - $startX) * done;
-    this$0.h1m_1 = $startY + ($endY - $startY) * done * done;
+    tmp.y1l_1 = $startX + ((tmp2_elvis_lhs == null ? $startX : tmp2_elvis_lhs) - $startX) * done;
+    this$0.z1l_1 = $startY + ($endY - $startY) * done * done;
     return Unit_instance;
   };
 }
 function PageWalker$animate$lambda(this$0, $own) {
   return (it) => {
     var tmp;
-    if (this$0.d1m_1 === $own) {
-      this$0.d1m_1 = null;
+    if (this$0.v1l_1 === $own) {
+      this$0.v1l_1 = null;
       tmp = Unit_instance;
     }
     return Unit_instance;
@@ -16376,7 +16579,7 @@ function meetingNames() {
   var _iterator__ex2g4s = tmp0.i1();
   while (_iterator__ex2g4s.j1()) {
     var element = _iterator__ex2g4s.k1();
-    if (!element.r13_1.equals(PetManner_ASLEEP_getInstance())) {
+    if (!element.g13_1.equals(PetManner_ASLEEP_getInstance())) {
       destination.e1(element);
     }
   }
@@ -16396,13 +16599,13 @@ function meetingNames() {
 }
 function PetDuo$together$slambda$slambda_1($what, this$0) {
   var i = new PetDuo$together$slambda$slambda($what, this$0);
-  var l = ($this$launch, $completion) => i.wz($this$launch, $completion);
+  var l = ($this$launch, $completion) => i.vz($this$launch, $completion);
   l.$arity = 1;
   return l;
 }
 function PetDuo$together$slambda$slambda_2($what, this$0) {
   var i = new PetDuo$together$slambda$slambda_0($what, this$0);
-  var l = ($this$launch, $completion) => i.wz($this$launch, $completion);
+  var l = ($this$launch, $completion) => i.vz($this$launch, $completion);
   l.$arity = 1;
   return l;
 }
@@ -16416,7 +16619,7 @@ function leaderOf($this, meeting) {
     var element = _iterator__ex2g4s.k1();
     var a = element.rd();
     var b = element.sd();
-    if (meeting.r16(a.l1o_1, b.l1o_1)) {
+    if (meeting.h16(a.j1p_1, b.j1p_1)) {
       destination.e1(element);
     }
   }
@@ -16432,34 +16635,34 @@ function leaderOf($this, meeting) {
 }
 function *meet_0($this, meeting, leader, $completion) {
   var other = leader === $this.left ? $this.right : $this.left;
-  var _destruct__k2r9zo = $this.left.n1o_1.g1m_1 <= $this.right.n1o_1.g1m_1 ? to($this.left, $this.right) : to($this.right, $this.left);
+  var _destruct__k2r9zo = $this.left.l1p_1.y1l_1 <= $this.right.l1p_1.y1l_1 ? to($this.left, $this.right) : to($this.right, $this.left);
   var first = _destruct__k2r9zo.rd();
   var second = _destruct__k2r9zo.sd();
   var _iterator__ex2g4s = listOf([first, second]).i1();
   while (_iterator__ex2g4s.j1()) {
     var pet = _iterator__ex2g4s.k1();
-    if (pet.n1o_1.bt() == null) {
-      var tmp = $this.d1p_1.a1n();
+    if (pet.l1p_1.bt() == null) {
+      var tmp = $this.b1q_1.q1m();
       // Inline function 'kotlin.math.roundToInt' call
-      var this_0 = pet.n1o_1.g1m_1;
+      var this_0 = pet.l1p_1.y1l_1;
       var tmp$ret$0 = roundToInt(this_0);
-      pet.n1o_1.fw(new PetSpot(tmp, tmp$ret$0));
+      pet.l1p_1.fw(new PetSpot(tmp, tmp$ret$0));
     }
   }
-  var gap = meeting.s16(first.l1o_1, first.z1o(), second.l1o_1, second.z1o());
+  var gap = meeting.i16(first.j1p_1, first.x1p(), second.j1p_1, second.x1p());
   var tmp_0;
   if (meeting.equals(PetMeeting_CHASE_getInstance())) {
     var tmp_1 = gap / 2;
-    var tmp0 = first.z1o();
+    var tmp0 = first.x1p();
     // Inline function 'kotlin.comparisons.maxOf' call
-    var b = second.z1o();
+    var b = second.x1p();
     tmp_0 = tmp_1 + Math.max(tmp0, b) * 0.7;
   } else {
-    tmp_0 = $this.c1p_1 / 2.0;
+    tmp_0 = $this.a1q_1 / 2.0;
   }
   var middle = tmp_0;
   yield* together($this, PetDuo$meet$slambda_1($this, middle, first, gap), $completion);
-  var tmp0_elvis_lhs = leader.n1o_1.bt();
+  var tmp0_elvis_lhs = leader.l1p_1.bt();
   var tmp_2;
   if (tmp0_elvis_lhs == null) {
     return Unit_instance;
@@ -16467,7 +16670,7 @@ function *meet_0($this, meeting, leader, $completion) {
     tmp_2 = tmp0_elvis_lhs;
   }
   var host = tmp_2;
-  var tmp1_elvis_lhs = other.n1o_1.x1n();
+  var tmp1_elvis_lhs = other.l1p_1.w1o();
   var tmp_3;
   if (tmp1_elvis_lhs == null) {
     return Unit_instance;
@@ -16475,7 +16678,7 @@ function *meet_0($this, meeting, leader, $completion) {
     tmp_3 = tmp1_elvis_lhs;
   }
   var visitor = tmp_3;
-  var tmp2_elvis_lhs = leader.n1o_1.x1n();
+  var tmp2_elvis_lhs = leader.l1p_1.w1o();
   var tmp_4;
   if (tmp2_elvis_lhs == null) {
     return Unit_instance;
@@ -16483,16 +16686,16 @@ function *meet_0($this, meeting, leader, $completion) {
     tmp_4 = tmp2_elvis_lhs;
   }
   var hostNeighbor = tmp_4;
-  var planner = new PetPlanner(host, leader.l1o_1, leader.z1o(), visitor, clock());
-  var millis = meeting.s13_1.o2_1 > 0 ? fromInt(meeting.s13_1.o2_1) : 0n;
-  if (!planner.f19(meeting, true, Default_getInstance().b2(1000), millis))
+  var planner = new PetPlanner(host, leader.j1p_1, leader.x1p(), visitor, clock());
+  var millis = meeting.h13_1.o2_1 > 0 ? fromInt(meeting.h13_1.o2_1) : 0n;
+  if (!planner.w18(meeting, true, Default_getInstance().b2(1000), millis))
     return Unit_instance;
-  var plan = planner.e19();
+  var plan = planner.v18();
   yield* together($this, PetDuo$meet$slambda_2(leader, plan, visitor, hostNeighbor), $completion);
   return Unit_instance;
 }
 function *goTo($this, $receiver, x, $completion) {
-  var tmp0_elvis_lhs = $receiver.n1o_1.bt();
+  var tmp0_elvis_lhs = $receiver.l1p_1.bt();
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return Unit_instance;
@@ -16500,9 +16703,9 @@ function *goTo($this, $receiver, x, $completion) {
     tmp = tmp0_elvis_lhs;
   }
   var at = tmp;
-  if (abs(at.qt_1 - x | 0) < $receiver.z1o() * 0.06)
+  if (abs(at.qt_1 - x | 0) < $receiver.x1p() * 0.06)
     return Unit_instance;
-  yield* $receiver.p1o_1.lv(new PetSpot(at.pt_1, x), abs(at.qt_1 - x | 0) > 2.5 * $receiver.z1o() ? PetAction_RUN_getInstance() : PetAction_WALK_getInstance(), VOID, $completion);
+  yield* $receiver.n1p_1.lv(new PetSpot(at.pt_1, x), abs(at.qt_1 - x | 0) > 2.5 * $receiver.x1p() ? PetAction_RUN_getInstance() : PetAction_WALK_getInstance(), VOID, $completion);
   return Unit_instance;
 }
 function *rest_1($this, $completion) {
@@ -16516,31 +16719,31 @@ function PetDuo$onPlay$lambda(it) {
 }
 function PetDuo$play$slambda_0(this$0, $name, $meeting, $leader) {
   var i = new PetDuo$play$slambda(this$0, $name, $meeting, $leader);
-  var l = ($this$launch, $completion) => i.wz($this$launch, $completion);
+  var l = ($this$launch, $completion) => i.vz($this$launch, $completion);
   l.$arity = 1;
   return l;
 }
 function PetDuo$meet$slambda_1(this$0, $middle, $first, $gap) {
   var i = new PetDuo$meet$slambda(this$0, $middle, $first, $gap);
-  var l = (it, $completion) => i.r1p(it, $completion);
+  var l = (it, $completion) => i.p1q(it, $completion);
   l.$arity = 1;
   return l;
 }
 function PetDuo$meet$slambda_2($leader, $plan, $visitor, $hostNeighbor) {
   var i = new PetDuo$meet$slambda_0($leader, $plan, $visitor, $hostNeighbor);
-  var l = (it, $completion) => i.r1p(it, $completion);
+  var l = (it, $completion) => i.p1q(it, $completion);
   l.$arity = 1;
   return l;
 }
 function PetDuo$rest$slambda_0(this$0) {
   var i = new PetDuo$rest$slambda(this$0);
-  var l = (it, $completion) => i.r1p(it, $completion);
+  var l = (it, $completion) => i.p1q(it, $completion);
   l.$arity = 1;
   return l;
 }
 function PetDuo$together$slambda_0($what, this$0) {
   var i = new PetDuo$together$slambda($what, this$0);
-  var l = ($this$coroutineScope, $completion) => i.z1p($this$coroutineScope, $completion);
+  var l = ($this$coroutineScope, $completion) => i.x1q($this$coroutineScope, $completion);
   l.$arity = 1;
   return l;
 }
@@ -16558,7 +16761,7 @@ function jointNames() {
   var _iterator__ex2g4s = this_0.i1();
   while (_iterator__ex2g4s.j1()) {
     var item = _iterator__ex2g4s.k1();
-    var tmp$ret$2 = item.u1i_1;
+    var tmp$ret$2 = item.m1i_1;
     destination.e1(tmp$ret$2);
   }
   // Inline function 'kotlin.collections.toTypedArray' call
@@ -16576,7 +16779,7 @@ function natureOf(kind) {
   // Inline function 'kotlin.js.unsafeCast' call
   // Inline function 'kotlin.js.asDynamic' call
   // Inline function 'kotlin.collections.map' call
-  var this_0 = [$this$run.e14_1, $this$run.f14_1, $this$run.g14_1, $this$run.h14_1];
+  var this_0 = [$this$run.u13_1, $this$run.v13_1, $this$run.w13_1, $this$run.x13_1];
   // Inline function 'kotlin.collections.mapTo' call
   var destination = ArrayList.p1(this_0.length);
   var inductionVariable = 0;
@@ -16593,14 +16796,14 @@ function dayOf(id, kind) {
   _init_properties_PetPage_kt__q2whek();
   var pet = kindOf(kind);
   var day = new PetDay(fromInt(id), pet);
-  var today = Companion_instance_1.h15().m15_1;
+  var today = Companion_instance_1.x14().c15_1;
   // Inline function 'kotlin.collections.mutableListOf' call
   var parts = ArrayList.x1();
   var minute = 0;
   while (minute < 1440) {
-    var part = day.r15(new PetMoment(today, minute), pet.bv_1);
+    var part = day.h15(new PetMoment(today, minute), pet.bv_1);
     // Inline function 'kotlin.comparisons.minOf' call
-    var a = part.e15_1;
+    var a = part.u14_1;
     var end = Math.min(a, 1440);
     // Inline function 'kotlin.text.lowercase' call
     // Inline function 'kotlin.js.asDynamic' call
@@ -16608,7 +16811,7 @@ function dayOf(id, kind) {
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
     // Inline function 'kotlin.collections.plusAssign' call
-    var element = [part.d15_1.f3_1.toLowerCase(), end];
+    var element = [part.t14_1.f3_1.toLowerCase(), end];
     parts.e1(element);
     minute = end;
   }
@@ -16618,14 +16821,14 @@ function dayOf(id, kind) {
 function PetPage$lambda(this$0) {
   return (from, to) => {
     // Inline function 'kotlin.collections.find' call
-    var tmp0 = this$0.g1q_1;
+    var tmp0 = this$0.e1r_1;
     var tmp$ret$1;
     $l$block: {
       // Inline function 'kotlin.collections.firstOrNull' call
       var _iterator__ex2g4s = tmp0.i1();
       while (_iterator__ex2g4s.j1()) {
         var element = _iterator__ex2g4s.k1();
-        if (element.i1q_1 === to) {
+        if (element.g1r_1 === to) {
           tmp$ret$1 = element;
           break $l$block;
         }
@@ -16633,21 +16836,21 @@ function PetPage$lambda(this$0) {
       tmp$ret$1 = null;
     }
     var tmp0_safe_receiver = tmp$ret$1;
-    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.m1q_1;
-    return tmp1_safe_receiver == null ? null : tmp1_safe_receiver.o11(from);
+    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.k1r_1;
+    return tmp1_safe_receiver == null ? null : tmp1_safe_receiver.o1o(from);
   };
 }
 function PetPage$lambda_0(this$0) {
   return (id) => {
     // Inline function 'kotlin.collections.find' call
-    var tmp0 = this$0.g1q_1;
+    var tmp0 = this$0.e1r_1;
     var tmp$ret$1;
     $l$block: {
       // Inline function 'kotlin.collections.firstOrNull' call
       var _iterator__ex2g4s = tmp0.i1();
       while (_iterator__ex2g4s.j1()) {
         var element = _iterator__ex2g4s.k1();
-        if (element.i1q_1 === id) {
+        if (element.g1r_1 === id) {
           tmp$ret$1 = element;
           break $l$block;
         }
@@ -16655,8 +16858,8 @@ function PetPage$lambda_0(this$0) {
       tmp$ret$1 = null;
     }
     var tmp0_safe_receiver = tmp$ret$1;
-    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.m1q_1;
-    return tmp1_safe_receiver == null ? null : tmp1_safe_receiver.ey();
+    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.k1r_1;
+    return tmp1_safe_receiver == null ? null : tmp1_safe_receiver.g1o();
   };
 }
 function RoamingPet$mind$lambda(it) {
@@ -16728,9 +16931,6 @@ initMetadataForLambda(PetBrain$tapped$slambda, VOID, VOID, [0]);
 initMetadataForLambda(PetBrain$stroked$slambda, VOID, VOID, [0]);
 initMetadataForLambda(PetBrain$onScreenChanged$slambda, VOID, VOID, [0]);
 initMetadataForLambda(PetBrain$become$slambda, VOID, VOID, [0]);
-initMetadataForLambda(PetBrain$greeted$slambda, VOID, VOID, [0]);
-initMetadataForLambda(PetBrain$leftBy$slambda, VOID, VOID, [0]);
-initMetadataForLambda(PetBrain$leftBy$slambda_0, VOID, VOID, [0]);
 initMetadataForLambda(PetBrain$interrupt$slambda, VOID, VOID, [1]);
 initMetadataForLambda(PetBrain$comeBackSoon$slambda, VOID, VOID, [1]);
 initMetadataForLambda(PetBrain$flee$slambda, VOID, VOID, [0]);
@@ -16840,11 +17040,23 @@ initMetadataForLambda(DayPet$live$slambda, VOID, VOID, [1]);
 initMetadataForClass(DayPet, 'DayPet', VOID, VOID, VOID, [0, 1]);
 initMetadataForCompanion(Companion_14);
 initMetadataForClass(Figure, 'Figure');
+initMetadataForLambda(PageBrain$come$slambda, VOID, VOID, [0]);
+initMetadataForFunctionReference(PageBrain$climbOver$ref, VOID, VOID, [0]);
+initMetadataForLambda(PageBrain$tapped$slambda, VOID, VOID, [0]);
+initMetadataForLambda(PageBrain$stroked$slambda, VOID, VOID, [0]);
+initMetadataForLambda(PageBrain$dropped$slambda, VOID, VOID, [0]);
+initMetadataForFunctionReference(PageBrain$drop$ref, VOID, VOID, [0]);
+initMetadataForLambda(PageBrain$greeted$slambda, VOID, VOID, [0]);
+initMetadataForLambda(PageBrain$leftBy$slambda, VOID, VOID, [0]);
+initMetadataForLambda(PageBrain$interrupt$slambda, VOID, VOID, [1]);
+initMetadataForClass(PageBrain, 'PageBrain', VOID, VOID, VOID, [0]);
 initMetadataForClass(PageLedge, 'PageLedge');
 initMetadataForClass(PageSight, 'PageSight', PageSight);
 initMetadataForClass(PagePack, 'PagePack');
 initMetadataForClass(Anchor, 'Anchor');
 initMetadataForClass(Motion, 'Motion');
+protoOf(PageWalker).cw = enter;
+protoOf(PageWalker).dw = get_company;
 initMetadataForClass(PageWalker, 'PageWalker', VOID, VOID, [PetBody], [0, 4, 2]);
 initMetadataForClass(StagePet, 'StagePet');
 initMetadataForLambda(PetDuo$together$slambda$slambda, VOID, VOID, [1]);

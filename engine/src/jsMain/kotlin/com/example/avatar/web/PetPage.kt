@@ -2,7 +2,6 @@
 
 package com.example.avatar.web
 
-import com.example.avatar.pet.PetAction
 import com.example.avatar.pet.PetBrain
 import com.example.avatar.pet.PetCoat
 import com.example.avatar.pet.PetDay
@@ -17,6 +16,7 @@ import com.example.avatar.pet.PetNature
 import com.example.avatar.pet.PetPart
 import com.example.avatar.pose.PetGaze
 import com.example.avatar.pose.PetJoint
+import kotlin.math.roundToInt
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -97,14 +97,7 @@ class PetPage
     /** Tells all pets that something has moved. */
     fun notice()
     {
-        for (pet in pets) pet.brain.onEvent(PetEvent.SCREEN_CHANGED)
-    }
-
-    /** While this is set every pet goes home and stays there. */
-    fun setBusy(busy: Boolean)
-    {
-        sight.busy = busy
-        notice()
+        for (pet in pets) pet.brain.groundMoved()
     }
 
     /** Nobody can help looking at something that moves. */
@@ -119,7 +112,7 @@ class PetPage
     }
 }
 
-/** A pet that comes and goes on the page. */
+/** A pet that walks about on the page, once it was asked to [come]. */
 @JsExport
 class RoamingPet internal constructor(
     val id: Int, val kind: String, val size: Double, friends: Array<Int>, private val page: PetPage
@@ -133,7 +126,7 @@ class RoamingPet internal constructor(
         memory.value = PetMemory(trust = 0.75f, likes = friends.associate { "pet_$it" to 5 })
         energy = PetEnergy.PLAYFUL
     }
-    internal val brain = PetBrain(scope, walker, mind, 3_600_000)
+    internal val brain = PageBrain(scope, walker, mind)
     private val figure = Figure(kindOf(kind), gaze, brain.hand)
 
     val bones: FloatArray get() = figure.bones
@@ -148,14 +141,15 @@ class RoamingPet internal constructor(
 
     /** How many pixels of it are hidden behind the edge it stands on. */
     val hidden: Double get() = walker.hidden.toDouble()
-    val isShown: Boolean get() = walker.shown && brain.state.value.action != PetAction.AWAY
+    val isShown: Boolean get() = walker.shown
     val isBusy: Boolean get() = figure.isBusy
     val doing: String get() = brain.state.value.run { duet?.meeting?.name ?: reaction?.name ?: action.name }.lowercase()
 
-    fun start() = brain.start()
+    /** Walks in over the floor. [from] has to be a place that nobody sees. */
+    fun come(from: Double, to: Double) = brain.come(from.roundToInt(), to.roundToInt())
 
-    /** Comes at once if it is away. */
-    fun call() = brain.onEvent(PetEvent.CALLED)
+    /** Is gone at once, for when nobody sees it any more. */
+    fun leave() = brain.leave()
 
     fun move(time: Double) = walker.tick(time)
     fun draw(time: Double) = figure.draw(brain.state.value, time.toLong())
@@ -165,31 +159,31 @@ class RoamingPet internal constructor(
 
     fun touch(x: Double, y: Double) = brain.hand.touch(fromPicture(x.toFloat(), y.toFloat()))
     fun stroke(x: Double, y: Double) = brain.hand.move(fromPicture(x.toFloat(), y.toFloat()))
-    fun letGo() = brain.onEvent(PetEvent.LET_GO)
+    fun letGo() = brain.hand.letGo()
 
     fun tap()
     {
-        brain.onEvent(PetEvent.TAP)
+        brain.tapped()
         page.onTaken(number)
     }
 
     fun rest()
     {
         brain.hand.rest()
-        brain.onEvent(PetEvent.LONG_PRESS)
+        brain.stroked()
         page.onTaken(number)
     }
 
     fun pickUp()
     {
-        brain.onEvent(PetEvent.PICKED_UP)
+        brain.pickedUp()
         page.onTaken(number)
         walker.lift()
     }
 
     /** Moves the feet of a pet that is held to a place in the window. */
     fun carry(x: Double, y: Double) = walker.carry(x.toFloat(), y.toFloat())
-    fun drop() = brain.onEvent(PetEvent.DROPPED)
+    fun drop() = brain.dropped()
 }
 
 /** A pet in its room, which can be turned around. */

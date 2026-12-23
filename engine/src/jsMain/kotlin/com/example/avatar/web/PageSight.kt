@@ -26,9 +26,6 @@ internal class PageSight
     var top = 0
     var floor = 0
 
-    /** The user wants the page for themselves. */
-    var busy = false
-
     val screen get() = Box(0, top, width, floor)
     val floorLedge get() = Ledge(LedgeKind.FLOOR, 0, width, floor)
 }
@@ -37,7 +34,6 @@ internal class PageSight
 internal class PagePack(val sight: PageSight)
 {
     private val pets = linkedMapOf<Long, PageWalker>()
-    private var lastCame: Long? = null
     val seen = SeenMeetings()
     val place = PetPlace.HOME
 
@@ -54,16 +50,6 @@ internal class PagePack(val sight: PageSight)
 
     fun othersThan(id: Long): List<Neighbor> =
         pets.values.filter { it.id != id }.mapNotNull { it.asNeighbor()?.copy(with = busyWith(it.id)) }
-
-    fun shownBesides(id: Long): Int = pets.values.count { it.id != id && it.shown }
-
-    fun enter(gap: Long): Boolean
-    {
-        val now = clock()
-        val isFree = lastCame.let { it == null || now - it >= gap }
-        if (isFree) lastCame = now
-        return isFree
-    }
 
     /** Nobody can help looking when another one moves close by. */
     fun onMoved(mover: PageWalker)

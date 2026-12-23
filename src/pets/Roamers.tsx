@@ -4,7 +4,8 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Group } from 'three'
 import { PetPage, sizeOf, type RoamingPet } from '@/engine/pet-engine.mjs'
 import { damp, isNear, journey, useWorld } from '@/lib/journey'
-import { isSeen } from '@/world/view'
+import { edgeAtRest } from '@/world/CameraRig'
+import { edgeOf, isSeen } from '@/world/view'
 import { Figure } from './figure'
 import { PETS } from './kinds'
 import { PetBody } from './PetBody'
@@ -16,6 +17,19 @@ const PICTURE_WIDTH = 1.45
 /** The floor of the engine. Everything else is measured from there. */
 const FLOOR = 4000
 
+/** They walk in when the page is so near to their chapter. Then the camera is nearly where it wants to be. */
+const ARRIVES = 0.3
+/**
+ * How each of [PETS] comes in: from the left (-1) or the right (1), how far it goes from the middle to that side, and
+ * after how many milliseconds. The big ones go first and further, so nobody has to walk around anybody.
+ */
+const ENTRANCES = [
+  { side: -1, far: 0.27, wait: 0 }, { side: 1, far: 0.3, wait: 250 },
+  { side: -1, far: 0.72, wait: 900 }, { side: 1, far: 0.7, wait: 1200 },
+]
+/** From its middle to the tip of its nose or tail, in lengths of the pet, with a little room to spare. */
+const HALF_A_PET = 0.95
+
 /** Something to stand on, measured from the middle of the floor. */
 export type Shelf = { left: number, right: number, y: number, z: number, air?: number, onLand?: () => void }
 
@@ -25,21 +39,19 @@ type Walker = { pet: RoamingPet, figure: Figure, hand: Hand, scale: number, shel
  * Pets that walk about on their own. Their brains are the app's own, see /engine: the shelves are what windows and
  * buttons are for the pets of the app.
  */
-export function Roamers({ chapter, origin, shelves, width, top, floorZ, size = 1, first = 0, gap = 2600, reach = 0.75 }: {
+export function Roamers({ chapter, origin, shelves, width, top, floorZ, size = 1, first = 0 }: {
   /** Where the middle of the floor is in the world. */
   chapter: number, origin: number, shelves: Shelf[], width: number, top: number, floorZ: number, size?: number,
-  /** Seconds before the first one comes, and milliseconds between them. */
-  first?: number, gap?: number,
-  /** They come when the page is so near to their chapter. */
-  reach?: number,
+  /** Milliseconds before the first one comes. */
+  first?: number,
 }) {
   const [walkers, setWalkers] = useState<Walker[]>([])
   const page = useMemo(() => new PetPage(), [])
   const box = useRef<Group>(null)
-  const calm = useWorld(state => state.calm)
   const ready = useWorld(state => state.ready)
   const camera = useThree(state => state.camera)
-  const isOut = useRef(false)
+  /** When they begin to come in, or null while nobody sees this place. */
+  const begins = useRef<number | null>(null)
 
   useEffect(() => {
     page.setView(Math.round(width * PIXELS), Math.round(FLOOR - top * PIXELS), FLOOR)
@@ -77,35 +89,34 @@ export function Roamers({ chapter, origin, shelves, width, top, floorZ, size = 1
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [page])
 
-  // They come when somebody can see them, one after the other.
-  useEffect(() => {
-    if (!ready || !walkers.length) return
-    const timers: number[] = []
-    const watch = window.setInterval(() => {
-      const near = isNear(chapter, reach)
-      if (near === isOut.current) {
-        if (near && !document.hidden) keepCompany(walkers)
-        return
-      }
-      isOut.current = near
-      page.setBusy(!near)
-      if (near && !calm) walkers.forEach(({ pet }, index) => {
-        timers.push(window.setTimeout(() => isOut.current && pet.call(), first * 1000 + index * gap))
-      })
-    }, 400)
-    for (const { pet } of walkers) pet.start()
-    return () => {
-      clearInterval(watch)
-      timers.forEach(clearTimeout)
-    }
-  }, [ready, walkers, page, chapter, calm, first, gap, reach])
+  useEffect(() => () => walkers.forEach(({ pet }) => pet.leave()), [walkers])
+
+  /** Sends in everybody who isn't there: two from the left and two from the right, from where the picture ends. */
+  const comeIn = (time: number) => {
+    begins.current ??= time + first
+    walkers.forEach(({ pet, scale }, index) => {
+      const { side, far, wait } = ENTRANCES[index]
+      if (pet.isShown || time < begins.current! + wait) return
+      const rest = edgeAtRest(chapter, side, floorZ) - origin
+      const now = edgeOf(camera, side, floorZ) - origin
+      const from = side * (Math.max(side * rest, side * now) + HALF_A_PET * scale)
+      const to = side * far * Math.min(width / 2, side * rest - scale / 2)
+      pet.come((from + width / 2) * PIXELS, (to + width / 2) * PIXELS)
+    })
+  }
 
   useFrame((_, step) => {
     if (!box.current) return
     const shown = isSeen(chapter)
     box.current.visible = shown
-    if (!shown) return
+    if (!shown) {
+      // Next time they come in again.
+      if (begins.current !== null) for (const { pet } of walkers) pet.leave()
+      begins.current = null
+      return
+    }
     const time = performance.now()
+    if (ready && isNear(chapter, ARRIVES)) comeIn(time)
     if (journey.pointer.clientX >= 0) {
       const at = pointAt(journey.pointer.clientX, journey.pointer.clientY, floorZ, camera)
       if (at) page.lookTo((at.x - origin + width / 2) * PIXELS, (top - at.y) * PIXELS)
@@ -138,13 +149,6 @@ export function Roamers({ chapter, origin, shelves, width, top, floorZ, size = 1
   })
 
   return <group ref={box}>{walkers.map(({ figure, hand }) => <PetBody key={figure.kind} figure={figure} hand={hand} />)}</group>
-}
-
-/** Pets go home when they like, but somebody should always be there. */
-function keepCompany(walkers: Walker[]) {
-  if (useWorld.getState().calm) return
-  const away = walkers.filter(({ pet }) => !pet.isShown)
-  if (walkers.length - away.length < 3 && Math.random() < 0.08) away[Math.floor(Math.random() * away.length)].pet.call()
 }
 
 function nearest(shelves: Shelf[], x: number, y: number) {

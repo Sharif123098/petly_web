@@ -25,7 +25,7 @@ export function HeroSet() {
       <FurryHeadline name="hero" chapter={0} origin={originOf(0)} left={LEFT} bottom={BOTTOM} scale={SCALE} color="#fffaf4" />
       {calm
         ? <Sitters chapter={0} origin={originOf(0)} seats={SEATS} size={1.3} />
-        : <Roamers chapter={0} origin={originOf(0)} shelves={SHELVES} width={9.4} top={TOP} floorZ={1.8} size={1.3} first={1.2} gap={2000} />}
+        : <Roamers chapter={0} origin={originOf(0)} shelves={SHELVES} width={9.4} top={TOP} floorZ={1.8} size={1.3} first={700} />}
     </group>
   )
 }

@@ -107,7 +107,7 @@ export function DesktopSet() {
       <Pane width={BAR_WIDE} height={BAR_HIGH} deep={1.1} picture={pictures.bar} color="#3a3272" position={[0, -BAR_HIGH / 2, 0.75]} corner={0.2} />
       {calm
         ? <Sitters chapter={1} origin={originOf(1)} seats={seats} size={1.12} />
-        : <Roamers chapter={1} origin={originOf(1)} shelves={shelves} width={11.4} top={5.4} floorZ={0.75} size={1.12} first={0.6} gap={1500} />}
+        : <Roamers chapter={1} origin={originOf(1)} shelves={shelves} width={11.4} top={5.4} floorZ={0.75} size={1.12} />}
     </group>
   )
 }

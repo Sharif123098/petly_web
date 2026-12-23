@@ -58,8 +58,8 @@ import {
   LinkedHashSet2tkztfx86kyx2 as LinkedHashSet,
   stackTraceToString2670q6lbhdojj as stackTraceToString,
   removeFirstOrNull15yg2tczrh8a7 as removeFirstOrNull,
-  Collection1k04j3hzsbod0 as Collection,
   KtList3hktaavzmj137 as KtList,
+  Collection1k04j3hzsbod0 as Collection,
   coerceIn302bduskdb54x as coerceIn,
   convertToInty04h231mmjoh as convertToInt,
   boxApply1qmzdb3dh90hg as boxApply,
@@ -4028,7 +4028,7 @@ initMetadataForClass(ScopeCoroutine, 'ScopeCoroutine', VOID, VOID, VOID, [0]);
 initMetadataForClass(Symbol, 'Symbol');
 initMetadataForClass(SetTimeoutBasedDispatcher, 'SetTimeoutBasedDispatcher', VOID, VOID, [Delay], [1]);
 initMetadataForObject(NodeDispatcher, 'NodeDispatcher', VOID, VOID, VOID, [1]);
-initMetadataForClass(MessageQueue, 'MessageQueue', VOID, VOID, [Collection, KtList]);
+initMetadataForClass(MessageQueue, 'MessageQueue', VOID, VOID, [KtList, Collection]);
 initMetadataForClass(ScheduledMessageQueue, 'ScheduledMessageQueue');
 initMetadataForClass(WindowMessageQueue, 'WindowMessageQueue');
 initMetadataForObject(Dispatchers, 'Dispatchers');
