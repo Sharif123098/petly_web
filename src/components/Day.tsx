@@ -66,7 +66,7 @@ export function Day() {
         return part
       })
     })))
-    const tick = () => { if (isNear(4, 0.56)) setMinute(Math.round((journey.hour % 24 + 24) % 24 * 60) % DAY) }
+    const tick = () => { if (isNear(4, 0.5)) setMinute(Math.round((journey.hour % 24 + 24) % 24 * 60) % DAY) }
     gsap.ticker.add(tick)
     return () => gsap.ticker.remove(tick)
   }, [])
@@ -95,10 +95,17 @@ export function Day() {
   useEffect(() => { input.current!.value = String(minute) }, [minute])
 
   const [knobX, knobY] = placeOf(minute, KNOB)
-  const rings = useMemo(() => days.map((parts, ring) => {
-    const levels = levelsOf(parts)
-    return { levels, path: ringOf(levels, RINGS[ring]) }
-  }), [days])
+  const rings = useMemo(() => days.map(levelsOf), [days])
+  const face = useMemo(() => (
+    <svg viewBox="-252 -252 504 504" aria-hidden="true">
+      {[0, 6, 12, 18].map(hour => {
+        const [x, y] = placeOf(hour * 60, 237)
+        return <text key={hour} x={x} y={y} className="dial-hour">{hour}</text>
+      })}
+      {rings.map((levels, ring) => <path key={ring} d={ringOf(levels, RINGS[ring])} className="dial-ring" />)}
+      <circle r={KNOB} className="dial-track" />
+    </svg>
+  ), [rings])
   const partAt = (parts: Part[]) => parts.find(it => it.until > minute) ?? parts[parts.length - 1]
   return (
     <section className="day">
@@ -109,16 +116,13 @@ export function Day() {
           <p data-depth="1.12">Dogs live by day. Cats and rabbits are up early and late. Guinea pigs nap whenever they like. This is today, and tomorrow is different. <strong className="try">Turn the clock.</strong></p>
         </div>
         <div className="dial" data-depth="1.24">
+          {face}
           <svg ref={dial} viewBox="-252 -252 504 504" onPointerDown={turn} onPointerMove={turn} aria-hidden="true">
-            {[0, 6, 12, 18].map(hour => {
-              const [x, y] = placeOf(hour * 60, 237)
-              return <text key={hour} x={x} y={y} className="dial-hour">{['0', '6', '12', '18'][hour / 6]}</text>
-            })}
-            {rings.map(({ levels, path }, ring) => {
+            <circle r="252" className="dial-area" />
+            {rings.map((levels, ring) => {
               const [x, y] = placeOf(minute, RINGS[ring] + 1 + levels[Math.floor(minute / STEP) % levels.length] * WIDE)
-              return <g key={ring}><path d={path} className="dial-ring" /><circle cx={x} cy={y} r="7.5" className="dial-pet" /></g>
+              return <circle key={ring} cx={x} cy={y} r="7.5" className="dial-pet" />
             })}
-            <circle r={KNOB} className="dial-track" />
             <line x1={placeOf(minute, 74)[0]} y1={placeOf(minute, 74)[1]} x2={knobX} y2={knobY} className="dial-hand" />
             <circle cx={knobX} cy={knobY} r="17" className="dial-knob" />
           </svg>

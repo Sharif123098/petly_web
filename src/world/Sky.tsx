@@ -109,7 +109,7 @@ export function Sky() {
 
   useFrame((state, step) => {
     state.gl.shadowMap.autoUpdate = false
-    state.gl.shadowMap.needsUpdate = beat.current++ % 2 === 0
+    if (beat.current++ % 2 === 0) state.gl.shadowMap.needsUpdate = true
     const at = journey.at
     const page = hourAt(at)
     // In "Their day" the visitor sets the clock. Whoever scrolls on takes it back.

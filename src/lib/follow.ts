@@ -35,6 +35,10 @@ export function followPage({ calm, scrollTo }: { calm: boolean, scrollTo: (y: nu
   // Behind the eye that opens, the browser paints all words once, so that it doesn't have to when they come.
   let isWarming = journey.opening === 0
   main.classList.toggle('is-warming', isWarming)
+  if (isWarming) for (const { parts } of stages) for (const { box } of parts) {
+    box.style.opacity = '0.5'
+    box.style.transform = 'translate3d(1px, 0, 0)'
+  }
 
   const measure = () => {
     const y = window.scrollY

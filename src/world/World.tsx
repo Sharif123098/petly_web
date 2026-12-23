@@ -49,16 +49,25 @@ async function prepareFor(set: Object3D, gl: WebGLRenderer, scene: Scene, camera
     const stop = addEffect(() => {
       stop()
       const hidden: Object3D[] = []
-      const show = (it: Object3D) => { if (!it.visible) { hidden.push(it); it.visible = true } }
+      const outside: Object3D[] = []
+      const show = (it: Object3D) => {
+        if (!it.visible) { hidden.push(it); it.visible = true }
+        // Neither the camera nor the sun looks there now, but both have to draw it.
+        if (it.frustumCulled) { outside.push(it); it.frustumCulled = false }
+      }
       set.visible = true
       const others = set.parent!.children.filter(it => it !== set && it.userData.isSet && it.visible)
       for (const other of others) other.visible = false
       set.traverse(show)
       gl.setScissorTest(true)
       gl.setScissor(0, 0, 1, 1)
+      gl.shadowMap.needsUpdate = true
       gl.render(scene, camera)
       gl.setScissorTest(false)
+      // The next picture needs the shadows of the others again.
+      gl.shadowMap.needsUpdate = true
       for (const it of hidden) it.visible = false
+      for (const it of outside) it.frustumCulled = true
       for (const other of others) other.visible = true
       set.userData.isReady = true
       resolve()
