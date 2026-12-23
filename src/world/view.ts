@@ -22,5 +22,11 @@ export function look(camera: Camera) {
   boxes.forEach((box, chapter) => { seen[chapter] = isNear(chapter) && frustum.intersectsBox(box) })
 }
 
+/** Where the picture ends on the floor: on the left (-1) or on the right (1), at a certain depth of the world. */
+export function edgeOf(camera: Camera, side: number, z: number) {
+  const m = matrix.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse).elements
+  return (side * (m[11] * z + m[15]) - m[8] * z - m[12]) / (m[0] - side * m[3])
+}
+
 /** Whether anything of this set can be in the picture. Nobody has to move or draw the others. */
 export const isSeen = (chapter: number) => seen[chapter]

@@ -19,6 +19,7 @@ const WALKS = [[3.2, 14], [2.6, -16], [1.3, -16], [1.6, -14], [2, 12], [2.6, -10
  * What the camera shows in each chapter. The words of the page keep to the rest of the window.
  *
  * @param way 0 where the chapter rests, less before that and more after it.
+ * @param isLow there is little room above and below the pets.
  */
 export function shots(chapter: number, way: number, isTall: boolean, isLow: boolean): Shot {
   const shot = restOf(chapter, isTall, isLow)

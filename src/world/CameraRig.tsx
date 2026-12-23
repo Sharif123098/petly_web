@@ -3,8 +3,8 @@ import { useFrame, useThree } from '@react-three/fiber'
 import { useRef } from 'react'
 import { PerspectiveCamera, Vector3 } from 'three'
 import { CHAPTERS, clamp, damp, journey, mix, smooth, useWorld } from '@/lib/journey'
-import { gapAfter } from './shots'
-import { focus, look as see, view } from './view'
+import { gapAfter, shots } from './shots'
+import { edgeOf, focus, look as see, view } from './view'
 
 /**
  * What the camera shows in a chapter: a box in the world, and the part of the window that the box fills. The rest of
@@ -22,9 +22,6 @@ export type Shot = {
   above: number
   lens: number
 }
-
-/** @param isLow there is little room above and below the pets, as on small laptops and phones that lie on their side. */
-export type Shots = (chapter: number, way: number, isTall: boolean, isLow: boolean) => Shot
 
 type View = { at: Vector3, from: Vector3, far: number, lens: number, x: number, y: number, reach: number }
 
@@ -46,7 +43,39 @@ function viewOf(shot: Shot, aspect: number, lookX: number, lookY: number, into: 
 
 const empty = (): View => ({ at: new Vector3(), from: new Vector3(), far: 10, lens: 30, x: 0, y: 0, reach: 7 })
 
-export function CameraRig({ shots }: { shots: Shots }) {
+/** Low windows have little room above and below the pets, as on small laptops and phones that lie on their side. */
+function shapeOf(width: number, height: number) {
+  const aspect = width / height
+  const isTall = aspect < 0.95
+  return { aspect, isTall, isLow: !isTall && height <= 760 }
+}
+
+/** @param x and [y] move the middle of the picture to this place of the window, from -1 to 1. */
+function aim(camera: PerspectiveCamera, at: Vector3, lens: number, aspect: number, x: number, y: number) {
+  camera.lookAt(at)
+  camera.fov = lens
+  camera.aspect = aspect
+  camera.near = 0.5
+  camera.far = 120
+  camera.updateProjectionMatrix()
+  camera.projectionMatrix.elements[8] = -x
+  camera.projectionMatrix.elements[9] = -y
+  camera.projectionMatrixInverse.copy(camera.projectionMatrix).invert()
+  camera.updateMatrixWorld()
+}
+
+const resting = new PerspectiveCamera()
+
+/** Where the picture ends while a chapter rests, see [edgeOf]. */
+export function edgeAtRest(chapter: number, side: number, z: number) {
+  const { aspect, isTall, isLow } = shapeOf(view.width, view.height)
+  const { at, from, lens, x, y } = viewOf(shots(chapter, 0, isTall, isLow), aspect, 0, 0, empty())
+  resting.position.copy(from)
+  aim(resting, at, lens, aspect, x, y)
+  return edgeOf(resting, side, z)
+}
+
+export function CameraRig() {
   const look = useRef({ x: 0, y: 0, at: 0, opening: 0 })
   const views = useRef([empty(), empty()])
   const camera = useThree(state => state.camera) as PerspectiveCamera
@@ -54,9 +83,7 @@ export function CameraRig({ shots }: { shots: Shots }) {
 
   useFrame((state, step) => {
     const { size } = state
-    const aspect = size.width / size.height
-    const isTall = aspect < 0.95
-    const isLow = !isTall && size.height <= 760
+    const { aspect, isTall, isLow } = shapeOf(size.width, size.height)
     const last = CHAPTERS.length - 1
     const now = look.current
     now.x = damp(now.x, calm ? 0 : journey.pointer.x, 2.5, step)
@@ -88,19 +115,10 @@ export function CameraRig({ shots }: { shots: Shots }) {
       camera.position.lerp(focus.at, 0.42 * (1 - open))
       camera.position.y += 0.5 * (1 - open)
     }
-    camera.lookAt(focus.at)
-    camera.fov = mix(a.lens, b.lens, way)
-    camera.aspect = aspect
-    camera.near = 0.5
-    camera.far = 120
-    camera.updateProjectionMatrix()
     focus.x = mix(a.x, b.x, way)
     // The end of the page pushes the world up, but not as fast as itself.
     focus.y = mix(a.y, b.y, way) + (calm ? 0 : journey.after * 0.9)
-    camera.projectionMatrix.elements[8] = -focus.x
-    camera.projectionMatrix.elements[9] = -focus.y
-    camera.projectionMatrixInverse.copy(camera.projectionMatrix).invert()
-    camera.updateMatrixWorld()
+    aim(camera, focus.at, mix(a.lens, b.lens, way), aspect, focus.x, focus.y)
     Object.assign(view, { width: size.width, height: size.height, pixels: size.height * state.viewport.dpr / (2 * Math.tan(camera.fov * Math.PI / 360)) })
     see(camera)
   }, -1)

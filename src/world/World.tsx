@@ -18,7 +18,6 @@ import { DesktopSet } from './sets/DesktopSet'
 import { HeroSet } from './sets/HeroSet'
 import { HomeSet } from './sets/HomeSet'
 import { TogetherSet } from './sets/TogetherSet'
-import { shots } from './shots'
 import { Smoother } from './Smoother'
 import { Sky } from './Sky'
 import { isSeen } from './view'
@@ -155,7 +154,7 @@ export default function World() {
       }}
       camera={{ fov: 30, near: 0.5, far: 120 }} eventSource={document.body} eventPrefix="client">
         <Heart />
-        <CameraRig shots={shots} />
+        <CameraRig />
         <Sky />
         <Floor />
         {drawing.smooths === 'after' && <Smoother />}
