@@ -1,6 +1,6 @@
 // Turns what the mouse or a finger does into taps, strokes and drags, as PetTouchView does in the app.
 import type { ThreeEvent } from '@react-three/fiber'
-import { view } from '@/world/CameraRig'
+import { view } from '@/world/view'
 import { Plane, Raycaster, Vector2, Vector3, type Camera } from 'three'
 
 /** Milliseconds after which a hand that keeps still strokes the pet. */

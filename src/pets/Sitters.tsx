@@ -3,7 +3,7 @@ import { useFrame } from '@react-three/fiber'
 import { useEffect, useRef, useState } from 'react'
 import type { Group } from 'three'
 import { HomePet, sizeOf } from '@/engine/pet-engine.mjs'
-import { isNear } from '@/lib/journey'
+import { isSeen } from '@/world/view'
 import { Figure } from './figure'
 import { PETS } from './kinds'
 import { PetBody } from './PetBody'
@@ -40,8 +40,8 @@ export function Sitters({ chapter, origin, seats, size = 1 }: { chapter: number,
     return () => { isGone = true }
   }, [origin, size])
 
-  useFrame((_, step) => {
-    const shown = isNear(chapter)
+  useFrame(({ camera }, step) => {
+    const shown = isSeen(chapter)
     if (box.current) box.current.visible = shown
     if (!shown) return
     const time = performance.now()
@@ -50,7 +50,7 @@ export function Sitters({ chapter, origin, seats, size = 1 }: { chapter: number,
       figure.position.set(x, y, z)
       home.draw(time, turn, 0)
       figure.pose(home.bones, home.root)
-      figure.groom(step)
+      figure.groom(step, camera)
     })
   })
 

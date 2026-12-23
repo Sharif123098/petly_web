@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Group } from 'three'
 import { PetPage, sizeOf, type RoamingPet } from '@/engine/pet-engine.mjs'
 import { damp, isNear, journey, useWorld } from '@/lib/journey'
+import { isSeen } from '@/world/view'
 import { Figure } from './figure'
 import { PETS } from './kinds'
 import { PetBody } from './PetBody'
@@ -97,9 +98,9 @@ export function Roamers({ chapter, origin, shelves, width, top, floorZ, size = 1
     }
   }, [ready, walkers, page, chapter, calm, first, gap])
 
-  useFrame((state, step) => {
+  useFrame((_, step) => {
     if (!box.current) return
-    const shown = isNear(chapter)
+    const shown = isSeen(chapter)
     box.current.visible = shown
     if (!shown) return
     const time = performance.now()
@@ -130,7 +131,7 @@ export function Roamers({ chapter, origin, shelves, width, top, floorZ, size = 1
       figure.position.set(x, y - hidden, wasShown ? damp(figure.position.z, deep, 7, step) : deep)
       pet.draw(time)
       figure.pose(pet.bones, pet.root)
-      figure.groom(step)
+      figure.groom(step, camera)
     }
   })
 

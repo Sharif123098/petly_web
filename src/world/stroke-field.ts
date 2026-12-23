@@ -1,5 +1,5 @@
 // Remembers for a while where a hand has gone over the furry letters, and in which direction.
-import { DataTexture, FloatType, LinearFilter, RGBAFormat, Vector2 } from 'three'
+import { DataTexture, DataUtils, HalfFloatType, LinearFilter, RGFormat, Vector2 } from 'three'
 
 const WIDE = 112
 const HIGH = 48
@@ -7,8 +7,10 @@ const HIGH = 48
 const LASTS = 1.6
 
 export class StrokeField {
-  private readonly numbers = new Float32Array(WIDE * HIGH * 4)
-  readonly texture = new DataTexture(this.numbers, WIDE, HIGH, RGBAFormat, FloatType)
+  private readonly numbers = new Float32Array(WIDE * HIGH * 2)
+  /** The same numbers in half the size, because many phones can't smooth bigger ones. */
+  private readonly halves = new Uint16Array(WIDE * HIGH * 2)
+  readonly texture = new DataTexture(this.halves, WIDE, HIGH, RGFormat, HalfFloatType)
   readonly from: Vector2
   readonly size: Vector2
   private last: { x: number, y: number } | null = null
@@ -47,7 +49,7 @@ export class StrokeField {
         const far = Math.hypot((i - middleX) / farX, (j - middleY) / farY)
         if (far >= 1) continue
         const share = (1 - far * far) ** 2 * push * 0.6
-        const at = (j * WIDE + i) * 4
+        const at = (j * WIDE + i) * 2
         this.numbers[at] += (dx - this.numbers[at]) * share
         this.numbers[at + 1] += (dy - this.numbers[at + 1]) * share
       }
@@ -58,12 +60,13 @@ export class StrokeField {
     if (this.isStill) return
     const keep = Math.exp(-seconds / LASTS)
     let most = 0
-    for (let at = 0; at < this.numbers.length; at += 4) {
+    for (let at = 0; at < this.numbers.length; at += 2) {
       this.numbers[at] *= keep
       this.numbers[at + 1] *= keep
       most = Math.max(most, Math.abs(this.numbers[at]), Math.abs(this.numbers[at + 1]))
     }
     this.isStill = most < 0.004
+    for (let at = 0; at < this.numbers.length; at++) this.halves[at] = DataUtils.toHalfFloat(this.numbers[at])
     this.texture.needsUpdate = true
   }
 }

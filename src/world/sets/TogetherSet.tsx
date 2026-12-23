@@ -8,6 +8,7 @@ import { NAMES, PAIRS, useStage } from '@/lib/stage'
 import { Figure } from '@/pets/figure'
 import { Floor } from '../Floor'
 import { originOf } from '../shots'
+import { isSeen } from '../view'
 
 const PIXELS = 100
 const PICTURE_WIDTH = 1.45
@@ -28,7 +29,7 @@ export function TogetherSet() {
     let duo: PetDuo | null = null
     let isGone = false
     const { kinds } = PAIRS[pair]
-    Promise.all(kinds.map((kind, index) => Figure.of(kind, index && kinds[0] === kinds[1] ? 'moon' : 'natural'))).then(figures => {
+    Promise.all(kinds.map((kind, index) => Figure.of(kind, { isClose: true, coat: index && kinds[0] === kinds[1] ? 'moon' : 'natural' }))).then(figures => {
       if (isGone) return
       // Small pets may be a little bigger here, or they would get lost on the stage.
       const biggest = Math.max(...kinds.map(sizeOf))
@@ -55,8 +56,8 @@ export function TogetherSet() {
     cast.duo.play(useStage.getState().wanted)
   }, [asked, cast])
 
-  useFrame((_, step) => {
-    const near = isNear(3)
+  useFrame(({ camera }, step) => {
+    const near = isSeen(3)
     if (box.current) box.current.visible = near
     if (!near || !cast) return
     // They say hello by themselves as soon as somebody sees them.
@@ -70,7 +71,7 @@ export function TogetherSet() {
       pet.draw(time)
       figure.position.set(pet.x / PIXELS - WIDTH / 2, -pet.y / PIXELS, index * 0.02)
       figure.pose(pet.bones, pet.root)
-      figure.groom(step)
+      figure.groom(step, camera)
     })
   })
 

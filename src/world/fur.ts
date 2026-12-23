@@ -1,9 +1,13 @@
 // Real fur: the same skin is drawn many times, each time a little further out, and only where a hair still is.
 import {
   Data3DTexture, InstancedBufferGeometry, LinearFilter, LinearMipmapLinearFilter, MeshLambertMaterial, RGFormat,
-  RepeatWrapping, Vector2, Vector3, type BufferGeometry, type IUniform, type Mesh, type Texture,
+  RepeatWrapping, Vector2, Vector3, type BufferGeometry, type Camera, type IUniform, type Mesh, type Texture,
 } from 'three'
 import { drawing } from './quality'
+import { view } from './view'
+
+/** The fur looks as if it had so many layers, however few there are. */
+const LAYERS = 22
 
 const VOXELS = 64
 const HAIRS = 13
@@ -87,6 +91,8 @@ export type FurLook = {
   root?: number
   /** How much light and dark hairs differ. */
   tuft?: number
+  /** Nobody can see the roots of hairs through all the others, so the first layer is so far out. */
+  start?: number
   /** Hairs look longest where this is smallest. */
   streak?: Vector3
   vertexColors?: boolean
@@ -96,13 +102,13 @@ export type FurLook = {
 
 export type FurUniforms = Record<
   'uStrands' | 'uShells' | 'uLength' | 'uDensity' | 'uFar' | 'uLay' | 'uNext' | 'uWipe' | 'uTime' | 'uField' | 'uFieldFrom' |
-  'uFieldSize' | 'uRim' | 'uSoft' | 'uRoot' | 'uTuft' | 'uStreak', IUniform
+  'uFieldSize' | 'uStart' | 'uRim' | 'uSoft' | 'uRoot' | 'uTuft' | 'uStreak', IUniform
 >
 
 export function furUniforms(look: FurLook): FurUniforms {
   return {
     uStrands: { value: strandTexture() },
-    uShells: { value: drawing.shells },
+    uShells: { value: LAYERS },
     uLength: { value: look.length },
     uDensity: { value: look.density },
     uFar: { value: look.far ?? 1 },
@@ -113,6 +119,7 @@ export function furUniforms(look: FurLook): FurUniforms {
     uField: { value: look.field?.texture ?? null },
     uFieldFrom: { value: look.field?.from ?? new Vector2() },
     uFieldSize: { value: look.field?.size ?? new Vector2(1, 1) },
+    uStart: { value: look.start ?? 0.16 },
     uRim: { value: 0.35 },
     uSoft: { value: look.soft ?? 0 },
     uRoot: { value: look.root ?? 0.66 },
@@ -132,13 +139,13 @@ export function furMaterial(look: FurLook, uniforms: FurUniforms, shells: boolea
   const wipes = !!look.map
   const field = !!look.field
   material.defines = {
-    ...material.defines, ...(shells && { FUR_SHELLS: '' }), ...(wipes && { FUR_WIPES: '' }), ...(field && { FUR_FIELD: '' }), ...(look.lengths && { FUR_LENGTHS: '' }),
+    ...material.defines, LAYERS: LAYERS.toFixed(1), ...(shells && { FUR_SHELLS: '' }), ...(drawing.isSimple && { FUR_SIMPLE: '' }), ...(wipes && { FUR_WIPES: '' }), ...(field && { FUR_FIELD: '' }), ...(look.lengths && { FUR_LENGTHS: '' }),
   }
   material.onBeforeCompile = shader => {
     Object.assign(shader.uniforms, uniforms)
     shader.vertexShader = shader.vertexShader
       .replace('#include <common>', `#include <common>
-        uniform float uShells, uLength, uFar;
+        uniform float uShells, uLength, uFar, uStart;
         uniform vec3 uLay;
         varying float vShell;
         varying vec3 vRest;
@@ -146,6 +153,14 @@ export function furMaterial(look: FurLook, uniforms: FurUniforms, shells: boolea
         varying float vFurry;
         #ifdef FUR_LENGTHS
           attribute float furry;
+        #endif
+        #ifdef FUR_SHELLS
+          // Light changes so little from one hair to the next that it is worked out for the corners only.
+          varying float vSun, vSky, vEdge;
+          struct DirectionalLight { vec3 direction; vec3 color; };
+          struct HemisphereLight { vec3 direction; vec3 skyColor; vec3 groundColor; };
+          uniform DirectionalLight directionalLights[1];
+          uniform HemisphereLight hemisphereLights[1];
         #endif`)
       .replace('#include <begin_vertex>', `
         vRest = position * uFar;
@@ -154,7 +169,7 @@ export function furMaterial(look: FurLook, uniforms: FurUniforms, shells: boolea
           vFurry = furry * 1.3;
         #endif
         #ifdef FUR_SHELLS
-          vShell = float(gl_InstanceID + 1) / uShells;
+          vShell = mix(uStart, 1.0, (float(gl_InstanceID) + 0.5) / (uShells - 0.5));
           // Hairs lie along the skin and never go back into it.
           vec3 along = uLay - normal * dot(normal, uLay);
           vec3 transformed = position + (normal * (1.0 - 0.3 * vShell) + along * vShell) * vShell * uLength * vFurry / uFar;
@@ -163,7 +178,13 @@ export function furMaterial(look: FurLook, uniforms: FurUniforms, shells: boolea
           vec3 transformed = position;
         #endif`)
       .replace('#include <project_vertex>', `#include <project_vertex>
-        vPlace = (modelMatrix * vec4(transformed, 1.0)).xyz;`)
+        vPlace = (modelMatrix * vec4(transformed, 1.0)).xyz;
+        #ifdef FUR_SHELLS
+          vec3 outwards = normalize(transformedNormal);
+          vSun = dot(outwards, directionalLights[0].direction);
+          vSky = 0.5 * dot(outwards, hemisphereLights[0].direction) + 0.5;
+          vEdge = 1.0 - max(dot(outwards, normalize(-mvPosition.xyz)), 0.0);
+        #endif`)
     shader.fragmentShader = shader.fragmentShader
       .replace('#include <common>', `#include <common>
         uniform mediump sampler3D uStrands;
@@ -175,8 +196,34 @@ export function furMaterial(look: FurLook, uniforms: FurUniforms, shells: boolea
         varying vec3 vRest;
         varying vec3 vPlace;
         varying float vFurry;
+        uniform float uShells, uStart;
+        #ifdef FUR_SHELLS
+          varying float vSun, vSky, vEdge;
+        #endif
         float furSheen = 0.0;`)
-      .replace('#include <map_fragment>', `#include <map_fragment>
+      .replace('#include <shadowmap_pars_fragment>', `#include <shadowmap_pars_fragment>
+        #if defined(FUR_SHELLS) && defined(FUR_SIMPLE) && defined(USE_SHADOWMAP)
+          // Hairs hide how hard the edge of a shadow is.
+          float furShadow(sampler2DShadow shadows, vec2 size, float intensity, float bias, float radius, vec4 at) {
+            return mix(1.0, texture(shadows, vec3(at.xy, at.z + bias) / at.w), intensity);
+          }
+          #define getShadow furShadow
+        #endif`)
+      .replace('#include <map_fragment>', `
+        vec3 lies = vec3(0.0);
+        #ifdef FUR_FIELD
+          vec2 comb = texture2D(uField, (vPlace.xy - uFieldFrom) / uFieldSize).xy;
+          comb += 0.10 * vec2(sin(uTime * 0.9 + vPlace.x * 1.7 + vPlace.y), sin(uTime * 0.7 + vPlace.x * 1.1));
+          lies = vec3(comb, 0.0);
+          furSheen += dot(comb, vec2(-0.12, 0.3)) * vShell;
+        #endif
+        #ifdef FUR_SHELLS
+          // Most of a layer is air, and nothing else is worked out there.
+          float hair = texture(uStrands, (vRest - lies * uLength * 1.7 * vShell * vShell) * uDensity, uSoft).r;
+          float thin = max(fwidth(hair) * 0.9, 0.16);
+          if (hair + 0.15 - vShell * 0.72 < -thin) discard;
+        #endif
+        #include <map_fragment>
         #ifdef FUR_WIPES
           if (uWipe > 0.0) {
             vec4 other = texture2D(uNext, vMapUv);
@@ -187,29 +234,40 @@ export function furMaterial(look: FurLook, uniforms: FurUniforms, shells: boolea
             furSheen += 1.4 * (1.0 - smoothstep(0.0, 0.09, abs(vRest.y + ragged - line)));
           }
         #endif
-        vec3 lies = vec3(0.0);
-        float flat3 = 0.0;
-        #ifdef FUR_FIELD
-          vec2 comb = texture2D(uField, (vPlace.xy - uFieldFrom) / uFieldSize).xy;
-          comb += 0.10 * vec2(sin(uTime * 0.9 + vPlace.x * 1.7 + vPlace.y), sin(uTime * 0.7 + vPlace.x * 1.1));
-          lies = vec3(comb, 0.0);
-          flat3 = min(length(comb), 1.0);
-          furSheen += dot(comb, vec2(-0.12, 0.3)) * vShell;
-        #endif
         // Light and dark hairs in streaks along the way they lie.
         vec3 streaks = (vRest - lies * uLength * 1.6 * vShell) * uDensity * uStreak;
         float tuft = texture(uStrands, streaks * 0.7).g;
         #ifdef FUR_SHELLS
-          float hair = texture(uStrands, (vRest - lies * uLength * 1.7 * vShell * vShell) * uDensity, uSoft).r;
-          float thin = max(fwidth(hair) * 0.9, 0.16);
-          diffuseColor.a = smoothstep(-thin, thin, hair + (tuft - 0.5) * 0.3 - vShell * 0.72);
-          if (diffuseColor.a < 0.01) discard;
+          float covers = smoothstep(-thin, thin, hair + (tuft - 0.5) * 0.3 - vShell * 0.72);
+          if (covers < 0.01) discard;
+          // Fewer layers have to cover more, or the fur would get thinner with them.
+          diffuseColor.a = 1.0 - pow(1.0 - covers, LAYERS * (1.0 - uStart) / uShells);
         #endif
         diffuseColor.rgb *= mix(mix(0.96, uRoot, min(vFurry, 1.0)), 1.04, pow(vShell, 0.75)) * (1.0 + (tuft - 0.6) * uTuft);
 `)
+      .replace('#include <lights_lambert_fragment>', `
+        #ifdef FUR_SHELLS
+          vec3 furLight = mix(hemisphereLights[0].groundColor, hemisphereLights[0].skyColor, vSky);
+          if (vSun > 0.0) {
+            float furLit = vSun;
+            #ifdef USE_SHADOWMAP
+              if (receiveShadow) furLit *= getShadow(directionalShadowMap[0], directionalLightShadows[0].shadowMapSize, directionalLightShadows[0].shadowIntensity,
+                directionalLightShadows[0].shadowBias, directionalLightShadows[0].shadowRadius, vDirectionalShadowCoord[0]);
+            #endif
+            furLight += directionalLights[0].color * furLit;
+          }
+          reflectedLight.directDiffuse = furLight * BRDF_Lambert(diffuseColor.rgb);
+        #else
+        #include <lights_lambert_fragment>`)
+      .replace('#include <lights_fragment_end>', `#include <lights_fragment_end>
+        #endif`)
       .replace('#include <opaque_fragment>', `
         // Light shines through the tips of the hairs at the outline.
-        float edge = pow(1.0 - saturate(dot(normalize(normal), normalize(vViewPosition))), 3.0);
+        #ifdef FUR_SHELLS
+          float edge = vEdge * vEdge * vEdge;
+        #else
+          float edge = pow(1.0 - saturate(dot(normalize(normal), normalize(vViewPosition))), 3.0);
+        #endif
         outgoingLight += (edge * uRim + furSheen) * vShell * diffuseColor.rgb;
         #include <opaque_fragment>`)
   }
@@ -218,21 +276,33 @@ export function furMaterial(look: FurLook, uniforms: FurUniforms, shells: boolea
 }
 
 /** The same shape, to be drawn once for every layer of fur. */
-export function shellsOf(geometry: BufferGeometry) {
+export function shellsOf(geometry: BufferGeometry, index = geometry.index) {
   const shells = new InstancedBufferGeometry()
-  shells.index = geometry.index
+  shells.index = index
   for (const [name, attribute] of Object.entries(geometry.attributes)) shells.setAttribute(name, attribute)
-  shells.instanceCount = drawing.shells
+  shells.instanceCount = LAYERS
   return shells
 }
 
-/** Keeps the number of layers up to date. */
-export function groomShells(mesh: Mesh, uniforms: FurUniforms) {
-  const geometry = mesh.geometry as InstancedBufferGeometry
-  geometry.instanceCount = drawing.shells
-  if (mesh.receiveShadow !== drawing.deepShadows) {
-    mesh.receiveShadow = drawing.deepShadows
-    ;(mesh.material as MeshLambertMaterial).needsUpdate = true
-  }
-  uniforms.uShells.value = drawing.shells
+/** How many layers hairs need that are [long] in the world, so that there are no gaps between them on the screen. */
+function layersFor(long: number, away: number, now: number) {
+  const { fur, most } = drawing.quality
+  const wanted = Math.min(most, Math.max(5, Math.ceil(long * view.pixels / away * fur * 0.84)))
+  // It doesn't go back and forth between two numbers while the camera moves.
+  return Math.abs(wanted - now) > 1 || wanted === most ? wanted : now
+}
+
+const middle = new Vector3()
+
+/**
+ * Gives fur as many layers as can be seen from the camera.
+ *
+ * @param meshes all that share these [uniforms]. The first one says how far away they are.
+ * @param size how much bigger the thing is than its fur says.
+ */
+export function groomShells(meshes: Mesh[], uniforms: FurUniforms, camera: Camera, size = 1) {
+  const away = middle.setFromMatrixPosition(meshes[0].matrixWorld).distanceTo(camera.position)
+  const layers = Math.min(drawing.quality.most, layersFor(uniforms.uLength.value * size, away, uniforms.uShells.value))
+  for (const mesh of meshes) (mesh.geometry as InstancedBufferGeometry).instanceCount = layers
+  uniforms.uShells.value = layers
 }

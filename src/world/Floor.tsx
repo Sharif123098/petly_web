@@ -6,10 +6,10 @@ import { daylight } from './daylight'
 
 /** A floor that nobody sees. It only carries shadows, and hides whatever is below it. */
 export function Floor({ size = 40 }: { size?: number }) {
-  const shade = useMemo(() => new ShadowMaterial({ transparent: true, opacity: 0.3 }), [])
+  const shade = useMemo(() => new ShadowMaterial({ transparent: true, opacity: 0.2 }), [])
   useFrame(() => {
     shade.color.copy(daylight.top).multiplyScalar(0.25)
-    shade.opacity = 0.34 - daylight.stars * 0.02
+    shade.opacity = 0.2 - daylight.stars * 0.01
   })
   return (
     <group rotation-x={-Math.PI / 2}>

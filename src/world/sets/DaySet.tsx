@@ -3,12 +3,13 @@ import { useFrame } from '@react-three/fiber'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Group } from 'three'
 import { dayOf, DayPet, sizeOf } from '@/engine/pet-engine.mjs'
-import { isNear, journey, useWorld } from '@/lib/journey'
+import { journey, useWorld } from '@/lib/journey'
 import { Figure } from '@/pets/figure'
 import { PETS } from '@/pets/kinds'
 import { Floor } from '../Floor'
 import { Pane } from '../Pane'
 import { originOf } from '../shots'
+import { isSeen } from '../view'
 import { type App, colorOf, paintWindow } from '../windows'
 
 const PIXELS = 100
@@ -45,8 +46,8 @@ export function DaySet() {
     return () => { isGone = true }
   }, [])
 
-  useFrame((_, step) => {
-    const near = isNear(4)
+  useFrame(({ camera }, step) => {
+    const near = isSeen(4)
     if (box.current) box.current.visible = near
     if (!near) return
     const time = performance.now()
@@ -59,7 +60,7 @@ export function DaySet() {
       day.draw(time)
       figure.position.set(place.x + day.x / PIXELS - (place.width - 0.2) / 2, place.y, place.z)
       figure.pose(day.bones, day.root)
-      figure.groom(step)
+      figure.groom(step, camera)
     })
   })
 

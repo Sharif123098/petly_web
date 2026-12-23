@@ -1,6 +1,6 @@
 // Loads the pets' models. tools/pack-pets.mjs makes these files from those of the app.
 import {
-  BufferAttribute, BufferGeometry, CanvasTexture, LinearFilter, LinearMipmapLinearFilter, SRGBColorSpace,
+  BufferAttribute, BufferGeometry, CanvasTexture, Color, LinearFilter, LinearMipmapLinearFilter, SRGBColorSpace,
   type Texture, type TypedArray,
 } from 'three'
 import { dye } from './dye'
@@ -12,7 +12,11 @@ type PartFile = {
   weights: Range, uv?: Range, index: Range,
 }
 export type Part = { name: PartFile['material'], far: number, geometry: BufferGeometry }
-export type Model = { kind: Kind, joints: string[], parts: Part[], coats: Map<Coat, Texture>, picture: ImageBitmap }
+export type Model = {
+  kind: Kind, joints: string[], parts: Part[], coats: Map<Coat, Texture>, picture: ImageBitmap,
+  /** See [simpleOf]. */
+  simple?: { geometry: BufferGeometry, corners: Uint16Array, colors: Map<Coat, BufferAttribute> },
+}
 
 const loading = new Map<Kind, Promise<Model>>()
 
@@ -126,4 +130,65 @@ export function coatOf(model: Model, coat: Coat) {
     model.coats.set(coat, texture)
   }
   return model.coats.get(coat)!
+}
+
+/**
+ * The fur of a pet that is small in the picture. In the model each little square has a corner of its own at every
+ * place, because it also has its own part of the texture. Here they share their corners, which are a quarter as
+ * many, and each corner knows its colour.
+ */
+export function simpleOf(model: Model, coat: Coat) {
+  const { geometry } = model.parts.find(it => it.name === 'fur')!
+  const { position, normal, skinIndex, skinWeight, furry } = geometry.attributes
+  if (!model.simple) {
+    const known = new Map<string, number>()
+    const firsts: number[] = []
+    const corners = new Uint16Array(position.count)
+    for (let i = 0; i < position.count; i++) {
+      const of = (it: typeof position) => Array.from(it.array.subarray(i * it.itemSize, (i + 1) * it.itemSize) as Uint8Array).join()
+      const key = [position, normal, skinIndex, skinWeight].map(it => of(it as typeof position)).join('|')
+      if (!known.has(key)) known.set(key, firsts.push(i) - 1)
+      corners[i] = known.get(key)!
+    }
+    const simple = new BufferGeometry()
+    for (const [name, all] of Object.entries({ position, normal, skinIndex, skinWeight, furry })) {
+      const size = all.itemSize
+      const some = new (all.array.constructor as Uint8ArrayConstructor)(firsts.length * size)
+      firsts.forEach((from, to) => some.set(all.array.subarray(from * size, (from + 1) * size) as Uint8Array, to * size))
+      simple.setAttribute(name, new BufferAttribute(some, size, all.normalized))
+    }
+    simple.setIndex(new BufferAttribute(Uint16Array.from(geometry.index!.array, it => corners[it]), 1))
+    model.simple = { geometry: simple, corners, colors: new Map() }
+  }
+  const { geometry: simple, corners, colors } = model.simple
+  if (!colors.has(coat)) colors.set(coat, colorsOf(geometry, coatOf(model, coat), corners, simple.attributes.position.count))
+  return { geometry: simple, color: colors.get(coat)! }
+}
+
+/** What the texture shows around each corner. */
+function colorsOf(geometry: BufferGeometry, texture: Texture, corners: Uint16Array, count: number) {
+  const canvas = texture.image as HTMLCanvasElement
+  const { data, width, height } = canvas.getContext('2d')!.getImageData(0, 0, canvas.width, canvas.height)
+  const { uv, color } = geometry.attributes
+  const index = geometry.index!
+  const linear = Float32Array.from({ length: 256 }, (_, value) => new Color().setRGB(value / 255, 0, 0, SRGBColorSpace).r)
+  const sums = new Float32Array(count * 4)
+  for (let i = 0; i < index.count; i += 3) {
+    const [a, b, c] = [index.getX(i), index.getX(i + 1), index.getX(i + 2)]
+    const u = (uv.getX(a) + uv.getX(b) + uv.getX(c)) / 3
+    const v = (uv.getY(a) + uv.getY(b) + uv.getY(c)) / 3
+    for (const corner of [a, b, c]) {
+      const to = corners[corner] * 4
+      // Not at the very corner, where the next part of the texture begins.
+      for (const near of [0.25, 0.6]) {
+        const x = Math.min(width - 1, Math.floor((uv.getX(corner) + (u - uv.getX(corner)) * near) * width))
+        const y = Math.min(height - 1, Math.floor((uv.getY(corner) + (v - uv.getY(corner)) * near) * height))
+        for (let part = 0; part < 3; part++) sums[to + part] += linear[data[(y * width + x) * 4 + part]] * color.getComponent(corner, part)
+        sums[to + 3]++
+      }
+    }
+  }
+  const colors = new Uint16Array(count * 4)
+  for (let i = 0; i < colors.length; i++) colors[i] = i % 4 === 3 ? 65535 : 65535 * Math.min(1, sums[i] / sums[i - i % 4 + 3])
+  return new BufferAttribute(colors, 4, true)
 }

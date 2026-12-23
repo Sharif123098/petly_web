@@ -35,6 +35,7 @@ function canDraw() {
 /** Tells the world where on the page the visitor is. */
 function followPage() {
   let places: { from: number, to: number }[] = []
+  const end = document.querySelector('.after')!
   const measure = () => {
     const high = window.innerHeight
     places = CHAPTERS.map(id => {
@@ -49,6 +50,7 @@ function followPage() {
     places.forEach(({ from, to }, chapter) => {
       journey.local[chapter] = to > from ? clamp((y - from) / (to - from)) : y >= from ? 1 : 0
     })
+    journey.covered = end.getBoundingClientRect().top < -100
     const next = places.findIndex(({ from }) => y < from)
     if (next === 0) journey.at = 0
     else if (next < 0) journey.at = places.length - 1

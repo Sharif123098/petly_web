@@ -3,6 +3,7 @@ import { useFrame, useThree } from '@react-three/fiber'
 import { useRef } from 'react'
 import { PerspectiveCamera, Vector3 } from 'three'
 import { clamp, damp, ease, journey, mix, useWorld } from '@/lib/journey'
+import { focus, look as see, view } from './view'
 
 /**
  * What the camera shows in a chapter: a box in the world, and the part of the window that the box fills. The rest of
@@ -23,12 +24,6 @@ export type Shot = {
 
 /** @param isLow there is little room above and below the pets, as on small laptops and phones that lie on their side. */
 export type Shots = (chapter: number, local: number, isTall: boolean, isLow: boolean) => Shot
-
-/** What everybody looks at now. The sun throws its shadows there. */
-export const focus = { at: new Vector3(), reach: 7, x: 0, y: 0 }
-
-/** How big the picture of the world is on the page. */
-export const view = { width: 1, height: 1 }
 
 type View = { at: Vector3, from: Vector3, lens: number, x: number, y: number, reach: number }
 
@@ -57,7 +52,6 @@ export function CameraRig({ shots }: { shots: Shots }) {
 
   useFrame((state, step) => {
     const { size } = state
-    Object.assign(view, { width: size.width, height: size.height })
     const aspect = size.width / size.height
     const isTall = aspect < 0.95
     const isLow = !isTall && size.height <= 760
@@ -99,6 +93,8 @@ export function CameraRig({ shots }: { shots: Shots }) {
     camera.projectionMatrix.elements[9] = -focus.y
     camera.projectionMatrixInverse.copy(camera.projectionMatrix).invert()
     camera.updateMatrixWorld()
+    Object.assign(view, { width: size.width, height: size.height, pixels: size.height * state.viewport.dpr / (2 * Math.tan(camera.fov * Math.PI / 360)) })
+    see(camera)
   }, -1)
   return null
 }

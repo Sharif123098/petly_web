@@ -4,7 +4,7 @@ import gsap from 'gsap'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { CircleGeometry, type Group, Mesh, Vector3 } from 'three'
 import { HomePet, natureOf, sizeOf } from '@/engine/pet-engine.mjs'
-import { isNear, journey, useWorld } from '@/lib/journey'
+import { journey, useWorld } from '@/lib/journey'
 import { SHAPE, useRoom } from '@/lib/room'
 import { Figure } from '@/pets/figure'
 import { PETS, type Kind } from '@/pets/kinds'
@@ -13,6 +13,7 @@ import { pointAt, type Hand } from '@/pets/touch'
 import { Floor } from '../Floor'
 import { furMaterial, furUniforms, groomShells, shellsOf } from '../fur'
 import { originOf } from '../shots'
+import { isSeen } from '../view'
 
 const DEGREES_PER_PIXEL = 0.7
 const MOST_TILT = 32
@@ -37,7 +38,7 @@ export function CharacterSet() {
     useRoom.getState().meet(Object.fromEntries(PETS.map(it =>
       [it.kind, [...natureOf(it.kind).map(value => Math.round(value * 100)), 50]])) as Record<Kind, number[]>)
     Promise.all(PETS.map(async ({ kind }) => {
-      const figure = await Figure.of(kind)
+      const figure = await Figure.of(kind, { isClose: true })
       const home = new HomePet(kind, 0.8)
       const scale = SIZE * sizeOf(kind) ** 0.55
       figure.scale.setScalar(scale)
@@ -92,7 +93,7 @@ export function CharacterSet() {
   }, [decided, stars])
 
   const rug = useMemo(() => {
-    const look = { length: 0.17, density: 1.9, color: '#f1dfd0', lay: new Vector3(0.5, 0, 0.9), streak: new Vector3(1, 1, 0.35), root: 0.5, tuft: 0.14 }
+    const look = { length: 0.17, density: 1.9, color: '#f1dfd0', lay: new Vector3(0.5, 0, 0.9), streak: new Vector3(1, 1, 0.35), root: 0.5, tuft: 0.14, start: 0.02 }
     const uniforms = furUniforms(look)
     const geometry = new CircleGeometry(1.12, 96).rotateX(-Math.PI / 2)
     const skin = furMaterial(look, uniforms, false)
@@ -110,14 +111,14 @@ export function CharacterSet() {
   }, [coat, rug, calm])
 
   useFrame((_, step) => {
-    const near = isNear(2)
+    const near = isSeen(2)
     if (box.current) box.current.visible = near
     if (near !== active.current) {
       active.current = near
       for (const { home } of stars) if (near && !calm) home.start(); else home.pause()
     }
     if (!near) return
-    groomShells(rug.fur, rug.uniforms)
+    groomShells([rug.fur], rug.uniforms, camera)
     const time = performance.now()
     const { clientX, clientY } = journey.pointer
     stars.forEach((star, index) => {
@@ -140,7 +141,7 @@ export function CharacterSet() {
       }
       star.home.draw(time, star.turn - Math.sin(angle) * 24, star.tilt)
       star.figure.pose(star.home.bones, star.home.root)
-      star.figure.groom(step)
+      star.figure.groom(step, camera)
     })
   })
 

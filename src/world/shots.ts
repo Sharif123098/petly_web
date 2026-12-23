@@ -1,7 +1,7 @@
 import type { Shot } from './CameraRig'
 
 /** The sets stand side by side, so far apart that the haze hides the others. */
-export const SPACING = 26
+const SPACING = 26
 export const originOf = (chapter: number) => chapter * SPACING
 
 /** What the camera shows in each chapter. The words of the page keep to the rest of the window. */

@@ -2,7 +2,7 @@
 import { useFrame, useThree } from '@react-three/fiber'
 import gsap from 'gsap'
 import { useEffect, useMemo, useRef } from 'react'
-import { ExtrudeGeometry, Group, Mesh, ShapePath, Vector3, type BufferGeometry } from 'three'
+import { BufferAttribute, ExtrudeGeometry, Group, Mesh, ShapePath, Vector3, type BufferGeometry } from 'three'
 import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js'
 import { isNear, journey, useWorld } from '@/lib/journey'
 import { pointAt } from '@/pets/touch'
@@ -10,6 +10,7 @@ import type { Shelf } from '@/pets/Roamers'
 import { furMaterial, furUniforms, groomShells, shellsOf } from './fur'
 import letters from './letters.json'
 import { StrokeField } from './stroke-field'
+import { isSeen } from './view'
 
 export type HeadlineName = keyof typeof letters
 type Command = [string, ...number[]]
@@ -24,7 +25,7 @@ function geometryOf(path: Command[], scale: number): BufferGeometry {
   let [x, y, startX, startY] = [0, 0, 0, 0]
   // Straight edges get points of their own, or the fur on them would lean over from one corner to the next.
   const straight = (toX: number, toY: number) => {
-    const steps = Math.max(1, Math.round(Math.hypot(toX - x, toY - y) / 0.07))
+    const steps = Math.max(1, Math.round(Math.hypot(toX - x, toY - y) / 0.1))
     for (let step = 1; step <= steps; step++) outline.lineTo(x + (toX - x) * step / steps, y + (toY - y) * step / steps)
   }
   for (const [type, ...n] of path) {
@@ -39,7 +40,7 @@ function geometryOf(path: Command[], scale: number): BufferGeometry {
     [x, y] = type === 'Z' ? [startX, startY] : n.slice(-2)
   }
   const solid = new ExtrudeGeometry(outline.toShapes(), {
-    depth: DEEP, curveSegments: 14, bevelSegments: 5, bevelSize: ROUND, bevelThickness: ROUND, bevelOffset: -ROUND * 1.14,
+    depth: DEEP, curveSegments: 7, bevelSegments: 3, bevelSize: ROUND, bevelThickness: ROUND, bevelOffset: -ROUND * 1.14,
   })
   solid.translate(0, 0, -DEEP / 2)
   solid.deleteAttribute('uv')
@@ -49,6 +50,17 @@ function geometryOf(path: Command[], scale: number): BufferGeometry {
   smooth.computeVertexNormals()
   smooth.scale(scale, scale, scale)
   return smooth
+}
+
+/** The part of a letter that somebody in front of it can see. Its fur is drawn many times, so the rest is left out. */
+function frontOf({ index, attributes }: BufferGeometry) {
+  const { normal } = attributes
+  const front: number[] = []
+  for (let i = 0; i < index!.count; i += 3) {
+    const corners = [index!.getX(i), index!.getX(i + 1), index!.getX(i + 2)]
+    if (corners.some(it => normal.getZ(it) > -0.35)) front.push(...corners)
+  }
+  return new BufferAttribute(new Uint16Array(front), 1)
 }
 
 /** Where pets can stand on a headline whose lower left corner is at [left] and [bottom]. */
@@ -75,7 +87,7 @@ export function FurryHeadline({ name, chapter, origin, left, bottom, scale, colo
   const box = useRef<Group>(null)
   const came = useRef(false)
 
-  const { field, uniforms, items } = useMemo(() => {
+  const { field, uniforms, items, furs } = useMemo(() => {
     const field = new StrokeField(origin + left - scale * 0.3, bottom - scale * 0.5, (width + 0.6) * scale, (line * lines + 0.7) * scale)
     const look = {
       length: FUR * scale, density: 3.1, color, lay: new Vector3(0.25, -1.15, 0),
@@ -92,14 +104,14 @@ export function FurryHeadline({ name, chapter, origin, left, bottom, scale, colo
       const group = new Group()
       const base = new Mesh(geometry, skin)
       base.castShadow = base.receiveShadow = true
-      const fur = new Mesh(shellsOf(geometry), hairs)
+      const fur = new Mesh(shellsOf(geometry, frontOf(geometry)), hairs)
       fur.receiveShadow = true
       fur.frustumCulled = false
       group.add(base, fur)
       group.position.set(left + sign.x * scale, bottom + (sign.y + (lines - 1) * line) * scale, 0)
       return { group, fur, y: group.position.y }
     })
-    return { field, uniforms, items }
+    return { field, uniforms, items, furs: items.map(it => it.fur) }
   }, [signs, lines, line, width, origin, left, bottom, scale, color])
 
   // The letters jump in like kittens: they crouch, leap and land softly.
@@ -127,14 +139,14 @@ export function FurryHeadline({ name, chapter, origin, left, bottom, scale, colo
   }, [ready, calm, items, chapter, scale])
 
   useFrame((state, step) => {
-    if (!isNear(chapter)) return
+    if (!isSeen(chapter)) return
     const { clientX, clientY } = journey.pointer
     const at = clientX < 0 ? null : pointAt(clientX, clientY, DEEP * scale / 2, camera)
     if (at) field.stroke(at.x, at.y, scale * 0.34)
     else field.leave()
     field.fade(step)
     uniforms.uTime.value = calm ? 0 : state.clock.elapsedTime
-    for (const { fur } of items) groomShells(fur, uniforms)
+    groomShells(furs, uniforms, camera)
   })
 
   return <group ref={box}>{items.map(({ group }, index) => <primitive key={index} object={group} />)}</group>

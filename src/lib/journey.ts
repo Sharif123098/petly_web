@@ -18,6 +18,8 @@ export const journey = {
   hour: HOURS[0],
   /** 0 before the page has opened its eye, and 1 when all of it can be seen. */
   opening: 0,
+  /** Whether the end of the page hides the whole world. */
+  covered: false,
   /** Where the mouse is, from -1 to 1. */
   pointer: { x: 0, y: 0, clientX: -1, clientY: -1 },
 }
@@ -26,13 +28,15 @@ type World = {
   /** From 0 to 1. */
   loaded: number
   ready: boolean
+  /** Every set has been built. */
+  settled: boolean
   failed: boolean
   /** Less motion, as set in the system. */
   calm: boolean
   set: (change: Partial<Omit<World, 'set'>>) => void
 }
 
-export const useWorld = create<World>(set => ({ loaded: 0, ready: false, failed: false, calm: false, set }))
+export const useWorld = create<World>(set => ({ loaded: 0, ready: false, settled: false, failed: false, calm: false, set }))
 
 export const isNear = (chapter: number, reach = 0.98) => Math.abs(journey.at - chapter) < reach
 export const ease = (t: number) => t * t * (3 - 2 * t)
