@@ -2,7 +2,7 @@
 import { useFrame, useThree } from '@react-three/fiber'
 import { useRef } from 'react'
 import { PerspectiveCamera, Vector3 } from 'three'
-import { clamp, damp, ease, journey, mix, useWorld } from '@/lib/journey'
+import { CHAPTERS, clamp, damp, journey, mix, smooth, useWorld } from '@/lib/journey'
 import { focus, look as see, view } from './view'
 
 /**
@@ -23,7 +23,7 @@ export type Shot = {
 }
 
 /** @param isLow there is little room above and below the pets, as on small laptops and phones that lie on their side. */
-export type Shots = (chapter: number, local: number, isTall: boolean, isLow: boolean) => Shot
+export type Shots = (chapter: number, way: number, isTall: boolean, isLow: boolean) => Shot
 
 type View = { at: Vector3, from: Vector3, lens: number, x: number, y: number, reach: number }
 
@@ -55,25 +55,29 @@ export function CameraRig({ shots }: { shots: Shots }) {
     const aspect = size.width / size.height
     const isTall = aspect < 0.95
     const isLow = !isTall && size.height <= 760
-    const last = journey.local.length - 1
+    const last = CHAPTERS.length - 1
     const now = look.current
     now.x = damp(now.x, calm ? 0 : journey.pointer.x, 2.5, step)
     now.y = damp(now.y, calm ? 0 : journey.pointer.y, 2.5, step)
 
     const at = clamp(journey.at, 0, last)
     const from = Math.min(last - 1, Math.floor(at))
-    // Whoever wants less motion gets a cut and no flight.
-    const way = calm ? Math.round(at - from) : ease(at - from)
+    const between = at - from
+    // The camera walks past one set and then past the next one, and in between it goes over from walk to walk. So it
+    // moves with every bit of scrolling, and never starts or stops. Whoever wants less motion gets a cut instead.
+    const way = calm ? Math.round(between) : smooth(between)
     const [a, b] = views.current
-    viewOf(shots(from, journey.local[from], isTall, isLow), aspect, now.x, now.y, a)
-    viewOf(shots(from + 1, journey.local[from + 1], isTall, isLow), aspect, now.x, now.y, b)
+    viewOf(shots(from, calm ? 0 : between, isTall, isLow), aspect, now.x, now.y, a)
+    viewOf(shots(from + 1, calm ? 0 : between - 1, isTall, isLow), aspect, now.x, now.y, b)
 
-    const arc = Math.sin(way * Math.PI)
+    // On the way it steps back, so that both sets are in the picture.
+    const arc = calm ? 0 : Math.sin(between * Math.PI) ** 2
     camera.position.lerpVectors(a.from, b.from, way)
-    camera.position.z += arc * 3.5
-    camera.position.y += arc * 1.4
     focus.at.lerpVectors(a.at, b.at, way)
-    focus.reach = mix(a.reach, b.reach, way)
+    const far = camera.position.distanceTo(focus.at)
+    camera.position.z += arc * far * 0.3
+    camera.position.y += arc * far * 0.1
+    focus.reach = mix(a.reach, b.reach, way) + arc * 4
 
     // The page opens its eye close to the pets and then steps back.
     const open = calm ? 1 : 1 - (1 - journey.opening) ** 3
@@ -88,7 +92,8 @@ export function CameraRig({ shots }: { shots: Shots }) {
     camera.far = 120
     camera.updateProjectionMatrix()
     focus.x = mix(a.x, b.x, way)
-    focus.y = mix(a.y, b.y, way)
+    // The end of the page pushes the world up, but not as fast as itself.
+    focus.y = mix(a.y, b.y, way) + (calm ? 0 : journey.after * 0.9)
     camera.projectionMatrix.elements[8] = -focus.x
     camera.projectionMatrix.elements[9] = -focus.y
     camera.projectionMatrixInverse.copy(camera.projectionMatrix).invert()

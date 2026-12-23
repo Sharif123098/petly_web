@@ -18,7 +18,7 @@ export function GetButton({ children, big }: { children: string, big?: boolean }
     <>
       <a ref={box} className={`button on-windows${big ? ' button-big' : ''}`} href={under(release.file)} download
         onPointerMove={lean} onPointerLeave={lean}><Ears /><span>{children}</span></a>
-      <a className={`button elsewhere${big ? ' button-big' : ''}`} href="#get"><Ears /><span>Get it for your PC</span></a>
+      <a className={`button elsewhere${big ? ' button-big' : ''}`} href="#download"><Ears /><span>Get it for your PC</span></a>
     </>
   )
 }

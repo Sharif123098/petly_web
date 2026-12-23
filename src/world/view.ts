@@ -10,7 +10,7 @@ export const view = { width: 1, height: 1, pixels: 1000 }
 export const focus = { at: new Vector3(), reach: 7, x: 0, y: 0 }
 
 /** How far each set reaches to its sides, with its shadows. */
-const REACH = [9, 11, 5, 6, 6.5, 9]
+const REACH = [9, 9, 4.5, 5, 6, 9]
 const boxes = CHAPTERS.map((_, chapter) => new Box3(
   new Vector3(originOf(chapter) - REACH[chapter], -1, -6), new Vector3(originOf(chapter) + REACH[chapter], 8, 6)))
 const seen = CHAPTERS.map(() => true)

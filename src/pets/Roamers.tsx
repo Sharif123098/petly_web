@@ -25,11 +25,13 @@ type Walker = { pet: RoamingPet, figure: Figure, hand: Hand, scale: number, shel
  * Pets that walk about on their own. Their brains are the app's own, see /engine: the shelves are what windows and
  * buttons are for the pets of the app.
  */
-export function Roamers({ chapter, origin, shelves, width, top, floorZ, size = 1, first = 0, gap = 2600 }: {
+export function Roamers({ chapter, origin, shelves, width, top, floorZ, size = 1, first = 0, gap = 2600, reach = 0.75 }: {
   /** Where the middle of the floor is in the world. */
   chapter: number, origin: number, shelves: Shelf[], width: number, top: number, floorZ: number, size?: number,
   /** Seconds before the first one comes, and milliseconds between them. */
   first?: number, gap?: number,
+  /** They come when the page is so near to their chapter. */
+  reach?: number,
 }) {
   const [walkers, setWalkers] = useState<Walker[]>([])
   const page = useMemo(() => new PetPage(), [])
@@ -80,7 +82,7 @@ export function Roamers({ chapter, origin, shelves, width, top, floorZ, size = 1
     if (!ready || !walkers.length) return
     const timers: number[] = []
     const watch = window.setInterval(() => {
-      const near = isNear(chapter, 0.75)
+      const near = isNear(chapter, reach)
       if (near === isOut.current) {
         if (near && !document.hidden) keepCompany(walkers)
         return
@@ -96,7 +98,7 @@ export function Roamers({ chapter, origin, shelves, width, top, floorZ, size = 1
       clearInterval(watch)
       timers.forEach(clearTimeout)
     }
-  }, [ready, walkers, page, chapter, calm, first, gap])
+  }, [ready, walkers, page, chapter, calm, first, gap, reach])
 
   useFrame((_, step) => {
     if (!box.current) return

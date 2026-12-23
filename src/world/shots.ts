@@ -1,11 +1,29 @@
 import type { Shot } from './CameraRig'
 
-/** The sets stand side by side, so far apart that the haze hides the others. */
-const SPACING = 26
-export const originOf = (chapter: number) => chapter * SPACING
+/**
+ * The sets stand side by side. Where a chapter rests, nobody sees the others, but halfway to the next one there is
+ * a bit of both in the picture.
+ */
+const ORIGINS = [0, 16, 29, 39.5, 52, 64]
+export const originOf = (chapter: number) => ORIGINS[chapter]
 
-/** What the camera shows in each chapter. The words of the page keep to the rest of the window. */
-export function shots(chapter: number, local: number, isTall: boolean, isLow: boolean): Shot {
+/** How far the camera walks along the set while its chapter goes by, and how many degrees it turns around it. */
+const WALKS = [[3.2, 14], [2.6, -16], [1.3, -16], [1.6, -14], [2, 12], [2.6, -10]]
+
+/**
+ * What the camera shows in each chapter. The words of the page keep to the rest of the window.
+ *
+ * @param way 0 where the chapter rests, less before that and more after it.
+ */
+export function shots(chapter: number, way: number, isTall: boolean, isLow: boolean): Shot {
+  const shot = restOf(chapter, isTall, isLow)
+  const [walk, turn] = WALKS[chapter]
+  shot.at[0] += walk * way
+  shot.around += turn * way
+  return shot
+}
+
+function restOf(chapter: number, isTall: boolean, isLow: boolean): Shot {
   const x = originOf(chapter)
   switch (chapter) {
     case 0: return isTall
@@ -13,7 +31,7 @@ export function shots(chapter: number, local: number, isTall: boolean, isLow: bo
       : { at: [x, 1.95, 0], width: 7.6, height: 4.7, part: [-0.8, -0.5, 0.8, 0.8], around: -4, above: 5, lens: 30 }
     case 1: return isTall
       ? { at: [x, 1.75, 0], width: 7.4, height: 4.6, part: [-1, -0.86, 1, 0.3], around: 10, above: 7, lens: 30 }
-      : { at: [x, 1.62, 0], width: 10.2, height: 4.75, part: [-0.95, -0.94, 0.95, 0.44], around: 10 - local * 20, above: 7, lens: 28 }
+      : { at: [x, 1.62, 0], width: 10.2, height: 4.75, part: [-0.95, -0.94, 0.95, 0.44], around: 5, above: 7, lens: 28 }
     case 2: return isTall
       ? { at: [x, 0.78, 0], width: 2.9, height: 1.9, part: [-0.9, 0.05, 0.9, 0.7], around: 0, above: 9, lens: 26 }
       : { at: [x, 0.74, 0], width: 2.75, height: 1.62, part: [-0.02, -0.66, 0.96, 0.6], around: 0, above: 8, lens: 26 }

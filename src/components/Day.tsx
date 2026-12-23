@@ -1,5 +1,6 @@
 'use client'
-import { useEffect, useMemo, useRef, useState, type PointerEvent } from 'react'
+import gsap from 'gsap'
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type PointerEvent } from 'react'
 import { clock } from '@/lib/clock'
 import { isNear, journey } from '@/lib/journey'
 import { PETS } from '@/pets/kinds'
@@ -20,6 +21,9 @@ const KNOB = 214
 /** Minutes between two points of a ring, and how many of them flow into each other. */
 const STEP = 8
 const FLOW = 3
+
+/** Minutes that a key turns the clock by. */
+const KEYS: Record<string, number> = { ArrowRight: 10, ArrowUp: 10, ArrowLeft: -10, ArrowDown: -10, PageUp: 60, PageDown: -60 }
 
 type Part = { doing: string, from: number, until: number }
 
@@ -51,6 +55,7 @@ export function Day() {
   const [days, setDays] = useState<Part[][]>([])
   const [minute, setMinute] = useState(22 * 60 + 35)
   const dial = useRef<SVGSVGElement>(null)
+  const input = useRef<HTMLInputElement>(null)
 
   useEffect(() => {
     import('@/engine/pet-engine.mjs').then(({ dayOf }) => setDays(PETS.map(pet => {
@@ -61,13 +66,9 @@ export function Day() {
         return part
       })
     })))
-    let frame = 0
-    const tick = () => {
-      if (isNear(4, 0.9)) setMinute(Math.round((journey.hour % 24 + 24) % 24 * 60) % DAY)
-      frame = requestAnimationFrame(tick)
-    }
-    tick()
-    return () => cancelAnimationFrame(frame)
+    const tick = () => { if (isNear(4, 0.56)) setMinute(Math.round((journey.hour % 24 + 24) % 24 * 60) % DAY) }
+    gsap.ticker.add(tick)
+    return () => gsap.ticker.remove(tick)
   }, [])
 
   const choose = (to: number) => {
@@ -84,38 +85,48 @@ export function Day() {
     choose((angle / (Math.PI * 2) * DAY + DAY) % DAY)
   }
 
+  // From where the clock is going to be, and not from where it is, or fast fingers would get nowhere.
+  const press = (event: KeyboardEvent) => {
+    const by = KEYS[event.key]
+    if (!by) return
+    event.preventDefault()
+    journey.chosen = (journey.chosen ?? journey.hour) + by / 60
+  }
+  useEffect(() => { input.current!.value = String(minute) }, [minute])
+
   const [knobX, knobY] = placeOf(minute, KNOB)
-  const rings = useMemo(() => days.map(levelsOf), [days])
+  const rings = useMemo(() => days.map((parts, ring) => {
+    const levels = levelsOf(parts)
+    return { levels, path: ringOf(levels, RINGS[ring]) }
+  }), [days])
   const partAt = (parts: Part[]) => parts.find(it => it.until > minute) ?? parts[parts.length - 1]
   return (
-    <section className="day" id="day">
+    <section className="day">
+      <span className="rest" id="day" />
       <div className="stage">
         <div className="intro">
-          <Headline>A life of their own</Headline>
-          <p>Dogs live by day. Cats and rabbits are up early and late. Guinea pigs nap whenever they like. This is today, and tomorrow is different. <strong className="try">Turn the clock.</strong></p>
+          <Headline chapter={4}>A life of their own</Headline>
+          <p data-depth="1.12">Dogs live by day. Cats and rabbits are up early and late. Guinea pigs nap whenever they like. This is today, and tomorrow is different. <strong className="try">Turn the clock.</strong></p>
         </div>
-        <div className="dial">
+        <div className="dial" data-depth="1.24">
           <svg ref={dial} viewBox="-252 -252 504 504" onPointerDown={turn} onPointerMove={turn} aria-hidden="true">
             {[0, 6, 12, 18].map(hour => {
               const [x, y] = placeOf(hour * 60, 237)
               return <text key={hour} x={x} y={y} className="dial-hour">{['0', '6', '12', '18'][hour / 6]}</text>
             })}
-            {rings.map((levels, ring) => (
-              <g key={ring}>
-                <path d={ringOf(levels, RINGS[ring])} className="dial-ring" />
-                <circle cx={placeOf(minute, RINGS[ring] + 1 + levels[Math.floor(minute / STEP) % levels.length] * WIDE)[0]}
-                  cy={placeOf(minute, RINGS[ring] + 1 + levels[Math.floor(minute / STEP) % levels.length] * WIDE)[1]} r="7.5" className="dial-pet" />
-              </g>
-            ))}
+            {rings.map(({ levels, path }, ring) => {
+              const [x, y] = placeOf(minute, RINGS[ring] + 1 + levels[Math.floor(minute / STEP) % levels.length] * WIDE)
+              return <g key={ring}><path d={path} className="dial-ring" /><circle cx={x} cy={y} r="7.5" className="dial-pet" /></g>
+            })}
             <circle r={KNOB} className="dial-track" />
             <line x1={placeOf(minute, 74)[0]} y1={placeOf(minute, 74)[1]} x2={knobX} y2={knobY} className="dial-hand" />
             <circle cx={knobX} cy={knobY} r="17" className="dial-knob" />
           </svg>
           <output className="dial-time"><span>{clock(minute)}</span></output>
-          <input className="dial-input" type="range" min="0" max={DAY - 1} step="10" value={minute} aria-label="Time of day" aria-valuetext={clock(minute)}
-            onChange={event => choose(Number(event.target.value))} />
+          <input ref={input} className="dial-input" type="range" min="0" max={DAY - 1} step="1" aria-label="Time of day" aria-valuetext={clock(minute)}
+            onKeyDown={press} onInput={event => choose(Number(event.currentTarget.value))} />
         </div>
-        <ul className="who">
+        <ul className="who" data-depth="1.1">
           {days.map((parts, ring) => {
             const part = partAt(parts)
             return (
@@ -126,8 +137,8 @@ export function Day() {
             )
           })}
         </ul>
-        <p className="key">One ring for each pet. The wider it is, the more is going on.</p>
-        <details className="day-list" data-scrolls="">
+        <p className="key" data-depth="1.3">One ring for each pet. The wider it is, the more is going on.</p>
+        <details className="day-list" data-depth="1.1" data-scrolls="">
           <summary>Read it as a list</summary>
           <div>{days.map((parts, ring) => (
             <table key={PETS[ring].kind}><caption>{PETS[ring].name}, {PETS[ring].what}</caption>

@@ -16,16 +16,17 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = { themeColor: '#f3b2ab', viewportFit: 'cover' }
 
-const WITHOUT_SCRIPTS = '.opening, .panel, .director, .dial, .hint, .key, .who, .day-list, .try { display: none !important }'
-  + ' .hero h1, .hero-foot, .made-of-fur { position: static !important; width: auto !important; height: auto !important; clip-path: none !important }'
-  + ' main > section:not(.after) { height: auto !important } .stage { position: relative !important; height: auto !important; min-height: 60svh !important }'
+/**
+ * The page begins without its world: all words one after the other. Only a script that runs brings the world in, and if
+ * the rest of the scripts never arrives, the page goes back to that.
+ */
+const BEGIN = `(function (it) { it.remove('no-world'); setTimeout(function () { if (!window.isAvatarHere) it.add('no-world') }, 20000) })(document.documentElement.classList)`
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-sky="day">
+    <html lang="en" data-sky="day" className="no-world" suppressHydrationWarning>
       <body>
-        {/* Without scripts the world stays away, so its words have to be seen and nothing may cover them. */}
-        <noscript><style>{WITHOUT_SCRIPTS}</style></noscript>
+        <script dangerouslySetInnerHTML={{ __html: BEGIN }} />
         {children}
       </body>
     </html>

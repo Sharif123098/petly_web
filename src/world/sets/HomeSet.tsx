@@ -2,7 +2,6 @@
 import { useWorld } from '@/lib/journey'
 import { Roamers } from '@/pets/Roamers'
 import { type Seat, Sitters } from '@/pets/Sitters'
-import { Floor } from '../Floor'
 import { FurryHeadline, shelvesOf } from '../FurryHeadline'
 import letters from '../letters.json'
 import { originOf } from '../shots'
@@ -25,8 +24,7 @@ export function HomeSet() {
       <FurryHeadline name="home" chapter={5} origin={originOf(5)} left={LEFT} bottom={BOTTOM} scale={SCALE} color="#ffd07a" />
       {calm
         ? <Sitters chapter={5} origin={originOf(5)} seats={SEATS} size={1.3} />
-        : <Roamers chapter={5} origin={originOf(5)} shelves={SHELVES} width={9.4} top={TOP} floorZ={1.6} size={1.3} first={0.4} gap={1100} />}
-      <Floor />
+        : <Roamers chapter={5} origin={originOf(5)} shelves={SHELVES} width={9.4} top={TOP} floorZ={1.6} size={1.3} first={0.2} gap={900} reach={0.45} />}
     </group>
   )
 }

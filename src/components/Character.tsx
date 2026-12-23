@@ -7,13 +7,14 @@ export function Character() {
   const { kind, pets, choose, wear, set, decide } = useRoom()
   const look = pets[kind]
   return (
-    <section className="character" id="character">
+    <section className="character">
+      <span className="rest" id="character" />
       <div className="stage">
         <div className="intro">
-          <Headline>No two are alike</Headline>
-          <p>Every pet is born with a character of its own. <span className="try">Change it, and the pet shows you what that means.</span></p>
+          <Headline chapter={2}>No two are alike</Headline>
+          <p data-depth="1.12">Every pet is born with a character of its own. <span className="try">Change it, and the pet shows you what that means.</span></p>
         </div>
-        <form className="panel" onSubmit={event => event.preventDefault()}>
+        <form className="panel" data-depth="1.24" onSubmit={event => event.preventDefault()}>
           <fieldset className="tabs">
             <legend className="unseen">Pet</legend>
             {PETS.map(it => (
@@ -43,7 +44,7 @@ export function Character() {
             ))}
           </fieldset>
         </form>
-        <p className="hint">Drag the pet to turn it around. Hold still to stroke it.</p>
+        <p className="hint" data-depth="1.1">Drag the pet to turn it around. Hold still to stroke it.</p>
       </div>
     </section>
   )

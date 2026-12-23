@@ -3,10 +3,9 @@ import { useFrame } from '@react-three/fiber'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Group } from 'three'
 import { dayOf, DayPet, sizeOf } from '@/engine/pet-engine.mjs'
-import { journey, useWorld } from '@/lib/journey'
+import { clamp, journey, useWorld } from '@/lib/journey'
 import { Figure } from '@/pets/figure'
 import { PETS } from '@/pets/kinds'
-import { Floor } from '../Floor'
 import { Pane } from '../Pane'
 import { originOf } from '../shots'
 import { isSeen } from '../view'
@@ -24,12 +23,16 @@ const PLACES: { app: App, x: number, y: number, z: number, width: number, height
   { app: 'mail', x: 1.35, y: 0.62, z: 0.5, width: 2.4, height: 0.62, side: -1 },
 ]
 
+/** From where the windows come: x, y and z, for those on the left and those on the right. */
+const FROM = [[-1.5, 1.2, -6], [5, 0.6, -3]]
+
 type Sleeper = { day: DayPet, figure: Figure, parts: [doing: string, until: number][] }
 
 /** Four pets that show what they do at the hour that the page has. */
 export function DaySet() {
   const [sleepers, setSleepers] = useState<Sleeper[]>([])
   const box = useRef<Group>(null)
+  const panes = useRef<(Group | null)[]>([])
   const calm = useWorld(state => state.calm)
   const pictures = useMemo(() => PLACES.map(it => paintWindow(it.app, it.width, it.height)), [])
 
@@ -50,6 +53,13 @@ export function DaySet() {
     const near = isSeen(4)
     if (box.current) box.current.visible = near
     if (!near) return
+    // Each window brings its pet along.
+    const settled = calm ? 1 : clamp((journey.at - 3.3) / 0.6)
+    panes.current.forEach((pane, index) => {
+      const left = (1 - clamp(settled * 1.4 - index * 0.13)) ** 3
+      const [x, y, z] = FROM[index % 2]
+      pane?.position.set(x * left, y * left, z * left)
+    })
     const time = performance.now()
     const minute = (journey.hour % 24 + 24) % 24 * 60
     sleepers.forEach(({ day, figure, parts }, index) => {
@@ -67,11 +77,12 @@ export function DaySet() {
   return (
     <group ref={box} position-x={originOf(4)}>
       {PLACES.map((it, index) => (
-        <Pane key={it.app} position={[it.x, it.y - it.height / 2, it.z]} width={it.width} height={it.height} deep={0.62}
-          picture={pictures[index]} color={colorOf(it.app)} glow={0.75} />
+        <group key={it.app} ref={pane => { panes.current[index] = pane }}>
+          <Pane position={[it.x, it.y - it.height / 2, it.z]} width={it.width} height={it.height} deep={0.62}
+            picture={pictures[index]} color={colorOf(it.app)} glow={0.75} />
+          {sleepers[index] && <primitive object={sleepers[index].figure} />}
+        </group>
       ))}
-      {sleepers.map(({ figure }) => <primitive key={figure.kind} object={figure} />)}
-      <Floor />
     </group>
   )
 }

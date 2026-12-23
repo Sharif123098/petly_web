@@ -3,10 +3,9 @@ import { type ThreeEvent, useFrame } from '@react-three/fiber'
 import gsap from 'gsap'
 import { useMemo, useRef, useState } from 'react'
 import type { Group } from 'three'
-import { clamp, damp, isNear, journey, useWorld } from '@/lib/journey'
+import { clamp, isNear, journey, useWorld } from '@/lib/journey'
 import { Roamers, type Shelf } from '@/pets/Roamers'
 import { type Seat, Sitters } from '@/pets/Sitters'
-import { Floor } from '../Floor'
 import { Pane } from '../Pane'
 import { originOf } from '../shots'
 import { type App, colorOf, paintTaskbar, paintWindow } from '../windows'
@@ -20,7 +19,7 @@ const WINDOWS: Place[] = [
   { app: 'photos', x: 1.35, y: 1.55, z: -0.6, width: 2.7, height: 2.05, from: [2.5, -3.5, 4, 0.8] },
   { app: 'music', x: 3.85, y: 2.42, z: -0.95, width: 2.4, height: 1.15, from: [8, 5, -3, -1.3] },
 ]
-const BAR_WIDE = 19
+const BAR_WIDE = 15.4
 const BAR_HIGH = 0.62
 /** Milliseconds until a closed window is back. */
 const CLOSED = 4200
@@ -30,7 +29,6 @@ export function DesktopSet() {
   const [closed, setClosed] = useState<App[]>([])
   const calm = useWorld(state => state.calm)
   const boxes = useRef<(Group | null)[]>([])
-  const settled = useRef(0)
   const [isBuilt, setBuilt] = useState(false)
   const pictures = useMemo(() => ({
     ...Object.fromEntries(WINDOWS.map(it => [it.app, paintWindow(it.app, it.width, it.height)])),
@@ -72,17 +70,17 @@ export function DesktopSet() {
     })
   }
 
-  useFrame((_, step) => {
+  useFrame(() => {
     if (!isNear(1)) return
     // They fly together while the camera is still on its way.
-    const target = calm ? 1 : clamp((journey.at - 0.35) / 0.62)
-    settled.current = damp(settled.current, target, 6, step)
-    const done = settled.current > 0.985
+    const settled = calm ? 1 : clamp((journey.at - 0.22) / 0.66)
+    const done = settled > 0.985
     if (done !== isBuilt) setBuilt(done)
     WINDOWS.forEach((it, index) => {
       const box = boxes.current[index]
       if (!box) return
-      const own = clamp(settled.current * 1.45 - index * 0.13)
+      const own = clamp(settled * 1.45 - index * 0.13)
+      box.visible = own > 0
       const left = (1 - own) ** 3
       box.position.set(it.x + (it.from[0] - it.x) * left, it.y + (it.from[1] - it.y) * left, it.z + (it.from[2] - it.z) * left)
       box.rotation.y = it.from[3] * left * 1.6
@@ -110,7 +108,6 @@ export function DesktopSet() {
       {calm
         ? <Sitters chapter={1} origin={originOf(1)} seats={seats} size={1.12} />
         : <Roamers chapter={1} origin={originOf(1)} shelves={shelves} width={11.4} top={5.4} floorZ={0.75} size={1.12} first={0.6} gap={1500} />}
-      <group position-y={-BAR_HIGH - 0.02}><Floor /></group>
     </group>
   )
 }

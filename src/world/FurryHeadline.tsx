@@ -4,7 +4,7 @@ import gsap from 'gsap'
 import { useEffect, useMemo, useRef } from 'react'
 import { BufferAttribute, ExtrudeGeometry, Group, Mesh, ShapePath, Vector3, type BufferGeometry } from 'three'
 import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js'
-import { isNear, journey, useWorld } from '@/lib/journey'
+import { clamp, journey, useWorld } from '@/lib/journey'
 import { pointAt } from '@/pets/touch'
 import type { Shelf } from '@/pets/Roamers'
 import { furMaterial, furUniforms, groomShells, shellsOf } from './fur'
@@ -84,8 +84,8 @@ export function FurryHeadline({ name, chapter, origin, left, bottom, scale, colo
   const camera = useThree(state => state.camera)
   const ready = useWorld(state => state.ready)
   const calm = useWorld(state => state.calm)
-  const box = useRef<Group>(null)
   const came = useRef(false)
+  const jumps = useRef<gsap.core.Timeline | null>(null)
 
   const { field, uniforms, items, furs } = useMemo(() => {
     const field = new StrokeField(origin + left - scale * 0.3, bottom - scale * 0.5, (width + 0.6) * scale, (line * lines + 0.7) * scale)
@@ -114,32 +114,39 @@ export function FurryHeadline({ name, chapter, origin, left, bottom, scale, colo
     return { field, uniforms, items, furs: items.map(it => it.fur) }
   }, [signs, lines, line, width, origin, left, bottom, scale, color])
 
-  // The letters jump in like kittens: they crouch, leap and land softly.
+  // The letters jump in like kittens: they crouch, leap and land softly. The first ones do that when the page opens,
+  // and the others while somebody scrolls to them.
   useEffect(() => {
-    if (!ready || calm) return
-    if (came.current) return
+    if (!ready || calm || came.current) return
     items.forEach(({ group, y }) => {
       group.position.y = y - scale * 3.2
       group.scale.set(0.9, 1.2, 0.9)
     })
+    const all = gsap.timeline({ paused: true })
+    items.forEach(({ group, y }, index) => {
+      all.add(gsap.timeline()
+        .to(group.position, { y: y + scale * 0.42, duration: 0.55, ease: 'power3.out' })
+        .to(group.position, { y, duration: 0.3, ease: 'power2.in' })
+        .to(group.scale, { x: 1, y: 1.08, z: 1, duration: 0.5 }, 0)
+        .to(group.scale, { x: 1.1, y: 0.82, z: 1.1, duration: 0.09, ease: 'power1.out' }, 0.83)
+        .to(group.scale, { x: 1, y: 1, z: 1, duration: 0.9, ease: 'elastic.out(1, 0.38)' }, 0.92), index * 0.055)
+    })
+    if (chapter) {
+      jumps.current = all
+      return
+    }
     const watch = window.setInterval(() => {
-      if (!isNear(chapter, 0.55) || journey.opening < 0.12) return
+      if (journey.opening < 0.12) return
       clearInterval(watch)
       came.current = true
-      items.forEach(({ group, y }, index) => {
-        gsap.timeline({ delay: index * 0.055 })
-          .to(group.position, { y: y + scale * 0.42, duration: 0.55, ease: 'power3.out' })
-          .to(group.position, { y, duration: 0.3, ease: 'power2.in' })
-          .to(group.scale, { x: 1, y: 1.08, z: 1, duration: 0.5 }, 0)
-          .to(group.scale, { x: 1.1, y: 0.82, z: 1.1, duration: 0.09, ease: 'power1.out' }, 0.83)
-          .to(group.scale, { x: 1, y: 1, z: 1, duration: 0.9, ease: 'elastic.out(1, 0.38)' }, 0.92)
-      })
+      all.play()
     }, 60)
     return () => clearInterval(watch)
   }, [ready, calm, items, chapter, scale])
 
   useFrame((state, step) => {
     if (!isSeen(chapter)) return
+    jumps.current?.progress(clamp((journey.at - chapter + 0.56) / 0.52))
     const { clientX, clientY } = journey.pointer
     const at = clientX < 0 ? null : pointAt(clientX, clientY, DEEP * scale / 2, camera)
     if (at) field.stroke(at.x, at.y, scale * 0.34)
@@ -149,5 +156,5 @@ export function FurryHeadline({ name, chapter, origin, left, bottom, scale, colo
     groomShells(furs, uniforms, camera)
   })
 
-  return <group ref={box}>{items.map(({ group }, index) => <primitive key={index} object={group} />)}</group>
+  return <group>{items.map(({ group }, index) => <primitive key={index} object={group} />)}</group>
 }

@@ -1,4 +1,5 @@
 'use client'
+import gsap from 'gsap'
 import { useEffect, useRef } from 'react'
 import { journey, useWorld } from '@/lib/journey'
 import { release, under } from '@/lib/release'
@@ -12,7 +13,6 @@ export function Nav() {
   // The clock shows the hour of the world, which goes on while somebody scrolls.
   useEffect(() => {
     let last = -1
-    let frame = 0
     const tick = () => {
       const minute = Math.round((journey.hour % 24 + 24) % 24 * 12) * 5 % 1440
       if (minute !== last && time.current && orb.current) {
@@ -20,10 +20,9 @@ export function Nav() {
         time.current.textContent = clock(minute)
         orb.current.style.setProperty('--turn', `${minute / 1440 * 360}deg`)
       }
-      frame = requestAnimationFrame(tick)
     }
-    tick()
-    return () => cancelAnimationFrame(frame)
+    gsap.ticker.add(tick)
+    return () => gsap.ticker.remove(tick)
   }, [])
 
   useEffect(() => {
@@ -40,7 +39,7 @@ export function Nav() {
       </nav>
       <p className="nav-clock" title="The time in the pets' world" aria-hidden="true"><span className="orb" ref={orb}><i /><b /></span><span ref={time} /></p>
       <a className="nav-get on-windows" href={under(release.file)} download>Download</a>
-      <a className="nav-get elsewhere" href="#get">Download</a>
+      <a className="nav-get elsewhere" href="#download">Download</a>
     </header>
   )
 }

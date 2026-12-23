@@ -19,13 +19,14 @@ export function Together() {
   }, [now])
 
   return (
-    <section className="together" id="together">
+    <section className="together">
+      <span className="rest" id="together" />
       <div className="stage">
         <div className="intro">
-          <Headline>Better with company</Headline>
-          <p>When two pets meet, they make up a little story: a hello, a game, sometimes a quarrel. There are {NAMES.length} things they do together.</p>
+          <Headline chapter={3}>Better with company</Headline>
+          <p data-depth="1.12">When two pets meet, they make up a little story: a hello, a game, sometimes a quarrel. There are {NAMES.length} things they do together.</p>
         </div>
-        <div className="director">
+        <div className="director" data-depth="1.3">
           <fieldset className="tabs">
             <legend className="unseen">Which two</legend>
             {PAIRS.map((it, index) => (

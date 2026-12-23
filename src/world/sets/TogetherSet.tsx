@@ -6,7 +6,6 @@ import { PetDuo, sizeOf, type StagePet } from '@/engine/pet-engine.mjs'
 import { isNear, useWorld } from '@/lib/journey'
 import { NAMES, PAIRS, useStage } from '@/lib/stage'
 import { Figure } from '@/pets/figure'
-import { Floor } from '../Floor'
 import { originOf } from '../shots'
 import { isSeen } from '../view'
 
@@ -78,7 +77,6 @@ export function TogetherSet() {
   return (
     <group ref={box} position-x={originOf(3)}>
       {cast?.actors.map(({ figure }) => <primitive key={figure.uuid} object={figure} />)}
-      <Floor />
     </group>
   )
 }

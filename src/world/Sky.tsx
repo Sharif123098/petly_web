@@ -4,7 +4,7 @@ import { useMemo, useRef } from 'react'
 import {
   BackSide, Color, DataTexture, LinearFilter, RedFormat, RepeatWrapping, type DirectionalLight, type HemisphereLight, type Mesh, ShaderMaterial, Vector2, Vector3,
 } from 'three'
-import { damp, HOURS, journey, mix } from '@/lib/journey'
+import { damp, hourAt, journey, mix } from '@/lib/journey'
 import { daylight, shineAt } from './daylight'
 import { drawing } from './quality'
 import { focus } from './view'
@@ -111,8 +111,7 @@ export function Sky() {
     state.gl.shadowMap.autoUpdate = false
     state.gl.shadowMap.needsUpdate = beat.current++ % 2 === 0
     const at = journey.at
-    const from = Math.min(HOURS.length - 2, Math.floor(at))
-    const page = mix(HOURS[from], HOURS[from + 1], at - from)
+    const page = hourAt(at)
     // In "Their day" the visitor sets the clock. Whoever scrolls on takes it back.
     const holds = journey.chosen !== null && Math.abs(at - 4) < 0.5
     chosen.current = damp(chosen.current, holds ? 1 : 0, 4, step)

@@ -15,11 +15,12 @@ export function Hero() {
     gsap.from('.hero-foot > *', { y: 60, opacity: 0, duration: 1.1, stagger: 0.12, delay: 1.9, ease: 'expo.out' })
   }, { scope: box, dependencies: [ready] })
   return (
-    <section className="hero" id="top" ref={box}>
+    <section className="hero" ref={box}>
+      <span className="rest" id="top" />
       <div className="stage">
         {/* In the world these words are made of fur. */}
         <h1><span>Pets for</span> <span>your PC</span></h1>
-        <div className="hero-foot">
+        <div className="hero-foot" data-depth="1">
           <p className="lead">A cat, a dog, a rabbit and a guinea pig move in on your desktop. They climb on your windows, nap when they like, and slowly learn to trust you.</p>
           <div className="get">
             <GetButton big>Download for Windows</GetButton>

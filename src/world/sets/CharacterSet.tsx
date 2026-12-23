@@ -10,7 +10,6 @@ import { Figure } from '@/pets/figure'
 import { PETS, type Kind } from '@/pets/kinds'
 import { PetBody } from '@/pets/PetBody'
 import { pointAt, type Hand } from '@/pets/touch'
-import { Floor } from '../Floor'
 import { furMaterial, furUniforms, groomShells, shellsOf } from '../fur'
 import { originOf } from '../shots'
 import { isSeen } from '../view'
@@ -122,7 +121,8 @@ export function CharacterSet() {
     const time = performance.now()
     const { clientX, clientY } = journey.pointer
     stars.forEach((star, index) => {
-      const angle = (index - circle.current.at) * Math.PI / 2
+      // The circle turns a little with the page.
+      const angle = (index - circle.current.at - (calm ? 0 : journey.at - 2) * 0.32) * Math.PI / 2
       const front = (Math.cos(angle) + 1) / 2
       star.figure.position.set(Math.sin(angle) * 1.22 + (1 - front) ** 2 * 0.6, 0, (front - 1) * DEEP)
       star.figure.scale.setScalar(star.scale * (0.62 + 0.38 * front))
@@ -150,7 +150,6 @@ export function CharacterSet() {
       <primitive object={rug.base} position-y={0.012} />
       <primitive object={rug.fur} position-y={0.012} />
       {stars.map(({ kind, figure, hand }) => <PetBody key={kind} figure={figure} hand={hand} />)}
-      <Floor />
     </group>
   )
 }

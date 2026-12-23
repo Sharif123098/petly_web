@@ -9,6 +9,7 @@ import { PETS } from '@/pets/kinds'
 import { loadModel } from '@/pets/models'
 import { holding } from '@/pets/touch'
 import { CameraRig } from './CameraRig'
+import { Floor } from './Floor'
 import { Heart } from './Heart'
 import { drawing, guess } from './quality'
 import { CharacterSet } from './sets/CharacterSet'
@@ -147,6 +148,7 @@ export default function World() {
         <Heart />
         <CameraRig shots={shots} />
         <Sky />
+        <Floor />
         {drawing.smooths === 'after' && <Smoother />}
         {process.env.NODE_ENV === 'development' && <Peephole />}
         <Sets />

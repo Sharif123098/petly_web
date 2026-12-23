@@ -19,14 +19,15 @@ export function Download() {
   }
   return (
     <>
-      <section className="download" id="download">
+      <section className="download">
+        <span className="rest" id="download" />
         <div className="stage">
           <h2 className="made-of-fur">Take us home</h2>
-          <div className="get on-windows">
+          <div className="get on-windows" data-depth="1.2">
             <GetButton big>{`Download Avatar ${release.version}`}</GetButton>
             <p>For Windows 10 and 11 (64-bit), {release.size}. No account and no administrator needed.</p>
           </div>
-          <div className="get elsewhere" id="get">
+          <div className="get elsewhere" data-depth="1.2">
             <button type="button" className="button button-big" onClick={share}><span className="ears" aria-hidden="true"><i /><i /></span><span>Send the link to your PC</span></button>
             <p role="status">{said}</p>
             <p><a href={under(release.file)} download>Download the installer anyway</a> ({release.size})</p>
