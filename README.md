@@ -39,6 +39,17 @@ Three things help when you look at the page:
 After a change, look at each section in a low window too, such as 1366 x 768. The controls of "No two are alike" need
 the most room.
 
+## How the pets come in
+
+Two walk in from the left and two from the right, from just outside the picture, whatever shape the window has. Who
+comes from where, how far and when is in `ENTRANCES` in `src/pets/Roamers.tsx`. They stay until the section is out of
+sight, and come in again the next time.
+
+In the app, pets hide behind the edge of the screen and climb over it. The page has open ground, where that looks as if
+they rose out of it. So `PageBrain.kt` in `engine` takes the place of the app's `PetBrain.kt`: it does the coming and
+going, and leaves everything that the pets think and do to the app's code. They still peek over the windows, because
+there is something to hide behind.
+
 ## Put a new version online
 
 1. Build the installer in the app's project and copy it to `public/download`. Take the old one out of there.
@@ -77,7 +88,7 @@ $env:NEXT_PUBLIC_BASE_PATH = "/avatar"; npm run build
 | `src/pets` | Loads and draws the pets, and turns the mouse or a finger into a hand that strokes and carries them |
 | `src/lib` | The current release, how far the visitor has come, and how the words follow |
 | `src/engine` | Compiled from `engine`. Don't change it by hand |
-| `engine` | The Gradle project that compiles the app's `pet` and `pose` packages |
+| `engine` | The Gradle project that compiles the app's `pet` and `pose` packages, and what the page adds to them |
 | `public/pets` | The models, made by `tools/pack-pets.mjs` |
 
 The two headlines of fur are made from a font before the page is built. To change their words, change them in
@@ -90,7 +101,7 @@ node tools/make-letters.mjs
 ## After a change in the app
 
 If the behaviour of the pets has changed, compile it again. Both projects have to be next to each other, or change
-`avatarDir` in `engine/gradle.properties`. It takes about five minutes and needs JDK 21.
+`avatarDir` in `engine/gradle.properties`. It takes up to five minutes and needs JDK 21.
 
 ```powershell
 cd engine
