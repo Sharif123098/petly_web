@@ -17,8 +17,13 @@ const PICTURE_WIDTH = 1.45
 /** The floor of the engine. Everything else is measured from there. */
 const FLOOR = 4000
 
-/** They walk in when the page is so near to their chapter. Then the camera is nearly where it wants to be. */
-const ARRIVES = 0.18
+/**
+ * They walk in as soon as the page is so near to their chapter. Then the camera has arrived, and both sides are equally
+ * far. If the page stops a little further away, they come after so many milliseconds.
+ */
+const THERE = 0.08
+const NEARLY_THERE = 0.3
+const PATIENCE = 700
 /**
  * How each of [PETS] comes in: from the left (-1) or the right (1), how far it goes from the middle to that side, and
  * after how many milliseconds. The big ones go first and further, so nobody has to walk around anybody.
@@ -93,7 +98,7 @@ export function Roamers({ chapter, origin, shelves, width, top, floorZ, size = 1
 
   /** Sends in everybody who isn't there: two from the left and two from the right, from where the picture ends. */
   const comeIn = (time: number) => {
-    begins.current ??= time + first
+    begins.current = Math.min(begins.current ?? Infinity, time + first + (isNear(chapter, THERE) ? 0 : PATIENCE))
     walkers.forEach(({ pet, scale }, index) => {
       const { side, far, wait } = ENTRANCES[index]
       if (pet.isShown || time < begins.current! + wait) return
@@ -116,7 +121,7 @@ export function Roamers({ chapter, origin, shelves, width, top, floorZ, size = 1
       return
     }
     const time = performance.now()
-    if (ready && isNear(chapter, ARRIVES)) comeIn(time)
+    if (ready && isNear(chapter, NEARLY_THERE)) comeIn(time)
     if (journey.pointer.clientX >= 0) {
       const at = pointAt(journey.pointer.clientX, journey.pointer.clientY, floorZ, camera)
       if (at) page.lookTo((at.x - origin + width / 2) * PIXELS, (top - at.y) * PIXELS)
