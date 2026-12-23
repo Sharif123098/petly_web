@@ -74,6 +74,9 @@ async function prepareFor(set: Object3D, gl: WebGLRenderer, scene: Scene, camera
   })
 }
 
+/** Milliseconds from the opening of the page until the pets have arrived. */
+const ENTRANCE = 5600
+
 const SETS = [HeroSet, DesktopSet, CharacterSet, TogetherSet, DaySet, HomeSet]
 
 /** Builds the set that the visitor sees first, and then the others one after the other. */
@@ -107,16 +110,22 @@ function Sets() {
 
   useEffect(() => {
     if (!ready || built.length === SETS.length) return
-    // The first one has the stage for itself while the page opens.
-    const timer = setTimeout(() => {
+    // The first one has the stage for itself until its pets have walked in, or until somebody goes on.
+    const begun = performance.now()
+    const at = journey.at
+    const wait = built.length === 1 ? ENTRANCE : 500
+    const timer = setInterval(() => {
+      const isLeaving = built.length === 1 && Math.abs(journey.at - at) > 0.01
+      if (performance.now() - begun < wait && !isLeaving) return
+      clearInterval(timer)
       const next = SETS.map((_, i) => i).filter(i => !built.includes(i)).sort((a, b) => Math.abs(a - journey.at) - Math.abs(b - journey.at))[0]
       setBuilt([...built, next])
       setTimeout(async () => {
         await prepare(next)
         if (built.length + 1 === SETS.length) setTimeout(() => useWorld.getState().set({ settled: true }), 1000)
       }, 120)
-    }, built.length === 1 ? 2600 : 500)
-    return () => clearTimeout(timer)
+    }, 100)
+    return () => clearInterval(timer)
   }, [ready, built, prepare])
 
   useFrame(() => groups.current.forEach((group, index) => {
