@@ -19,7 +19,7 @@ const WINDOWS: Place[] = [
   { app: 'photos', x: 1.35, y: 1.55, z: -0.6, width: 2.7, height: 2.05, from: [2.5, -3.5, 4, 0.8] },
   { app: 'music', x: 3.85, y: 2.42, z: -0.95, width: 2.4, height: 1.15, from: [8, 5, -3, -1.3] },
 ]
-const BAR_WIDE = 15.4
+const BAR_WIDE = 17
 const BAR_HIGH = 0.62
 /** Milliseconds until a closed window is back. */
 const CLOSED = 4200

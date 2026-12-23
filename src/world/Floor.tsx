@@ -5,7 +5,7 @@ import { BufferAttribute, BufferGeometry, ShadowMaterial } from 'three'
 import { daylight } from './daylight'
 
 /** The height of the floor along the way. It is lower under the desktop, because pets walk on the taskbar there. */
-const HEIGHTS = [[-40, 0], [7.9, 0], [8.2, -0.64], [23.8, -0.64], [24.1, 0], [104, 0]]
+const HEIGHTS = [[-40, 0], [7.1, 0], [7.4, -0.64], [24.6, -0.64], [24.9, 0], [104, 0]]
 const DEEP = 20
 
 /** One floor under all sets that nobody sees. It only carries shadows, and hides whatever is below it. */
