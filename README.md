@@ -66,7 +66,7 @@ of Windows any more.
 
 Upload what is in `out`. Any host for static files will do.
 
-- **The installer is 85.6 MB.** Some hosts don't take files that big. In that case put it somewhere else, for example
+- **The installer is 88.5 MB.** Some hosts don't take files that big. In that case put it somewhere else, for example
   into a GitHub release, write its full address into `file` in `src/lib/release.ts`, and take it out of
   `public/download`.
 - Write the address of the page into `address` in the same file. Without it, chats and social networks show no picture.
